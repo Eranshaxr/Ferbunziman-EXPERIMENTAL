@@ -8,11 +8,17 @@
     "tr": "Kurmanci A1 – Temeller"
   },
   "description": {
-    "de": "Alltagsbegrüßungen, Vorstellen, Zahlen, Familie sowie Essen & Trinken in Hawar-Schrift.",
-    "en": "Everyday greetings, introductions, numbers, family, and food & drink in Hawar script.",
-    "tr": "Hawar alfabesiyle günlük selamlaşmalar, tanışma, sayılar, aile ve yeme-içme."
+    "de": "Begrüßung, Vorstellen, Zahlen, Familie sowie Essen & Trinken in Hawar-Schrift.",
+    "en": "Greetings, introductions, numbers, family, and food & drink in Hawar script.",
+    "tr": "Hawar alfabesiyle selamlaşma, tanışma, sayılar, aile ve yeme-içme."
   },
   "supportedScripts": ["hawar"],
   "defaultScript": "hawar",
-  "unitFiles": ["unit-01-greetings.json"]
+  "unitFiles": [
+    "unit-01-greetings.json",
+    "unit-02-introductions.json",
+    "unit-03-numbers.json",
+    "unit-04-family.json",
+    "unit-05-food-drink.json"
+  ]
 }

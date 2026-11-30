@@ -2,10 +2,14 @@ import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { FreeTextView } from '../components/exercises/FreeTextView';
+import { ImageMatchView } from '../components/exercises/ImageMatchView';
+import { ListeningView } from '../components/exercises/ListeningView';
 import { MultipleChoiceView } from '../components/exercises/MultipleChoiceView';
+import { PairMatchView } from '../components/exercises/PairMatchView';
 import { WordTilesView } from '../components/exercises/WordTilesView';
 import { EvaluationResult, UserExerciseSubmission, evaluateExercise } from '../engine/evaluator';
 import { getTextDirection, isRtlScript } from '../engine/unicode';
+import { stopKurdishAudio } from '../services/audioPlayer';
 import { useAppStore } from '../store/useAppStore';
 import {
   DIALECT_THEMES,
@@ -35,7 +39,6 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
 
   const theme = DIALECT_THEMES[activeDialect];
 
-  // Queue starts with all lesson exercises; missed exercises are appended once at the end
   const [queue, setQueue] = useState<Exercise[]>(() => [...lesson.exercises]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [requeuedIds, setRequeuedIds] = useState<string[]>([]);
@@ -47,18 +50,20 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
   const [tileIds, setTileIds] = useState<string[]>([]);
   const [tileTokens, setTileTokens] = useState<string[]>([]);
   const [freeText, setFreeText] = useState('');
+  const [matchedPairs, setMatchedPairs] = useState<Array<{ leftId: string; rightId: string }>>([]);
 
-  // Feedback banner state
   const [evalResult, setEvalResult] = useState<EvaluationResult | null>(null);
   const [isFinished, setIsFinished] = useState(false);
 
   const currentExercise = queue[currentIndex];
 
   const resetInputs = () => {
+    stopKurdishAudio();
     setSelectedChoiceId(null);
     setTileIds([]);
     setTileTokens([]);
     setFreeText('');
+    setMatchedPairs([]);
     setEvalResult(null);
   };
 
@@ -74,9 +79,9 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
       case 'free_text':
         return freeText.trim().length > 0;
       case 'pair_match':
-        return false;
+        return matchedPairs.length === currentExercise.pairs.length;
     }
-  }, [currentExercise, evalResult, selectedChoiceId, tileTokens, freeText]);
+  }, [currentExercise, evalResult, selectedChoiceId, tileTokens, freeText, matchedPairs]);
 
   const handleCheck = () => {
     if (!currentExercise) return;
@@ -85,12 +90,18 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
     if (currentExercise.type === 'multiple_choice') {
       if (!selectedChoiceId) return;
       submission = { type: 'multiple_choice', selectedChoiceId };
+    } else if (currentExercise.type === 'image_match') {
+      if (!selectedChoiceId) return;
+      submission = { type: 'image_match', selectedChoiceId };
+    } else if (currentExercise.type === 'listening') {
+      if (!selectedChoiceId) return;
+      submission = { type: 'listening', selectedChoiceId };
     } else if (currentExercise.type === 'word_tiles') {
       submission = { type: 'word_tiles', tokens: tileTokens };
     } else if (currentExercise.type === 'free_text') {
       submission = { type: 'free_text', text: freeText };
     } else {
-      return;
+      submission = { type: 'pair_match', matchedPairs };
     }
 
     const result = evaluateExercise(currentExercise, submission, {
@@ -121,12 +132,14 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
 
   const handleContinue = () => {
     if (hearts <= 0) {
+      stopKurdishAudio();
       onExit();
       return;
     }
 
     const nextIndex = currentIndex + 1;
     if (nextIndex >= queue.length) {
+      stopKurdishAudio();
       const totalInitial = Math.max(1, lesson.exercises.length);
       const accuracy = Math.round((firstPassCorrectCount / totalInitial) * 100);
       completeLesson({
@@ -187,15 +200,20 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
   const isRetryItem = currentIndex >= lesson.exercises.length;
   const solutionIsRtl =
     currentExercise &&
-    'answerIsKurdish' in currentExercise &&
-    currentExercise.answerIsKurdish &&
+    (('answerIsKurdish' in currentExercise && currentExercise.answerIsKurdish) ||
+      currentExercise.type === 'listening') &&
     isRtlScript(activeDialect, soraniScript);
 
   return (
     <View style={styles.screen}>
-      {/* Top Lesson Header */}
       <View style={styles.header}>
-        <Pressable onPress={onExit} style={styles.quitBtn}>
+        <Pressable
+          onPress={() => {
+            stopKurdishAudio();
+            onExit();
+          }}
+          style={styles.quitBtn}
+        >
           <Text style={styles.quitBtnText}>✕</Text>
         </Pressable>
 
@@ -217,7 +235,6 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
         </View>
       )}
 
-      {/* Exercise Area */}
       <ScrollView contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
         {currentExercise?.type === 'multiple_choice' && (
           <MultipleChoiceView
@@ -260,9 +277,47 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
             onChangeText={setFreeText}
           />
         )}
+
+        {currentExercise?.type === 'image_match' && (
+          <ImageMatchView
+            exercise={currentExercise}
+            dialect={activeDialect}
+            soraniScript={soraniScript}
+            sourceLanguage={sourceLanguage}
+            fontScale={fontScale}
+            selectedChoiceId={selectedChoiceId}
+            locked={evalResult !== null}
+            onSelect={setSelectedChoiceId}
+          />
+        )}
+
+        {currentExercise?.type === 'pair_match' && (
+          <PairMatchView
+            exercise={currentExercise}
+            dialect={activeDialect}
+            soraniScript={soraniScript}
+            sourceLanguage={sourceLanguage}
+            fontScale={fontScale}
+            matchedPairs={matchedPairs}
+            locked={evalResult !== null}
+            onChangePairs={setMatchedPairs}
+          />
+        )}
+
+        {currentExercise?.type === 'listening' && (
+          <ListeningView
+            exercise={currentExercise}
+            dialect={activeDialect}
+            soraniScript={soraniScript}
+            sourceLanguage={sourceLanguage}
+            fontScale={fontScale}
+            selectedChoiceId={selectedChoiceId}
+            locked={evalResult !== null}
+            onSelect={setSelectedChoiceId}
+          />
+        )}
       </ScrollView>
 
-      {/* Bottom Check / Feedback Footer */}
       <View
         style={[
           styles.footer,

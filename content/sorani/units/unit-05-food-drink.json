@@ -1,0 +1,165 @@
+{
+  "id": "s-u5",
+  "courseId": "sorani-a1",
+  "order": 5,
+  "title": { "de": "Essen & Trinken", "en": "Food & Drink", "tr": "Yeme ve İçme" },
+  "description": {
+    "de": "Alltägliche Lebensmittel und Getränke auf Sorani – in beiden Schriften.",
+    "en": "Everyday foods and drinks in Sorani — in both scripts.",
+    "tr": "Sorani'de günlük yiyecek ve içecekler — iki alfabede."
+  },
+  "icon": "food",
+  "lessons": [
+    {
+      "id": "s-u5-l1",
+      "unitId": "s-u5",
+      "order": 7,
+      "title": { "de": "Wasser, Brot & Tee", "en": "Water, Bread & Tea", "tr": "Su, Ekmek ve Çay" },
+      "subtitle": { "de": "ئاو، نان، چا، قاوە، شیر، سێو", "en": "ئاو، نان، چا، قاوە، شیر، سێو", "tr": "ئاو، نان، چا، قاوە، شیر، سێو" },
+      "xpReward": 30,
+      "vocabIds": ["s-aw", "s-nan", "s-ca", "s-qawe", "s-sir", "s-sew"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u5-l1-e1",
+          "type": "image_match",
+          "vocabIds": ["s-aw"],
+          "promptText": { "arabic": "ئاو", "hawar": "aw" },
+          "instruction": { "de": "Welches Bild passt?", "en": "Which image matches?", "tr": "Hangi resim uyuyor?" },
+          "explanation": { "de": "„ئاو“ (aw) bedeutet „Wasser“.", "en": "“ئاو” (aw) means “water”.", "tr": "“ئاو” (aw) “su” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "illustrationKey": "water", "label": { "de": "Wasser", "en": "Water", "tr": "Su" } },
+            { "id": "c2", "illustrationKey": "bread", "label": { "de": "Brot", "en": "Bread", "tr": "Ekmek" } },
+            { "id": "c3", "illustrationKey": "tea", "label": { "de": "Tee", "en": "Tea", "tr": "Çay" } },
+            { "id": "c4", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u5-l1-e2",
+          "type": "image_match",
+          "vocabIds": ["s-nan"],
+          "promptText": { "arabic": "نان", "hawar": "nan" },
+          "instruction": { "de": "Welches Bild passt?", "en": "Which image matches?", "tr": "Hangi resim uyuyor?" },
+          "explanation": { "de": "„نان“ (nan) bedeutet „Brot“.", "en": "“نان” (nan) means “bread”.", "tr": "“نان” (nan) “ekmek” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "illustrationKey": "milk", "label": { "de": "Milch", "en": "Milk", "tr": "Süt" } },
+            { "id": "c2", "illustrationKey": "bread", "label": { "de": "Brot", "en": "Bread", "tr": "Ekmek" } },
+            { "id": "c3", "illustrationKey": "coffee", "label": { "de": "Kaffee", "en": "Coffee", "tr": "Kahve" } },
+            { "id": "c4", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u5-l1-e3",
+          "type": "image_match",
+          "vocabIds": ["s-sew"],
+          "promptText": { "arabic": "سێو", "hawar": "sêw" },
+          "instruction": { "de": "Welches Bild passt?", "en": "Which image matches?", "tr": "Hangi resim uyuyor?" },
+          "explanation": { "de": "„سێو“ (sêw) bedeutet „Apfel“.", "en": "“سێو” (sêw) means “apple”.", "tr": "“سێو” (sêw) “elma” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "illustrationKey": "tea", "label": { "de": "Tee", "en": "Tea", "tr": "Çay" } },
+            { "id": "c2", "illustrationKey": "water", "label": { "de": "Wasser", "en": "Water", "tr": "Su" } },
+            { "id": "c3", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } },
+            { "id": "c4", "illustrationKey": "bread", "label": { "de": "Brot", "en": "Bread", "tr": "Ekmek" } }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u5-l1-e4",
+          "type": "pair_match",
+          "vocabIds": ["s-ca", "s-qawe", "s-sir", "s-aw"],
+          "instruction": { "de": "Verbinde die Getränke:", "en": "Match the drinks:", "tr": "İçecekleri eşleştir:" },
+          "explanation": { "de": "چا/ça = Tee, قاوە/qawe = Kaffee, شیر/şîr = Milch, ئاو/aw = Wasser.", "en": "چا/ça = tea, قاوە/qawe = coffee, شیر/şîr = milk, ئاو/aw = water.", "tr": "چا/ça = çay, قاوە/qawe = kahve, شیر/şîr = süt, ئاو/aw = su." },
+          "reviewStatus": "unverified",
+          "pairs": [
+            { "id": "p1", "kurdish": { "arabic": "چا", "hawar": "ça" }, "translation": { "de": "Tee", "en": "tea", "tr": "çay" } },
+            { "id": "p2", "kurdish": { "arabic": "قاوە", "hawar": "qawe" }, "translation": { "de": "Kaffee", "en": "coffee", "tr": "kahve" } },
+            { "id": "p3", "kurdish": { "arabic": "شیر", "hawar": "şîr" }, "translation": { "de": "Milch", "en": "milk", "tr": "süt" } },
+            { "id": "p4", "kurdish": { "arabic": "ئاو", "hawar": "aw" }, "translation": { "de": "Wasser", "en": "water", "tr": "su" } }
+          ]
+        },
+        {
+          "id": "s-u5-l1-e5",
+          "type": "listening",
+          "vocabIds": ["s-ca"],
+          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "ça", "ttsIsEmergencyFallback": true },
+          "transcript": { "arabic": "چا", "hawar": "ça" },
+          "instruction": { "de": "Höre zu und wähle das Getränk:", "en": "Listen and choose the drink:", "tr": "Dinle ve içeceği seç:" },
+          "explanation": { "de": "„چا“ (ça) bedeutet „Tee“.", "en": "“چا” (ça) means “tea”.", "tr": "“چا” (ça) “çay” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "text": { "arabic": "چا", "hawar": "ça" } },
+            { "id": "c2", "text": { "arabic": "نان", "hawar": "nan" } },
+            { "id": "c3", "text": { "arabic": "ئاو", "hawar": "aw" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u5-l1-e6",
+          "type": "word_tiles",
+          "vocabIds": ["s-nan", "s-aw"],
+          "promptText": { "de": "Brot und Wasser", "en": "Bread and water", "tr": "Ekmek ve su" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Setze zusammen:", "en": "Assemble:", "tr": "Birleştir:" },
+          "explanation": { "de": "„نان و ئاو“ / „nan û aw“.", "en": "“نان و ئاو” / “nan û aw”.", "tr": "“نان و ئاو” / “nan û aw”." },
+          "reviewStatus": "unverified",
+          "correctTokens": { "arabic": ["نان", "و", "ئاو"], "hawar": ["nan", "û", "aw"] },
+          "distractorTokens": { "arabic": ["چا", "سێو"], "hawar": ["ça", "sêw"] }
+        },
+        {
+          "id": "s-u5-l1-e7",
+          "type": "free_text",
+          "vocabIds": ["s-aw"],
+          "promptText": { "de": "Wasser", "en": "water", "tr": "su" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Wasser“ auf Sorani:", "en": "Type “water” in Sorani:", "tr": "Sorani “su” yaz:" },
+          "explanation": { "de": "„ئاو“ bzw. „aw“.", "en": "“ئاو” or “aw”.", "tr": "“ئاو” veya “aw”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["ئاو"], "hawar": ["aw"] }
+        },
+        {
+          "id": "s-u5-l1-e8",
+          "type": "free_text",
+          "vocabIds": ["s-nan"],
+          "promptText": { "de": "Brot", "en": "bread", "tr": "ekmek" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Brot“ auf Sorani:", "en": "Type “bread” in Sorani:", "tr": "Sorani “ekmek” yaz:" },
+          "explanation": { "de": "„نان“ bzw. „nan“.", "en": "“نان” or “nan”.", "tr": "“نان” veya “nan”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["نان"], "hawar": ["nan"] }
+        },
+        {
+          "id": "s-u5-l1-e9",
+          "type": "free_text",
+          "vocabIds": ["s-sir"],
+          "promptText": { "de": "Milch", "en": "milk", "tr": "süt" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Milch“ auf Sorani:", "en": "Type “milk” in Sorani:", "tr": "Sorani “süt” yaz:" },
+          "explanation": { "de": "„شیر“ bzw. „şîr“.", "en": "“شیر” or “şîr”.", "tr": "“شیر” veya “şîr”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["شیر"], "hawar": ["şîr"] }
+        },
+        {
+          "id": "s-u5-l1-e10",
+          "type": "free_text",
+          "vocabIds": ["s-sew"],
+          "promptText": { "de": "Apfel", "en": "apple", "tr": "elma" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Apfel“ auf Sorani:", "en": "Type “apple” in Sorani:", "tr": "Sorani “elma” yaz:" },
+          "explanation": { "de": "„سێو“ bzw. „sêw“.", "en": "“سێو” or “sêw”.", "tr": "“سێو” veya “sêw”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["سێو"], "hawar": ["sêw"] }
+        }
+      ]
+    }
+  ]
+}

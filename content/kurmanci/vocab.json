@@ -4,11 +4,11 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Silav" },
     "translations": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Silav",
-      "ttsIsEmergencyFallback": true
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Silav", "ttsIsEmergencyFallback": true },
+    "example": {
+      "text": { "hawar": "Silav, çawa yî?" },
+      "translations": { "de": "Hallo, wie geht es dir?", "en": "Hello, how are you?", "tr": "Merhaba, nasılsın?" },
+      "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Silav, çawa yî?", "ttsIsEmergencyFallback": true }
     },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
@@ -18,12 +18,8 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Rojbaş" },
     "translations": { "de": "Guten Tag", "en": "Good day", "tr": "İyi günler" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Rojbaş",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Rojbaş", "ttsIsEmergencyFallback": true },
+    "illustrationKey": "sun",
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
   },
@@ -32,12 +28,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Sibeh baş" },
     "translations": { "de": "Guten Morgen", "en": "Good morning", "tr": "Günaydın" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Sibeh baş",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Sibeh baş", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
   },
@@ -46,12 +37,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Şev baş" },
     "translations": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Şev baş",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Şev baş", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
   },
@@ -60,12 +46,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Spas" },
     "translations": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Spas",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Spas", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
@@ -74,12 +55,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Çawa yî?" },
     "translations": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Çawa yî",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Çawa yî", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
@@ -88,12 +64,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Ez baş im" },
     "translations": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Ez baş im",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Ez baş im", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
@@ -102,12 +73,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Erê" },
     "translations": { "de": "Ja", "en": "Yes", "tr": "Evet" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Erê",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Erê", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
@@ -116,12 +82,7 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Na" },
     "translations": { "de": "Nein", "en": "No", "tr": "Hayır" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Na",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Na", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
@@ -130,13 +91,84 @@
     "dialect": "kurmanci",
     "text": { "hawar": "Bi xêr hatî" },
     "translations": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
-    "audio": {
-      "status": "placeholder",
-      "nativeFile": null,
-      "ttsFallbackText": "Bi xêr hatî",
-      "ttsIsEmergencyFallback": true
-    },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Bi xêr hatî", "ttsIsEmergencyFallback": true },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
-  }
+  },
+  "k-ez": {
+    "id": "k-ez",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Ez" },
+    "translations": { "de": "Ich", "en": "I", "tr": "Ben" },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Ez", "ttsIsEmergencyFallback": true },
+    "partOfSpeech": "pronoun",
+    "reviewStatus": "unverified"
+  },
+  "k-tu": {
+    "id": "k-tu",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Tu" },
+    "translations": { "de": "Du", "en": "You", "tr": "Sen" },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Tu", "ttsIsEmergencyFallback": true },
+    "partOfSpeech": "pronoun",
+    "reviewStatus": "unverified"
+  },
+  "k-navemin": {
+    "id": "k-navemin",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Navê min Azad e" },
+    "translations": { "de": "Mein Name ist Azad", "en": "My name is Azad", "tr": "Benim adım Azad" },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Navê min Azad e", "ttsIsEmergencyFallback": true },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-navete": {
+    "id": "k-navete",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Navê te çi ye?" },
+    "translations": { "de": "Wie heißt du?", "en": "What is your name?", "tr": "Adın ne?" },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Navê te çi ye", "ttsIsEmergencyFallback": true },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-jikudere": {
+    "id": "k-jikudere",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Tu ji ku derê yî?" },
+    "translations": { "de": "Woher kommst du?", "en": "Where are you from?", "tr": "Nerelisin?" },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Tu ji ku derê yî", "ttsIsEmergencyFallback": true },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-ezkurdim": {
+    "id": "k-ezkurdim",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Ez kurd im" },
+    "translations": { "de": "Ich bin Kurde / Kurdin", "en": "I am Kurdish", "tr": "Ben Kürdüm" },
+    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Ez kurd im", "ttsIsEmergencyFallback": true },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-yek": { "id": "k-yek", "dialect": "kurmanci", "text": { "hawar": "yek" }, "translations": { "de": "eins", "en": "one", "tr": "bir" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "yek", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-du": { "id": "k-du", "dialect": "kurmanci", "text": { "hawar": "du" }, "translations": { "de": "zwei", "en": "two", "tr": "iki" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "du", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-se": { "id": "k-se", "dialect": "kurmanci", "text": { "hawar": "sê" }, "translations": { "de": "drei", "en": "three", "tr": "üç" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "sê", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-car": { "id": "k-car", "dialect": "kurmanci", "text": { "hawar": "çar" }, "translations": { "de": "vier", "en": "four", "tr": "dört" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "çar", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-penc": { "id": "k-penc", "dialect": "kurmanci", "text": { "hawar": "pênc" }, "translations": { "de": "fünf", "en": "five", "tr": "beş" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "pênc", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-ses": { "id": "k-ses", "dialect": "kurmanci", "text": { "hawar": "şeş" }, "translations": { "de": "sechs", "en": "six", "tr": "altı" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "şeş", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-heft": { "id": "k-heft", "dialect": "kurmanci", "text": { "hawar": "heft" }, "translations": { "de": "sieben", "en": "seven", "tr": "yedi" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "heft", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-hest": { "id": "k-hest", "dialect": "kurmanci", "text": { "hawar": "heşt" }, "translations": { "de": "acht", "en": "eight", "tr": "sekiz" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "heşt", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-neh": { "id": "k-neh", "dialect": "kurmanci", "text": { "hawar": "neh" }, "translations": { "de": "neun", "en": "nine", "tr": "dokuz" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "neh", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-deh": { "id": "k-deh", "dialect": "kurmanci", "text": { "hawar": "deh" }, "translations": { "de": "zehn", "en": "ten", "tr": "on" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "deh", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
+  "k-malbat": { "id": "k-malbat", "dialect": "kurmanci", "text": { "hawar": "malbat" }, "translations": { "de": "Familie", "en": "family", "tr": "aile" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "malbat", "ttsIsEmergencyFallback": true }, "illustrationKey": "family", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-dayik": { "id": "k-dayik", "dialect": "kurmanci", "text": { "hawar": "dayik" }, "translations": { "de": "Mutter", "en": "mother", "tr": "anne" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "dayik", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-bav": { "id": "k-bav", "dialect": "kurmanci", "text": { "hawar": "bav" }, "translations": { "de": "Vater", "en": "father", "tr": "baba" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "bav", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-bira": { "id": "k-bira", "dialect": "kurmanci", "text": { "hawar": "bira" }, "translations": { "de": "Bruder", "en": "brother", "tr": "erkek kardeş" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "bira", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-xwisk": { "id": "k-xwisk", "dialect": "kurmanci", "text": { "hawar": "xwişk" }, "translations": { "de": "Schwester", "en": "sister", "tr": "kız kardeş" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "xwişk", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-mal": { "id": "k-mal", "dialect": "kurmanci", "text": { "hawar": "mal" }, "translations": { "de": "Haus / Zuhause", "en": "house / home", "tr": "ev" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "mal", "ttsIsEmergencyFallback": true }, "illustrationKey": "house", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-av": { "id": "k-av", "dialect": "kurmanci", "text": { "hawar": "av" }, "translations": { "de": "Wasser", "en": "water", "tr": "su" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "av", "ttsIsEmergencyFallback": true }, "illustrationKey": "water", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-nan": { "id": "k-nan", "dialect": "kurmanci", "text": { "hawar": "nan" }, "translations": { "de": "Brot", "en": "bread", "tr": "ekmek" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "nan", "ttsIsEmergencyFallback": true }, "illustrationKey": "bread", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-cay": { "id": "k-cay", "dialect": "kurmanci", "text": { "hawar": "çay" }, "translations": { "de": "Tee", "en": "tea", "tr": "çay" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "çay", "ttsIsEmergencyFallback": true }, "illustrationKey": "tea", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-qehwe": { "id": "k-qehwe", "dialect": "kurmanci", "text": { "hawar": "qehwe" }, "translations": { "de": "Kaffee", "en": "coffee", "tr": "kahve" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "qehwe", "ttsIsEmergencyFallback": true }, "illustrationKey": "coffee", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-sir": { "id": "k-sir", "dialect": "kurmanci", "text": { "hawar": "şîr" }, "translations": { "de": "Milch", "en": "milk", "tr": "süt" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "şîr", "ttsIsEmergencyFallback": true }, "illustrationKey": "milk", "partOfSpeech": "noun", "reviewStatus": "unverified" },
+  "k-sev": { "id": "k-sev", "dialect": "kurmanci", "text": { "hawar": "sêv" }, "translations": { "de": "Apfel", "en": "apple", "tr": "elma" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "sêv", "ttsIsEmergencyFallback": true }, "illustrationKey": "apple", "partOfSpeech": "noun", "reviewStatus": "unverified" }
 }

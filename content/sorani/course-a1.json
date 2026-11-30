@@ -1,0 +1,24 @@
+{
+  "id": "sorani-a1",
+  "dialect": "sorani",
+  "level": "A1",
+  "title": {
+    "de": "Sorani A1 – Grundlagen",
+    "en": "Sorani A1 – Foundations",
+    "tr": "Sorani A1 – Temeller"
+  },
+  "description": {
+    "de": "Begrüßung, Vorstellen, Zahlen, Familie sowie Essen & Trinken – flexibel in Arabisch-Persisch (RTL) oder Hawar (LTR).",
+    "en": "Greetings, introductions, numbers, family, and food & drink — switchable between Arabic-Persian (RTL) and Hawar (LTR).",
+    "tr": "Selamlaşma, tanışma, sayılar, aile ve yeme-içme — Arap-Fars (RTL) ve Hawar (LTR) alfabeleri arasında geçiş yapılabilir."
+  },
+  "supportedScripts": ["arabic", "hawar"],
+  "defaultScript": "arabic",
+  "unitFiles": [
+    "unit-01-greetings.json",
+    "unit-02-introductions.json",
+    "unit-03-numbers.json",
+    "unit-04-family.json",
+    "unit-05-food-drink.json"
+  ]
+}

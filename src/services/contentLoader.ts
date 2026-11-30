@@ -3,8 +3,34 @@ import { Course, DialectId, LanguagePack, Unit, VocabItem } from '../types/conte
 import kurmanciCourseMeta from '../../content/kurmanci/course-a1.json';
 import kurmanciVocab from '../../content/kurmanci/vocab.json';
 import kurmanciU1 from '../../content/kurmanci/units/unit-01-greetings.json';
+import kurmanciU2 from '../../content/kurmanci/units/unit-02-introductions.json';
+import kurmanciU3 from '../../content/kurmanci/units/unit-03-numbers.json';
+import kurmanciU4 from '../../content/kurmanci/units/unit-04-family.json';
+import kurmanciU5 from '../../content/kurmanci/units/unit-05-food-drink.json';
 
-const kurmanciUnits: Unit[] = [kurmanciU1 as unknown as Unit];
+import soraniCourseMeta from '../../content/sorani/course-a1.json';
+import soraniVocab from '../../content/sorani/vocab.json';
+import soraniU1 from '../../content/sorani/units/unit-01-greetings.json';
+import soraniU2 from '../../content/sorani/units/unit-02-introductions.json';
+import soraniU3 from '../../content/sorani/units/unit-03-numbers.json';
+import soraniU4 from '../../content/sorani/units/unit-04-family.json';
+import soraniU5 from '../../content/sorani/units/unit-05-food-drink.json';
+
+const kurmanciUnits: Unit[] = [
+  kurmanciU1,
+  kurmanciU2,
+  kurmanciU3,
+  kurmanciU4,
+  kurmanciU5,
+] as unknown as Unit[];
+
+const soraniUnits: Unit[] = [
+  soraniU1,
+  soraniU2,
+  soraniU3,
+  soraniU4,
+  soraniU5,
+] as unknown as Unit[];
 
 const kurmanciCourse: Course = {
   id: kurmanciCourseMeta.id,
@@ -17,24 +43,15 @@ const kurmanciCourse: Course = {
   units: kurmanciUnits,
 };
 
-// Placeholder shell for Sorani before Step 5 populates all 5 Sorani units & bilingual script vocab
-const soraniCourseStub: Course = {
-  id: 'sorani-a1',
+const soraniCourse: Course = {
+  id: soraniCourseMeta.id,
   dialect: 'sorani',
   level: 'A1',
-  title: {
-    de: 'Sorani A1 – Grundlagen',
-    en: 'Sorani A1 – Foundations',
-    tr: 'Sorani A1 – Temeller',
-  },
-  description: {
-    de: 'Arabisch-persische Schrift (RTL) & Hawar-Schrift (LTR) – wird im nächsten Ausbauschritt geladen.',
-    en: 'Arabic-Persian script (RTL) & Hawar script (LTR) – populated in the MVP expansion step.',
-    tr: 'Arap-Fars (RTL) ve Hawar (LTR) alfabesi – MVP genişletme adımında eklenecek.',
-  },
+  title: soraniCourseMeta.title,
+  description: soraniCourseMeta.description,
   supportedScripts: ['arabic', 'hawar'],
   defaultScript: 'arabic',
-  units: [],
+  units: soraniUnits,
 };
 
 const LANGUAGE_PACKS: Record<DialectId, LanguagePack> = {
@@ -49,8 +66,8 @@ const LANGUAGE_PACKS: Record<DialectId, LanguagePack> = {
     dialect: 'sorani',
     nativeName: { hawar: 'Soranî', arabic: 'سۆرانی' },
     defaultDirection: 'rtl',
-    courses: [soraniCourseStub],
-    vocabulary: {},
+    courses: [soraniCourse],
+    vocabulary: soraniVocab as unknown as Record<string, VocabItem>,
   },
 };
 

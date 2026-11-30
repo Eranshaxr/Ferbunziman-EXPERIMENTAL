@@ -1,0 +1,334 @@
+{
+  "id": "s-u1",
+  "courseId": "sorani-a1",
+  "order": 1,
+  "title": { "de": "Begrüßung & Höflichkeit", "en": "Greetings & Politeness", "tr": "Selamlaşma ve Nezaket" },
+  "description": {
+    "de": "Erste Grußformeln auf Sorani – in Arabisch-Persisch (RTL) und Hawar (LTR).",
+    "en": "First Sorani greetings — in both Arabic-Persian (RTL) and Hawar (LTR) scripts.",
+    "tr": "İlk Sorani selamlaşmaları — Arap-Fars (RTL) ve Hawar (LTR) alfabelerinde."
+  },
+  "icon": "wave",
+  "lessons": [
+    {
+      "id": "s-u1-l1",
+      "unitId": "s-u1",
+      "order": 1,
+      "title": { "de": "Hallo & Guten Tag", "en": "Hello & Good day", "tr": "Merhaba ve İyi günler" },
+      "subtitle": { "de": "سڵاو / Silaw, ڕۆژ باش / Roj baş", "en": "سڵاو / Silaw, ڕۆژ باش / Roj baş", "tr": "سڵاو / Silaw, ڕۆژ باش / Roj baş" },
+      "xpReward": 20,
+      "vocabIds": ["s-slaw", "s-rojbas", "s-beyanibas", "s-sewbas", "s-spas"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u1-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": ["s-slaw"],
+          "promptText": { "arabic": "سڵاو", "hawar": "Silaw" },
+          "promptIsKurdish": true,
+          "instruction": { "de": "Was bedeutet dieses Wort?", "en": "What does this word mean?", "tr": "Bu kelime ne anlama geliyor?" },
+          "explanation": { "de": "„سڵاو“ (Silaw) heißt „Hallo“. Achte auf das Sorani-„ڵ“.", "en": "“سڵاو” (Silaw) means “Hello”. Note the Sorani letter “ڵ”.", "tr": "“سڵاو” (Silaw) “Merhaba” demektir. Sorani “ڵ” harfine dikkat et." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u1-l1-e2",
+          "type": "listening",
+          "vocabIds": ["s-rojbas"],
+          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Roj baş", "ttsIsEmergencyFallback": true },
+          "transcript": { "arabic": "ڕۆژ باش", "hawar": "Roj baş" },
+          "instruction": { "de": "Höre zu und wähle den passenden Ausdruck:", "en": "Listen and choose the matching phrase:", "tr": "Dinle ve uygun ifadeyi seç:" },
+          "explanation": { "de": "„ڕۆژ باش“ (Roj baş) bedeutet „Guten Tag“.", "en": "“ڕۆژ باش” (Roj baş) means “Good day”.", "tr": "“ڕۆژ باش” (Roj baş) “İyi günler” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "text": { "arabic": "ڕۆژ باش", "hawar": "Roj baş" } },
+            { "id": "c2", "text": { "arabic": "شەو باش", "hawar": "Şew baş" } },
+            { "id": "c3", "text": { "arabic": "سپاس", "hawar": "Spas" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u1-l1-e3",
+          "type": "word_tiles",
+          "vocabIds": ["s-beyanibas"],
+          "promptText": { "de": "Guten Morgen", "en": "Good morning", "tr": "Günaydın" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Ordne die Wortbausteine:", "en": "Order the word tiles:", "tr": "Kelime kartlarını sırala:" },
+          "explanation": { "de": "„بەیانی باش“ (Beyanî baş) = Guten Morgen.", "en": "“بەیانی باش” (Beyanî baş) = Good morning.", "tr": "“بەیانی باش” (Beyanî baş) = Günaydın." },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": ["بەیانی", "باش"],
+            "hawar": ["Beyanî", "baş"]
+          },
+          "distractorTokens": {
+            "arabic": ["شەو", "نەخێر"],
+            "hawar": ["şew", "nexêr"]
+          }
+        },
+        {
+          "id": "s-u1-l1-e4",
+          "type": "pair_match",
+          "vocabIds": ["s-slaw", "s-spas", "s-sewbas"],
+          "instruction": { "de": "Verbinde die Paare:", "en": "Match the pairs:", "tr": "Çiftleri eşleştir:" },
+          "explanation": { "de": "سڵاو/Silaw = Hallo, سپاس/Spas = Danke, شەو باش/Şew baş = Gute Nacht.", "en": "سڵاو/Silaw = Hello, سپاس/Spas = Thank you, شەو باش/Şew baş = Good night.", "tr": "سڵاو/Silaw = Merhaba, سپاس/Spas = Teşekkürler, شەو باش/Şew baş = İyi geceler." },
+          "reviewStatus": "unverified",
+          "pairs": [
+            { "id": "p1", "kurdish": { "arabic": "سڵاو", "hawar": "Silaw" }, "translation": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" } },
+            { "id": "p2", "kurdish": { "arabic": "سپاس", "hawar": "Spas" }, "translation": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" } },
+            { "id": "p3", "kurdish": { "arabic": "شەو باش", "hawar": "Şew baş" }, "translation": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" } }
+          ]
+        },
+        {
+          "id": "s-u1-l1-e5",
+          "type": "word_tiles",
+          "vocabIds": ["s-sewbas"],
+          "promptText": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Setze zusammen:", "en": "Assemble:", "tr": "Oluştur:" },
+          "explanation": { "de": "„شەو باش“ (Şew baş).", "en": "“شەو باش” (Şew baş).", "tr": "“شەو باش” (Şew baş)." },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": ["شەو", "باش"],
+            "hawar": ["Şew", "baş"]
+          },
+          "distractorTokens": {
+            "arabic": ["ڕۆژ", "سپاس"],
+            "hawar": ["Roj", "spas"]
+          }
+        },
+        {
+          "id": "s-u1-l1-e6",
+          "type": "free_text",
+          "vocabIds": ["s-slaw"],
+          "promptText": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Hallo“ auf Sorani:", "en": "Type “Hello” in Sorani:", "tr": "Sorani “Merhaba” yaz:" },
+          "explanation": { "de": "„سڵاو“ bzw. in Hawar „Silaw“.", "en": "“سڵاو” or in Hawar “Silaw”.", "tr": "“سڵاو” veya Hawar'da “Silaw”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["سڵاو"], "hawar": ["Silaw"] }
+        },
+        {
+          "id": "s-u1-l1-e7",
+          "type": "free_text",
+          "vocabIds": ["s-rojbas"],
+          "promptText": { "de": "Guten Tag", "en": "Good day", "tr": "İyi günler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Guten Tag“ auf Sorani:", "en": "Type “Good day” in Sorani:", "tr": "Sorani “İyi günler” yaz:" },
+          "explanation": { "de": "Achte auf „ڕ“ und „ۆ“ in „ڕۆژ باش“ bzw. „Roj baş“.", "en": "Watch “ڕ” and “ۆ” in “ڕۆژ باش” / “Roj baş”.", "tr": "“ڕۆژ باش” / “Roj baş” yazımına dikkat et." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["ڕۆژ باش", "ڕۆژباش"], "hawar": ["Roj baş", "Rojbaş"] }
+        },
+        {
+          "id": "s-u1-l1-e8",
+          "type": "free_text",
+          "vocabIds": ["s-spas"],
+          "promptText": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Danke“ auf Sorani:", "en": "Type “Thank you” in Sorani:", "tr": "Sorani “Teşekkürler” yaz:" },
+          "explanation": { "de": "„سپاس“ / „سوپاس“ (Spas / Supas).", "en": "“سپاس” / “سوپاس” (Spas / Supas).", "tr": "“سپاس” / “سوپاس” (Spas / Supas)." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["سپاس", "سوپاس"], "hawar": ["Spas", "Supas"] }
+        },
+        {
+          "id": "s-u1-l1-e9",
+          "type": "word_tiles",
+          "vocabIds": ["s-slaw", "s-spas"],
+          "promptText": { "arabic": "سڵاو، سپاس!", "hawar": "Silaw, spas!" },
+          "promptIsKurdish": true,
+          "answerIsKurdish": false,
+          "instruction": { "de": "Übersetze in deine Sprache:", "en": "Translate into your language:", "tr": "Kendi diline çevir:" },
+          "explanation": { "de": "سڵاو / Silaw = Hallo, سپاس / Spas = Danke.", "en": "سڵاو / Silaw = Hello, سپاس / Spas = Thank you.", "tr": "سڵاو / Silaw = Merhaba, سپاس / Spas = Teşekkürler." },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "source": {
+              "de": ["Hallo", "danke"],
+              "en": ["Hello", "thank", "you"],
+              "tr": ["Merhaba", "teşekkürler"]
+            }
+          },
+          "distractorTokens": {
+            "source": {
+              "de": ["nein", "Mutter"],
+              "en": ["no", "mother"],
+              "tr": ["hayır", "anne"]
+            }
+          }
+        },
+        {
+          "id": "s-u1-l1-e10",
+          "type": "free_text",
+          "vocabIds": ["s-sewbas"],
+          "promptText": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Gute Nacht“ auf Sorani:", "en": "Type “Good night” in Sorani:", "tr": "Sorani “İyi geceler” yaz:" },
+          "explanation": { "de": "„شەو باش“ bzw. „Şew baş“.", "en": "“شەو باش” or “Şew baş”.", "tr": "“شەو باش” veya “Şew baş”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["شەو باش"], "hawar": ["Şew baş"] }
+        }
+      ]
+    },
+    {
+      "id": "s-u1-l2",
+      "unitId": "s-u1",
+      "order": 2,
+      "title": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" },
+      "subtitle": { "de": "چۆنیت؟ / Çonît?, باشم / Baş im", "en": "چۆنیت؟ / Çonît?, باشم / Baş im", "tr": "چۆنیت؟ / Çonît?, باشم / Baş im" },
+      "xpReward": 25,
+      "vocabIds": ["s-conit", "s-basim", "s-bele", "s-nexer", "s-bexer"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u1-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": ["s-conit"],
+          "promptText": { "arabic": "چۆنیت؟", "hawar": "Çonît?" },
+          "promptIsKurdish": true,
+          "instruction": { "de": "Was bedeutet diese Frage?", "en": "What does this question mean?", "tr": "Bu soru ne anlama geliyor?" },
+          "explanation": { "de": "„چۆنیت؟“ (Çonît?) bedeutet „Wie geht es dir?“.", "en": "“چۆنیت؟” (Çonît?) means “How are you?”.", "tr": "“چۆنیت؟” (Çonît?) “Nasılsın?” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Nein", "en": "No", "tr": "Hayır" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u1-l2-e2",
+          "type": "listening",
+          "vocabIds": ["s-bexer"],
+          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Bexêr bêyt", "ttsIsEmergencyFallback": true },
+          "transcript": { "arabic": "بەخێربێیت", "hawar": "Bexêr bêyt" },
+          "instruction": { "de": "Höre zu und wähle die gehörte Begrüßung:", "en": "Listen and choose the greeting:", "tr": "Dinle ve selamlaşmayı seç:" },
+          "explanation": { "de": "„بەخێربێیت“ (Bexêr bêyt) bedeutet „Willkommen“.", "en": "“بەخێربێیت” (Bexêr bêyt) means “Welcome”.", "tr": "“بەخێربێیت” (Bexêr bêyt) “Hoş geldin” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "text": { "arabic": "بەخێربێیت", "hawar": "Bexêr bêyt" } },
+            { "id": "c2", "text": { "arabic": "باشم", "hawar": "Baş im" } },
+            { "id": "c3", "text": { "arabic": "نەخێر", "hawar": "Nexêr" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u1-l2-e3",
+          "type": "pair_match",
+          "vocabIds": ["s-bele", "s-nexer", "s-basim"],
+          "instruction": { "de": "Verbinde die Paare:", "en": "Match the pairs:", "tr": "Çiftleri eşleştir:" },
+          "explanation": { "de": "بەڵێ/Belê = Ja, نەخێر/Nexêr = Nein, باشم/Baş im = Mir geht es gut.", "en": "بەڵێ/Belê = Yes, نەخێر/Nexêr = No, باشم/Baş im = I am fine.", "tr": "بەڵێ/Belê = Evet, نەخێر/Nexêr = Hayır, باشم/Baş im = İyiyim." },
+          "reviewStatus": "unverified",
+          "pairs": [
+            { "id": "p1", "kurdish": { "arabic": "بەڵێ", "hawar": "Belê" }, "translation": { "de": "Ja", "en": "Yes", "tr": "Evet" } },
+            { "id": "p2", "kurdish": { "arabic": "نەخێر", "hawar": "Nexêr" }, "translation": { "de": "Nein", "en": "No", "tr": "Hayır" } },
+            { "id": "p3", "kurdish": { "arabic": "باشم", "hawar": "Baş im" }, "translation": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" } }
+          ]
+        },
+        {
+          "id": "s-u1-l2-e4",
+          "type": "word_tiles",
+          "vocabIds": ["s-basim", "s-spas"],
+          "promptText": { "de": "Mir geht es gut, danke", "en": "I am fine, thank you", "tr": "İyiyim, teşekkürler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Baue die Antwort zusammen:", "en": "Build the reply:", "tr": "Cevabı oluştur:" },
+          "explanation": { "de": "„باشم سپاس“ / „Baş im spas“.", "en": "“باشم سپاس” / “Baş im spas”.", "tr": "“باشم سپاس” / “Baş im spas”." },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": ["باشم", "سپاس"],
+            "hawar": ["Baş", "im", "spas"]
+          },
+          "distractorTokens": {
+            "arabic": ["نەخێر"],
+            "hawar": ["nexêr"]
+          }
+        },
+        {
+          "id": "s-u1-l2-e5",
+          "type": "free_text",
+          "vocabIds": ["s-basim"],
+          "promptText": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Mir geht es gut“ auf Sorani:", "en": "Type “I am fine” in Sorani:", "tr": "Sorani “İyiyim” yaz:" },
+          "explanation": { "de": "„باشم“ bzw. „Baş im“.", "en": "“باشم” or “Baş im”.", "tr": "“باشم” veya “Baş im”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["باشم"], "hawar": ["Baş im"] }
+        },
+        {
+          "id": "s-u1-l2-e6",
+          "type": "free_text",
+          "vocabIds": ["s-bele"],
+          "promptText": { "de": "Ja", "en": "Yes", "tr": "Evet" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Ja“ auf Sorani:", "en": "Type “Yes” in Sorani:", "tr": "Sorani “Evet” yaz:" },
+          "explanation": { "de": "Achte auf „ڵ“, „ێ“ und „ە“ in „بەڵێ“ bzw. „ê“ in „Belê“.", "en": "Watch “ڵ”, “ێ”, “ە” in “بەڵێ” or “ê” in “Belê”.", "tr": "“بەڵێ” ve “Belê” yazımına dikkat et." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["بەڵێ"], "hawar": ["Belê"] }
+        },
+        {
+          "id": "s-u1-l2-e7",
+          "type": "free_text",
+          "vocabIds": ["s-nexer"],
+          "promptText": { "de": "Nein", "en": "No", "tr": "Hayır" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Nein“ auf Sorani:", "en": "Type “No” in Sorani:", "tr": "Sorani “Hayır” yaz:" },
+          "explanation": { "de": "„نەخێر“ bzw. „Nexêr“.", "en": "“نەخێر” or “Nexêr”.", "tr": "“نەخێر” veya “Nexêr”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["نەخێر"], "hawar": ["Nexêr"] }
+        },
+        {
+          "id": "s-u1-l2-e8",
+          "type": "free_text",
+          "vocabIds": ["s-conit"],
+          "promptText": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe die Frage auf Sorani:", "en": "Type the question in Sorani:", "tr": "Soruyu Sorani yaz:" },
+          "explanation": { "de": "„چۆنیت؟“ bzw. „Çonît?“.", "en": "“چۆنیت؟” or “Çonît?”.", "tr": "“چۆنیت؟” veya “Çonît?”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["چۆنیت"], "hawar": ["Çonît"] }
+        },
+        {
+          "id": "s-u1-l2-e9",
+          "type": "multiple_choice",
+          "vocabIds": ["s-bexer"],
+          "promptText": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
+          "promptIsKurdish": false,
+          "instruction": { "de": "Wähle die Sorani-Übersetzung:", "en": "Choose the Sorani translation:", "tr": "Sorani çeviriyi seç:" },
+          "explanation": { "de": "„بەخێربێیت“ / „Bexêr bêyt“.", "en": "“بەخێربێیت” / “Bexêr bêyt”.", "tr": "“بەخێربێیت” / “Bexêr bêyt”." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": true, "text": { "arabic": "بەخێربێیت", "hawar": "Bexêr bêyt" } },
+            { "id": "c2", "isKurdish": true, "text": { "arabic": "سڵاو", "hawar": "Silaw" } },
+            { "id": "c3", "isKurdish": true, "text": { "arabic": "شەو باش", "hawar": "Şew baş" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u1-l2-e10",
+          "type": "free_text",
+          "vocabIds": ["s-bexer"],
+          "promptText": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Willkommen“ auf Sorani:", "en": "Type “Welcome” in Sorani:", "tr": "Sorani “Hoş geldin” yaz:" },
+          "explanation": { "de": "„بەخێربێیت“ bzw. „Bexêr bêyt“.", "en": "“بەخێربێیت” or “Bexêr bêyt”.", "tr": "“بەخێربێیت” veya “Bexêr bêyt”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["بەخێربێیت", "بەخێر بێیت"], "hawar": ["Bexêr bêyt"] }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "s-u2",
+  "courseId": "sorani-a1",
+  "order": 2,
+  "title": { "de": "Sich vorstellen", "en": "Introducing Yourself", "tr": "Kendini Tanıtma" },
+  "description": {
+    "de": "Pronomen (ich, du), Namen nennen und nach der Herkunft fragen.",
+    "en": "Pronouns (I, you), sharing names, and asking where someone is from.",
+    "tr": "Zamirler (ben, sen), isim söyleme ve nereli olduğunu sorma."
+  },
+  "icon": "person",
+  "lessons": [
+    {
+      "id": "s-u2-l1",
+      "unitId": "s-u2",
+      "order": 3,
+      "title": { "de": "Ich, Du & Namen", "en": "I, You & Names", "tr": "Ben, Sen ve İsimler" },
+      "subtitle": { "de": "من / Min, تۆ / To, ناوم ...ە / Nawim ... e", "en": "من / Min, تۆ / To, ناوم ...ە / Nawim ... e", "tr": "من / Min, تۆ / To, ناوم ...ە / Nawim ... e" },
+      "xpReward": 25,
+      "vocabIds": ["s-min", "s-to", "s-nawim", "s-nawit", "s-xelki", "s-minkurdim"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u2-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": ["s-min"],
+          "promptText": { "arabic": "من", "hawar": "Min" },
+          "promptIsKurdish": true,
+          "instruction": { "de": "Was bedeutet „من“ / „Min“?", "en": "What does “من” / “Min” mean?", "tr": "“من” / “Min” ne demek?" },
+          "explanation": { "de": "„من“ (Min) bedeutet „Ich“.", "en": "“من” (Min) means “I”.", "tr": "“من” (Min) “Ben” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Ich", "en": "I", "tr": "Ben" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Du", "en": "You", "tr": "Sen" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Name", "en": "Name", "tr": "İsim" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u2-l1-e2",
+          "type": "multiple_choice",
+          "vocabIds": ["s-to"],
+          "promptText": { "de": "Du", "en": "You", "tr": "Sen" },
+          "promptIsKurdish": false,
+          "instruction": { "de": "Wähle das passende Pronomen:", "en": "Choose the matching pronoun:", "tr": "Uygun zamiri seç:" },
+          "explanation": { "de": "„تۆ“ (To) bedeutet „Du“.", "en": "“تۆ” (To) means “You”.", "tr": "“تۆ” (To) “Sen” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": true, "text": { "arabic": "من", "hawar": "Min" } },
+            { "id": "c2", "isKurdish": true, "text": { "arabic": "تۆ", "hawar": "To" } },
+            { "id": "c3", "isKurdish": true, "text": { "arabic": "نەخێر", "hawar": "Nexêr" } }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u2-l1-e3",
+          "type": "word_tiles",
+          "vocabIds": ["s-nawim"],
+          "promptText": { "de": "Mein Name ist Azad", "en": "My name is Azad", "tr": "Benim adım Azad" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Setze den Satz zusammen:", "en": "Build the sentence:", "tr": "Cümleyi kur:" },
+          "explanation": { "de": "„ناوم ئازادە“ (Nawim Azad e) = Mein Name ist Azad.", "en": "“ناوم ئازادە” (Nawim Azad e) = My name is Azad.", "tr": "“ناوم ئازادە” (Nawim Azad e) = Benim adım Azad." },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": ["ناوم", "ئازادە"],
+            "hawar": ["Nawim", "Azad", "e"]
+          },
+          "distractorTokens": {
+            "arabic": ["تۆ", "باش"],
+            "hawar": ["to", "baş"]
+          }
+        },
+        {
+          "id": "s-u2-l1-e4",
+          "type": "word_tiles",
+          "vocabIds": ["s-nawit"],
+          "promptText": { "de": "Wie heißt du?", "en": "What is your name?", "tr": "Adın ne?" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Ordne die Frage:", "en": "Order the question:", "tr": "Soruyu sırala:" },
+          "explanation": { "de": "„ناوت چییە؟“ / „Nawit çîye?“.", "en": "“ناوت چییە؟” / “Nawit çîye?”.", "tr": "“ناوت چییە؟” / “Nawit çîye?”." },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": ["ناوت", "چییە؟"],
+            "hawar": ["Nawit", "çîye?"]
+          },
+          "distractorTokens": {
+            "arabic": ["ناوم"],
+            "hawar": ["Nawim"]
+          }
+        },
+        {
+          "id": "s-u2-l1-e5",
+          "type": "listening",
+          "vocabIds": ["s-xelki"],
+          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Xelkî kwêyt?", "ttsIsEmergencyFallback": true },
+          "transcript": { "arabic": "خەڵکی کوێیت؟", "hawar": "Xelkî kwêyt?" },
+          "instruction": { "de": "Höre zu und wähle die Frage:", "en": "Listen and choose the question:", "tr": "Dinle ve soruyu seç:" },
+          "explanation": { "de": "„خەڵکی کوێیت؟“ (Xelkî kwêyt?) = Woher kommst du?", "en": "“خەڵکی کوێیت؟” (Xelkî kwêyt?) = Where are you from?", "tr": "“خەڵکی کوێیت؟” (Xelkî kwêyt?) = Nerelisin?" },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "text": { "arabic": "خەڵکی کوێیت؟", "hawar": "Xelkî kwêyt?" } },
+            { "id": "c2", "text": { "arabic": "ناوت چییە؟", "hawar": "Nawit çîye?" } },
+            { "id": "c3", "text": { "arabic": "باشم", "hawar": "Baş im" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u2-l1-e6",
+          "type": "pair_match",
+          "vocabIds": ["s-min", "s-to", "s-minkurdim"],
+          "instruction": { "de": "Verbinde die Paare:", "en": "Match the pairs:", "tr": "Çiftleri eşleştir:" },
+          "explanation": { "de": "من/Min = Ich, تۆ/To = Du, من کوردم/Min kurd im = Ich bin Kurde/Kurdin.", "en": "من/Min = I, تۆ/To = You, من کوردم/Min kurd im = I am Kurdish.", "tr": "من/Min = Ben, تۆ/To = Sen, من کوردم/Min kurd im = Ben Kürdüm." },
+          "reviewStatus": "unverified",
+          "pairs": [
+            { "id": "p1", "kurdish": { "arabic": "من", "hawar": "Min" }, "translation": { "de": "Ich", "en": "I", "tr": "Ben" } },
+            { "id": "p2", "kurdish": { "arabic": "تۆ", "hawar": "To" }, "translation": { "de": "Du", "en": "You", "tr": "Sen" } },
+            { "id": "p3", "kurdish": { "arabic": "من کوردم", "hawar": "Min kurd im" }, "translation": { "de": "Ich bin Kurde", "en": "I am Kurdish", "tr": "Ben Kürdüm" } }
+          ]
+        },
+        {
+          "id": "s-u2-l1-e7",
+          "type": "free_text",
+          "vocabIds": ["s-min"],
+          "promptText": { "de": "Ich", "en": "I", "tr": "Ben" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Ich“ auf Sorani:", "en": "Type “I” in Sorani:", "tr": "Sorani “Ben” yaz:" },
+          "explanation": { "de": "„من“ bzw. „Min“.", "en": "“من” or “Min”.", "tr": "“من” veya “Min”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["من"], "hawar": ["Min"] }
+        },
+        {
+          "id": "s-u2-l1-e8",
+          "type": "free_text",
+          "vocabIds": ["s-to"],
+          "promptText": { "de": "Du", "en": "You", "tr": "Sen" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Du“ auf Sorani:", "en": "Type “You” in Sorani:", "tr": "Sorani “Sen” yaz:" },
+          "explanation": { "de": "Achte auf „ۆ“ in „تۆ“ bzw. „To“.", "en": "Watch “ۆ” in “تۆ” or “To”.", "tr": "“تۆ” / “To” yazımına dikkat et." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["تۆ"], "hawar": ["To"] }
+        },
+        {
+          "id": "s-u2-l1-e9",
+          "type": "free_text",
+          "vocabIds": ["s-nawit"],
+          "promptText": { "de": "Wie heißt du?", "en": "What is your name?", "tr": "Adın ne?" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe die Frage auf Sorani:", "en": "Type the question in Sorani:", "tr": "Soruyu Sorani yaz:" },
+          "explanation": { "de": "„ناوت چییە؟“ bzw. „Nawit çîye?“.", "en": "“ناوت چییە؟” or “Nawit çîye?”.", "tr": "“ناوت چییە؟” veya “Nawit çîye?”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["ناوت چییە"], "hawar": ["Nawit çîye"] }
+        },
+        {
+          "id": "s-u2-l1-e10",
+          "type": "free_text",
+          "vocabIds": ["s-minkurdim"],
+          "promptText": { "de": "Ich bin Kurde / Kurdin", "en": "I am Kurdish", "tr": "Ben Kürdüm" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe den Satz auf Sorani:", "en": "Type the sentence in Sorani:", "tr": "Cümleyi Sorani yaz:" },
+          "explanation": { "de": "„من کوردم“ bzw. „Min kurd im“.", "en": "“من کوردم” or “Min kurd im”.", "tr": "“من کوردم” veya “Min kurd im”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "arabic": ["من کوردم"], "hawar": ["Min kurd im"] }
+        }
+      ]
+    }
+  ]
+}

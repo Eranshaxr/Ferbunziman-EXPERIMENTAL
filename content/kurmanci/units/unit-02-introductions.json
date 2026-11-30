@@ -1,0 +1,161 @@
+{
+  "id": "k-u2",
+  "courseId": "kurmanci-a1",
+  "order": 2,
+  "title": { "de": "Sich vorstellen", "en": "Introducing Yourself", "tr": "Kendini Tanıtma" },
+  "description": {
+    "de": "Pronomen (ich, du), Namen nennen und nach der Herkunft fragen.",
+    "en": "Pronouns (I, you), sharing names, and asking where someone is from.",
+    "tr": "Zamirler (ben, sen), isim söyleme ve nereli olduğunu sorma."
+  },
+  "icon": "person",
+  "lessons": [
+    {
+      "id": "k-u2-l1",
+      "unitId": "k-u2",
+      "order": 3,
+      "title": { "de": "Ich, Du & Namen", "en": "I, You & Names", "tr": "Ben, Sen ve İsimler" },
+      "subtitle": { "de": "Ez, Tu, Navê min ... e", "en": "Ez, Tu, Navê min ... e", "tr": "Ez, Tu, Navê min ... e" },
+      "xpReward": 25,
+      "vocabIds": ["k-ez", "k-tu", "k-navemin", "k-navete", "k-jikudere", "k-ezkurdim"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u2-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": ["k-ez"],
+          "promptText": { "hawar": "Ez" },
+          "promptIsKurdish": true,
+          "instruction": { "de": "Was bedeutet „Ez“?", "en": "What does “Ez” mean?", "tr": "“Ez” ne demek?" },
+          "explanation": { "de": "„Ez“ bedeutet „Ich“.", "en": "“Ez” means “I”.", "tr": "“Ez” “Ben” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Ich", "en": "I", "tr": "Ben" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Du", "en": "You", "tr": "Sen" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Name", "en": "Name", "tr": "İsim" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u2-l1-e2",
+          "type": "multiple_choice",
+          "vocabIds": ["k-tu"],
+          "promptText": { "de": "Du", "en": "You", "tr": "Sen" },
+          "promptIsKurdish": false,
+          "instruction": { "de": "Wähle das passende Pronomen:", "en": "Choose the matching pronoun:", "tr": "Uygun zamiri seç:" },
+          "explanation": { "de": "„Tu“ bedeutet „Du“.", "en": "“Tu” means “You”.", "tr": "“Tu” “Sen” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": true, "text": { "hawar": "Ez" } },
+            { "id": "c2", "isKurdish": true, "text": { "hawar": "Tu" } },
+            { "id": "c3", "isKurdish": true, "text": { "hawar": "Na" } }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u2-l1-e3",
+          "type": "word_tiles",
+          "vocabIds": ["k-navemin"],
+          "promptText": { "de": "Mein Name ist Azad", "en": "My name is Azad", "tr": "Benim adım Azad" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Setze den Satz zusammen:", "en": "Build the sentence:", "tr": "Cümleyi kur:" },
+          "explanation": { "de": "„Navê min“ = mein Name, „e“ = ist.", "en": "“Navê min” = my name, “e” = is.", "tr": "“Navê min” = benim adım, “e” = -dir." },
+          "reviewStatus": "unverified",
+          "correctTokens": { "hawar": ["Navê", "min", "Azad", "e"] },
+          "distractorTokens": { "hawar": ["te", "tu"] }
+        },
+        {
+          "id": "k-u2-l1-e4",
+          "type": "word_tiles",
+          "vocabIds": ["k-navete"],
+          "promptText": { "de": "Wie heißt du?", "en": "What is your name?", "tr": "Adın ne?" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Ordne die Frage auf Kurmanci:", "en": "Order the question in Kurmanji:", "tr": "Kurmanci soruyu sırala:" },
+          "explanation": { "de": "„Navê te çi ye?“ fragt nach dem Namen.", "en": "“Navê te çi ye?” asks for someone's name.", "tr": "“Navê te çi ye?” isim sorar." },
+          "reviewStatus": "unverified",
+          "correctTokens": { "hawar": ["Navê", "te", "çi", "ye?"] },
+          "distractorTokens": { "hawar": ["min", "im"] }
+        },
+        {
+          "id": "k-u2-l1-e5",
+          "type": "listening",
+          "vocabIds": ["k-jikudere"],
+          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Tu ji ku derê yî?", "ttsIsEmergencyFallback": true },
+          "transcript": { "hawar": "Tu ji ku derê yî?" },
+          "instruction": { "de": "Höre zu und wähle den passenden Satz:", "en": "Listen and choose the matching sentence:", "tr": "Dinle ve uygun cümleyi seç:" },
+          "explanation": { "de": "„Tu ji ku derê yî?“ bedeutet „Woher kommst du?“.", "en": "“Tu ji ku derê yî?” means “Where are you from?”.", "tr": "“Tu ji ku derê yî?” “Nerelisin?” demektir." },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "text": { "hawar": "Tu ji ku derê yî?" } },
+            { "id": "c2", "text": { "hawar": "Navê te çi ye?" } },
+            { "id": "c3", "text": { "hawar": "Ez baş im" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u2-l1-e6",
+          "type": "pair_match",
+          "vocabIds": ["k-ez", "k-tu", "k-ezkurdim"],
+          "instruction": { "de": "Verbinde die Paare:", "en": "Match the pairs:", "tr": "Çiftleri eşleştir:" },
+          "explanation": { "de": "Ez = Ich, Tu = Du, Ez kurd im = Ich bin Kurde/Kurdin.", "en": "Ez = I, Tu = You, Ez kurd im = I am Kurdish.", "tr": "Ez = Ben, Tu = Sen, Ez kurd im = Ben Kürdüm." },
+          "reviewStatus": "unverified",
+          "pairs": [
+            { "id": "p1", "kurdish": { "hawar": "Ez" }, "translation": { "de": "Ich", "en": "I", "tr": "Ben" } },
+            { "id": "p2", "kurdish": { "hawar": "Tu" }, "translation": { "de": "Du", "en": "You", "tr": "Sen" } },
+            { "id": "p3", "kurdish": { "hawar": "Ez kurd im" }, "translation": { "de": "Ich bin Kurde", "en": "I am Kurdish", "tr": "Ben Kürdüm" } }
+          ]
+        },
+        {
+          "id": "k-u2-l1-e7",
+          "type": "free_text",
+          "vocabIds": ["k-ez"],
+          "promptText": { "de": "Ich", "en": "I", "tr": "Ben" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Ich“ auf Kurmanci:", "en": "Type “I” in Kurmanji:", "tr": "Kurmanci “Ben” yaz:" },
+          "explanation": { "de": "„Ez“ = Ich.", "en": "“Ez” = I.", "tr": "“Ez” = Ben." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Ez"] }
+        },
+        {
+          "id": "k-u2-l1-e8",
+          "type": "free_text",
+          "vocabIds": ["k-tu"],
+          "promptText": { "de": "Du", "en": "You", "tr": "Sen" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe „Du“ auf Kurmanci:", "en": "Type “You” in Kurmanji:", "tr": "Kurmanci “Sen” yaz:" },
+          "explanation": { "de": "„Tu“ = Du.", "en": "“Tu” = You.", "tr": "“Tu” = Sen." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Tu"] }
+        },
+        {
+          "id": "k-u2-l1-e9",
+          "type": "free_text",
+          "vocabIds": ["k-navete"],
+          "promptText": { "de": "Wie heißt du?", "en": "What is your name?", "tr": "Adın ne?" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe die Frage auf Kurmanci:", "en": "Type the question in Kurmanji:", "tr": "Soruyu Kurmanci yaz:" },
+          "explanation": { "de": "Achte auf „ê“ und „ç“: „Navê te çi ye?“.", "en": "Remember “ê” and “ç”: “Navê te çi ye?”.", "tr": "“ê” ve “ç” harflerine dikkat: “Navê te çi ye?”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Navê te çi ye"] }
+        },
+        {
+          "id": "k-u2-l1-e10",
+          "type": "free_text",
+          "vocabIds": ["k-ezkurdim"],
+          "promptText": { "de": "Ich bin Kurde / Kurdin", "en": "I am Kurdish", "tr": "Ben Kürdüm" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": { "de": "Schreibe den Satz auf Kurmanci:", "en": "Type the sentence in Kurmanji:", "tr": "Cümleyi Kurmanci yaz:" },
+          "explanation": { "de": "„Ez kurd im“.", "en": "“Ez kurd im”.", "tr": "“Ez kurd im”." },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Ez kurd im"] }
+        }
+      ]
+    }
+  ]
+}
