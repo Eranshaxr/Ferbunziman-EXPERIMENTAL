@@ -1,0 +1,92 @@
+{
+  "app": {
+    "name": "Ferbunziman",
+    "tagline": "Learn Kurdish step by step",
+    "unverifiedBadge": "Unverified (awaiting native speaker review)",
+    "ttsFallbackNotice": "Fallback: synthetic voice (native recording pending)"
+  },
+  "onboarding": {
+    "welcome": "Welcome to Ferbunziman",
+    "subtitle": "Learn Kurmanji or Sorani playfully – A1 to A2.",
+    "chooseSourceLang": "Your native / source language",
+    "chooseDialect": "Which dialect would you like to learn?",
+    "kurmanciDesc": "Latin Hawar script (LTR) · ç ê î ş û",
+    "soraniDesc": "Arabic-Persian script (RTL) & Hawar script · ڕ ڵ ۆ ێ ە",
+    "chooseSoraniScript": "Preferred script for Sorani",
+    "scriptArabic": "Arabic-Persian (RTL)",
+    "scriptHawar": "Hawar / Latin (LTR)",
+    "chooseDailyGoal": "Your daily goal",
+    "minutesPerDay": "{{min}} min / day",
+    "startLearning": "Start learning"
+  },
+  "nav": {
+    "learn": "Learn",
+    "review": "Review",
+    "profile": "Profile"
+  },
+  "path": {
+    "unit": "Unit {{number}}",
+    "lesson": "Lesson {{number}}",
+    "start": "Start",
+    "repeat": "Practice",
+    "locked": "Complete the previous lesson",
+    "dailyGoal": "Daily goal: {{current}} / {{target}} XP",
+    "switchScript": "Switch script",
+    "courseTitle": "Course {{level}}",
+    "noHeartsTitle": "Out of hearts",
+    "noHeartsDesc": "Practice in Review or refill your hearts to continue.",
+    "refillHearts": "Refill hearts (practice mode)"
+  },
+  "lesson": {
+    "check": "Check",
+    "continue": "Continue",
+    "quit": "Quit",
+    "correct": "Correct!",
+    "incorrect": "Not quite right",
+    "almostDiacritics": "Almost! Watch Kurdish special letters (e.g. ç, ş, ê or ڕ, ڵ, ە).",
+    "correctSolution": "Correct solution:",
+    "typePlaceholder": "Type your answer...",
+    "tapWordsHint": "Tap the word tiles in the correct order:",
+    "playAudio": "Play audio",
+    "playSlow": "Slow",
+    "completedTitle": "Lesson complete!",
+    "completedSubtitle": "Great job – your progress has been saved.",
+    "earnedXp": "+{{xp}} XP",
+    "accuracy": "Accuracy: {{percent}}%",
+    "retryMistakesIntro": "Reviewing exercises you missed",
+    "backToPath": "Back to learning path",
+    "pairsLeft": "Match each Kurdish word with its translation."
+  },
+  "review": {
+    "title": "Review (Spaced Repetition)",
+    "dueCount": "{{count}} words due",
+    "emptyTitle": "All caught up!",
+    "emptyDesc": "No missed words are currently due for review.",
+    "startReview": "Start review",
+    "boxLabel": "Box {{box}}"
+  },
+  "profile": {
+    "title": "Your Profile",
+    "totalXp": "Total XP",
+    "streak": "Day Streak",
+    "days": "{{count}} days",
+    "learnedWords": "Words learned",
+    "completedLessons": "Lessons completed",
+    "settings": "Settings",
+    "sourceLanguage": "Source language",
+    "activeDialect": "Active course",
+    "soraniScript": "Sorani script",
+    "fontScale": "Font scale (Accessibility)",
+    "accountSync": "Account & Cloud Sync",
+    "guestMode": "Local guest mode active",
+    "signedInAs": "Signed in as {{email}}",
+    "emailPlaceholder": "Email address",
+    "passwordPlaceholder": "Password (min 6 chars)",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "signOut": "Sign out",
+    "syncNow": "Sync now",
+    "syncLocalNote": "Supabase sync is ready. Without configured .env keys, progress stays saved locally.",
+    "resetProgress": "Reset progress"
+  }
+}

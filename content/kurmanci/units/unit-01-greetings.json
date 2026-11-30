@@ -1,0 +1,508 @@
+{
+  "id": "k-u1",
+  "courseId": "kurmanci-a1",
+  "order": 1,
+  "title": {
+    "de": "Begrüßung & Höflichkeit",
+    "en": "Greetings & Politeness",
+    "tr": "Selamlaşma ve Nezaket"
+  },
+  "description": {
+    "de": "Erste Grußformeln, Danke sagen und fragen, wie es jemandem geht.",
+    "en": "First greetings, saying thank you, and asking how someone is.",
+    "tr": "İlk selamlaşmalar, teşekkür etme ve hal hatır sorma."
+  },
+  "icon": "wave",
+  "lessons": [
+    {
+      "id": "k-u1-l1",
+      "unitId": "k-u1",
+      "order": 1,
+      "title": {
+        "de": "Hallo & Guten Tag",
+        "en": "Hello & Good day",
+        "tr": "Merhaba ve İyi günler"
+      },
+      "subtitle": {
+        "de": "Silav, Rojbaş, Spas",
+        "en": "Silav, Rojbaş, Spas",
+        "tr": "Silav, Rojbaş, Spas"
+      },
+      "xpReward": 20,
+      "vocabIds": ["k-silav", "k-rojbas", "k-sibehbas", "k-sevbas", "k-spas"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u1-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": ["k-silav"],
+          "promptText": { "hawar": "Silav" },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?"
+          },
+          "explanation": {
+            "de": "„Silav“ ist die allgemeine Begrüßung auf Kurmanci („Hallo“).",
+            "en": "“Silav” is the standard greeting in Kurmanji (“Hello”).",
+            "tr": "“Silav” Kurmanci'de genel selamlaşma sözüdür (“Merhaba”)."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u1-l1-e2",
+          "type": "multiple_choice",
+          "vocabIds": ["k-rojbas"],
+          "promptText": { "de": "Guten Tag", "en": "Good day", "tr": "İyi günler" },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Wähle die passende Übersetzung auf Kurmanci:",
+            "en": "Choose the matching Kurmanji translation:",
+            "tr": "Uygun Kurmanci çeviriyi seç:"
+          },
+          "explanation": {
+            "de": "„Roj“ bedeutet Tag und „baş“ gut – zusammen „Rojbaş“.",
+            "en": "“Roj” means day and “baş” means good — together “Rojbaş”.",
+            "tr": "“Roj” gün ve “baş” iyi demektir — birlikte “Rojbaş”."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": true, "text": { "hawar": "Şev baş" } },
+            { "id": "c2", "isKurdish": true, "text": { "hawar": "Rojbaş" } },
+            { "id": "c3", "isKurdish": true, "text": { "hawar": "Spas" } }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u1-l1-e3",
+          "type": "word_tiles",
+          "vocabIds": ["k-sibehbas"],
+          "promptText": { "de": "Guten Morgen", "en": "Good morning", "tr": "Günaydın" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Setze die Begrüßung zusammen:",
+            "en": "Assemble the greeting:",
+            "tr": "Selamlaşmayı oluştur:"
+          },
+          "explanation": {
+            "de": "„Sibeh baş“ heißt wörtlich „guter Morgen“.",
+            "en": "“Sibeh baş” literally means “good morning”.",
+            "tr": "“Sibeh baş” kelime anlamıyla “iyi sabah” demektir."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": { "hawar": ["Sibeh", "baş"] },
+          "distractorTokens": { "hawar": ["Şev", "na"] }
+        },
+        {
+          "id": "k-u1-l1-e4",
+          "type": "multiple_choice",
+          "vocabIds": ["k-spas"],
+          "promptText": { "hawar": "Spas" },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet „Spas“?",
+            "en": "What does “Spas” mean?",
+            "tr": "“Spas” ne demek?"
+          },
+          "explanation": {
+            "de": "„Spas“ bedeutet „Danke“.",
+            "en": "“Spas” means “Thank you”.",
+            "tr": "“Spas” “Teşekkürler” demektir."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Nein", "en": "No", "tr": "Hayır" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" } }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u1-l1-e5",
+          "type": "word_tiles",
+          "vocabIds": ["k-sevbas"],
+          "promptText": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wörter auf Kurmanci:",
+            "en": "Order the Kurmanji words:",
+            "tr": "Kurmanci kelimeleri sırala:"
+          },
+          "explanation": {
+            "de": "„Şev“ ist die Nacht; „Şev baş“ bedeutet „Gute Nacht“.",
+            "en": "“Şev” means night; “Şev baş” means “Good night”.",
+            "tr": "“Şev” gece demektir; “Şev baş” “İyi geceler” anlamına gelir."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": { "hawar": ["Şev", "baş"] },
+          "distractorTokens": { "hawar": ["Sibeh", "spas"] }
+        },
+        {
+          "id": "k-u1-l1-e6",
+          "type": "free_text",
+          "vocabIds": ["k-silav"],
+          "promptText": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe das Wort auf Kurmanci:",
+            "en": "Type the word in Kurmanji:",
+            "tr": "Kelimeyi Kurmanci yaz:"
+          },
+          "explanation": {
+            "de": "„Silav“ wird ohne Sonderzeichen geschrieben.",
+            "en": "“Silav” is written without special accents.",
+            "tr": "“Silav” özel aksan olmadan yazılır."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Silav"] }
+        },
+        {
+          "id": "k-u1-l1-e7",
+          "type": "free_text",
+          "vocabIds": ["k-rojbas"],
+          "promptText": { "de": "Guten Tag", "en": "Good day", "tr": "İyi günler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci (nutze bei Bedarf die Sonderzeichen-Leiste):",
+            "en": "Type in Kurmanji (use the special letter bar if needed):",
+            "tr": "Kurmanci yaz (gerekirse özel harf çubuğunu kullan):"
+          },
+          "explanation": {
+            "de": "Achte auf das „ş“ am Ende von „Rojbaş“.",
+            "en": "Note the “ş” at the end of “Rojbaş”.",
+            "tr": "“Rojbaş” kelimesinin sonundaki “ş” harfine dikkat et."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Rojbaş", "Roj baş"] }
+        },
+        {
+          "id": "k-u1-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": ["k-silav", "k-spas"],
+          "promptText": { "hawar": "Silav, spas!" },
+          "promptIsKurdish": true,
+          "answerIsKurdish": false,
+          "instruction": {
+            "de": "Übersetze ins Deutsche:",
+            "en": "Translate into English:",
+            "tr": "Türkçeye çevir:"
+          },
+          "explanation": {
+            "de": "„Silav“ = Hallo, „spas“ = danke.",
+            "en": "“Silav” = Hello, “spas” = thank you.",
+            "tr": "“Silav” = Merhaba, “spas” = teşekkürler."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "source": {
+              "de": ["Hallo", "danke"],
+              "en": ["Hello", "thank", "you"],
+              "tr": ["Merhaba", "teşekkürler"]
+            }
+          },
+          "distractorTokens": {
+            "source": {
+              "de": ["Nacht", "nein"],
+              "en": ["night", "no"],
+              "tr": ["gece", "hayır"]
+            }
+          }
+        },
+        {
+          "id": "k-u1-l1-e9",
+          "type": "free_text",
+          "vocabIds": ["k-spas"],
+          "promptText": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe die Übersetzung auf Kurmanci:",
+            "en": "Type the Kurmanji translation:",
+            "tr": "Kurmanci çevirisini yaz:"
+          },
+          "explanation": {
+            "de": "„Spas“ heißt Danke.",
+            "en": "“Spas” means thank you.",
+            "tr": "“Spas” teşekkürler demektir."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Spas"] }
+        },
+        {
+          "id": "k-u1-l1-e10",
+          "type": "free_text",
+          "vocabIds": ["k-sevbas"],
+          "promptText": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe „Gute Nacht“ auf Kurmanci:",
+            "en": "Type “Good night” in Kurmanji:",
+            "tr": "Kurmanci olarak “İyi geceler” yaz:"
+          },
+          "explanation": {
+            "de": "Beide Wörter enthalten „ş“: „Şev baş“.",
+            "en": "Both words contain “ş”: “Şev baş”.",
+            "tr": "İki kelimede de “ş” var: “Şev baş”."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Şev baş"] }
+        }
+      ]
+    },
+    {
+      "id": "k-u1-l2",
+      "unitId": "k-u1",
+      "order": 2,
+      "title": {
+        "de": "Wie geht es dir?",
+        "en": "How are you?",
+        "tr": "Nasılsın?"
+      },
+      "subtitle": {
+        "de": "Çawa yî?, Ez baş im, Erê, Na",
+        "en": "Çawa yî?, Ez baş im, Erê, Na",
+        "tr": "Çawa yî?, Ez baş im, Erê, Na"
+      },
+      "xpReward": 25,
+      "vocabIds": ["k-cawayi", "k-ezbasim", "k-ere", "k-na", "k-bixerhati"],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u1-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": ["k-cawayi"],
+          "promptText": { "hawar": "Çawa yî?" },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet diese Frage?",
+            "en": "What does this question mean?",
+            "tr": "Bu soru ne anlama geliyor?"
+          },
+          "explanation": {
+            "de": "„Çawa yî?“ bedeutet „Wie geht es dir?“.",
+            "en": "“Çawa yî?” means “How are you?”.",
+            "tr": "“Çawa yî?” “Nasılsın?” demektir."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": false, "text": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" } },
+            { "id": "c2", "isKurdish": false, "text": { "de": "Guten Morgen", "en": "Good morning", "tr": "Günaydın" } },
+            { "id": "c3", "isKurdish": false, "text": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" } }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u1-l2-e2",
+          "type": "word_tiles",
+          "vocabIds": ["k-ezbasim"],
+          "promptText": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Baue die Antwort zusammen:",
+            "en": "Build the reply:",
+            "tr": "Cevabı oluştur:"
+          },
+          "explanation": {
+            "de": "„Ez“ = ich, „baş“ = gut, „im“ = bin → „Ez baş im“.",
+            "en": "“Ez” = I, “baş” = good/well, “im” = am → “Ez baş im”.",
+            "tr": "“Ez” = ben, “baş” = iyi, “im” = -im → “Ez baş im”."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": { "hawar": ["Ez", "baş", "im"] },
+          "distractorTokens": { "hawar": ["yî", "na"] }
+        },
+        {
+          "id": "k-u1-l2-e3",
+          "type": "multiple_choice",
+          "vocabIds": ["k-ere"],
+          "promptText": { "de": "Ja", "en": "Yes", "tr": "Evet" },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Wähle das passende Wort:",
+            "en": "Choose the matching word:",
+            "tr": "Uygun kelimeyi seç:"
+          },
+          "explanation": {
+            "de": "„Erê“ heißt Ja, „Na“ heißt Nein.",
+            "en": "“Erê” means Yes, “Na” means No.",
+            "tr": "“Erê” Evet, “Na” Hayır demektir."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            { "id": "c1", "isKurdish": true, "text": { "hawar": "Na" } },
+            { "id": "c2", "isKurdish": true, "text": { "hawar": "Erê" } },
+            { "id": "c3", "isKurdish": true, "text": { "hawar": "Spas" } }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u1-l2-e4",
+          "type": "word_tiles",
+          "vocabIds": ["k-bixerhati"],
+          "promptText": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wörter zu „Willkommen“:",
+            "en": "Order the words for “Welcome”:",
+            "tr": "“Hoş geldin” için kelimeleri sırala:"
+          },
+          "explanation": {
+            "de": "„Bi xêr hatî“ heißt „Willkommen“ (an eine Person).",
+            "en": "“Bi xêr hatî” means “Welcome” (singular).",
+            "tr": "“Bi xêr hatî” tek kişiye “Hoş geldin” demektir."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": { "hawar": ["Bi", "xêr", "hatî"] },
+          "distractorTokens": { "hawar": ["baş", "ez"] }
+        },
+        {
+          "id": "k-u1-l2-e5",
+          "type": "free_text",
+          "vocabIds": ["k-na"],
+          "promptText": { "de": "Nein", "en": "No", "tr": "Hayır" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Write in Kurmanji:",
+            "tr": "Kurmanci yaz:"
+          },
+          "explanation": {
+            "de": "„Na“ heißt Nein.",
+            "en": "“Na” means No.",
+            "tr": "“Na” Hayır demektir."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Na"] }
+        },
+        {
+          "id": "k-u1-l2-e6",
+          "type": "free_text",
+          "vocabIds": ["k-ezbasim"],
+          "promptText": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe den Satz auf Kurmanci:",
+            "en": "Type the sentence in Kurmanji:",
+            "tr": "Cümleyi Kurmanci yaz:"
+          },
+          "explanation": {
+            "de": "„Ez baş im“.",
+            "en": "“Ez baş im”.",
+            "tr": "“Ez baş im”."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Ez baş im"] }
+        },
+        {
+          "id": "k-u1-l2-e7",
+          "type": "free_text",
+          "vocabIds": ["k-cawayi"],
+          "promptText": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe die Frage auf Kurmanci:",
+            "en": "Type the question in Kurmanji:",
+            "tr": "Soruyu Kurmanci yaz:"
+          },
+          "explanation": {
+            "de": "Achte auf „ç“ und „î“ in „Çawa yî?“.",
+            "en": "Watch “ç” and “î” in “Çawa yî?”.",
+            "tr": "“Çawa yî?” içinde “ç” ve “î” harflerine dikkat et."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Çawa yî"] }
+        },
+        {
+          "id": "k-u1-l2-e8",
+          "type": "free_text",
+          "vocabIds": ["k-ere"],
+          "promptText": { "de": "Ja", "en": "Yes", "tr": "Evet" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe „Ja“ auf Kurmanci:",
+            "en": "Type “Yes” in Kurmanji:",
+            "tr": "Kurmanci olarak “Evet” yaz:"
+          },
+          "explanation": {
+            "de": "Achte auf das „ê“ in „Erê“.",
+            "en": "Remember the “ê” in “Erê”.",
+            "tr": "“Erê” içindeki “ê” harfini unutma."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Erê"] }
+        },
+        {
+          "id": "k-u1-l2-e9",
+          "type": "word_tiles",
+          "vocabIds": ["k-cawayi"],
+          "promptText": { "hawar": "Çawa yî?" },
+          "promptIsKurdish": true,
+          "answerIsKurdish": false,
+          "instruction": {
+            "de": "Übersetze in deine Sprache:",
+            "en": "Translate into your language:",
+            "tr": "Kendi diline çevir:"
+          },
+          "explanation": {
+            "de": "„Çawa yî?“ bedeutet „Wie geht es dir?“.",
+            "en": "“Çawa yî?” means “How are you?”.",
+            "tr": "“Çawa yî?” “Nasılsın?” demektir."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "source": {
+              "de": ["Wie", "geht", "es", "dir"],
+              "en": ["How", "are", "you"],
+              "tr": ["Nasılsın"]
+            }
+          },
+          "distractorTokens": {
+            "source": {
+              "de": ["gut", "danke"],
+              "en": ["fine", "thanks"],
+              "tr": ["iyiyim", "teşekkürler"]
+            }
+          }
+        },
+        {
+          "id": "k-u1-l2-e10",
+          "type": "free_text",
+          "vocabIds": ["k-bixerhati"],
+          "promptText": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe „Willkommen“ auf Kurmanci:",
+            "en": "Type “Welcome” in Kurmanji:",
+            "tr": "Kurmanci olarak “Hoş geldin” yaz:"
+          },
+          "explanation": {
+            "de": "„Bi xêr hatî“ nutzt „ê“ und „î“.",
+            "en": "“Bi xêr hatî” uses “ê” and “î”.",
+            "tr": "“Bi xêr hatî” içinde “ê” ve “î” harfleri vardır."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": { "hawar": ["Bi xêr hatî"] }
+        }
+      ]
+    }
+  ]
+}

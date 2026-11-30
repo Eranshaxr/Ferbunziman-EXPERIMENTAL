@@ -1,0 +1,18 @@
+{
+  "id": "kurmanci-a1",
+  "dialect": "kurmanci",
+  "level": "A1",
+  "title": {
+    "de": "Kurmanci A1 – Grundlagen",
+    "en": "Kurmanji A1 – Foundations",
+    "tr": "Kurmanci A1 – Temeller"
+  },
+  "description": {
+    "de": "Alltagsbegrüßungen, Vorstellen, Zahlen, Familie sowie Essen & Trinken in Hawar-Schrift.",
+    "en": "Everyday greetings, introductions, numbers, family, and food & drink in Hawar script.",
+    "tr": "Hawar alfabesiyle günlük selamlaşmalar, tanışma, sayılar, aile ve yeme-içme."
+  },
+  "supportedScripts": ["hawar"],
+  "defaultScript": "hawar",
+  "unitFiles": ["unit-01-greetings.json"]
+}

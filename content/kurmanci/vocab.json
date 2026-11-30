@@ -1,0 +1,142 @@
+{
+  "k-silav": {
+    "id": "k-silav",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Silav" },
+    "translations": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Silav",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "greeting",
+    "reviewStatus": "unverified"
+  },
+  "k-rojbas": {
+    "id": "k-rojbas",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Rojbaş" },
+    "translations": { "de": "Guten Tag", "en": "Good day", "tr": "İyi günler" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Rojbaş",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "greeting",
+    "reviewStatus": "unverified"
+  },
+  "k-sibehbas": {
+    "id": "k-sibehbas",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Sibeh baş" },
+    "translations": { "de": "Guten Morgen", "en": "Good morning", "tr": "Günaydın" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Sibeh baş",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "greeting",
+    "reviewStatus": "unverified"
+  },
+  "k-sevbas": {
+    "id": "k-sevbas",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Şev baş" },
+    "translations": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Şev baş",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "greeting",
+    "reviewStatus": "unverified"
+  },
+  "k-spas": {
+    "id": "k-spas",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Spas" },
+    "translations": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Spas",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-cawayi": {
+    "id": "k-cawayi",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Çawa yî?" },
+    "translations": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Çawa yî",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-ezbasim": {
+    "id": "k-ezbasim",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Ez baş im" },
+    "translations": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Ez baş im",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-ere": {
+    "id": "k-ere",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Erê" },
+    "translations": { "de": "Ja", "en": "Yes", "tr": "Evet" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Erê",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-na": {
+    "id": "k-na",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Na" },
+    "translations": { "de": "Nein", "en": "No", "tr": "Hayır" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Na",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "phrase",
+    "reviewStatus": "unverified"
+  },
+  "k-bixerhati": {
+    "id": "k-bixerhati",
+    "dialect": "kurmanci",
+    "text": { "hawar": "Bi xêr hatî" },
+    "translations": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Bi xêr hatî",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "greeting",
+    "reviewStatus": "unverified"
+  }
+}

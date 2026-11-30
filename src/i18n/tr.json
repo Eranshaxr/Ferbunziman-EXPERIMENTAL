@@ -1,0 +1,92 @@
+{
+  "app": {
+    "name": "Ferbunziman",
+    "tagline": "Adım adım Kürtçe öğren",
+    "unverifiedBadge": "Kontrol edilmedi (ana dili konuşan onayı bekliyor)",
+    "ttsFallbackNotice": "Acil çözüm: sentetik ses (ana dili kaydı bekleniyor)"
+  },
+  "onboarding": {
+    "welcome": "Ferbunziman'a Hoş Geldin",
+    "subtitle": "Kurmanci veya Sorani lehçesini A1–A2 seviyesinde öğren.",
+    "chooseSourceLang": "Kaynak dilin",
+    "chooseDialect": "Hangi lehçeyi öğrenmek istiyorsun?",
+    "kurmanciDesc": "Latin Hawar alfabesi (LTR) · ç ê î ş û",
+    "soraniDesc": "Arap-Fars alfabesi (RTL) ve Hawar alfabesi · ڕ ڵ ۆ ێ ە",
+    "chooseSoraniScript": "Sorani için tercih edilen alfabe",
+    "scriptArabic": "Arap-Fars (RTL)",
+    "scriptHawar": "Hawar / Latin (LTR)",
+    "chooseDailyGoal": "Günlük hedefin",
+    "minutesPerDay": "Günde {{min}} dk",
+    "startLearning": "Öğrenmeye başla"
+  },
+  "nav": {
+    "learn": "Öğren",
+    "review": "Tekrar",
+    "profile": "Profil"
+  },
+  "path": {
+    "unit": "Ünite {{number}}",
+    "lesson": "Ders {{number}}",
+    "start": "Başla",
+    "repeat": "Tekrar et",
+    "locked": "Önceki dersi tamamla",
+    "dailyGoal": "Günlük hedef: {{current}} / {{target}} XP",
+    "switchScript": "Alfabeyi değiştir",
+    "courseTitle": "Kurs {{level}}",
+    "noHeartsTitle": "Canın kalmadı",
+    "noHeartsDesc": "Devam etmek için Tekrar bölümünde çalış veya canlarını yenile.",
+    "refillHearts": "Canları yenile (çalışma modu)"
+  },
+  "lesson": {
+    "check": "Kontrol et",
+    "continue": "Devam et",
+    "quit": "Çık",
+    "correct": "Doğru!",
+    "incorrect": "Tam değil",
+    "almostDiacritics": "Çok yaklaştın! Özel harflere dikkat et (örn. ç, ş, ê veya ڕ, ڵ, ە).",
+    "correctSolution": "Doğru cevap:",
+    "typePlaceholder": "Cevabını yaz...",
+    "tapWordsHint": "Kelime kartlarına doğru sırayla dokun:",
+    "playAudio": "Sesi oynat",
+    "playSlow": "Yavaş",
+    "completedTitle": "Ders tamamlandı!",
+    "completedSubtitle": "Harika iş – ilerlemen kaydedildi.",
+    "earnedXp": "+{{xp}} XP",
+    "accuracy": "Doğruluk: %{{percent}}",
+    "retryMistakesIntro": "Hatalı sorular tekrar ediliyor",
+    "backToPath": "Öğrenme yoluna dön",
+    "pairsLeft": "Her Kürtçe kelimeyi çevirisiyle eşleştir."
+  },
+  "review": {
+    "title": "Tekrar (Aralıklı Tekrar)",
+    "dueCount": "{{count}} kelime bekliyor",
+    "emptyTitle": "Hepsi tamam!",
+    "emptyDesc": "Şu anda tekrar edilecek hatalı kelime yok.",
+    "startReview": "Tekrarı başlat",
+    "boxLabel": "Seviye {{box}}"
+  },
+  "profile": {
+    "title": "Profilin",
+    "totalXp": "Toplam XP",
+    "streak": "Günlük Seri",
+    "days": "{{count}} gün",
+    "learnedWords": "Öğrenilen kelimeler",
+    "completedLessons": "Tamamlanan dersler",
+    "settings": "Ayarlar",
+    "sourceLanguage": "Kaynak dil",
+    "activeDialect": "Aktif kurs",
+    "soraniScript": "Sorani alfabesi",
+    "fontScale": "Yazı boyutu (Erişilebilirlik)",
+    "accountSync": "Hesap ve Bulut Senkronizasyonu",
+    "guestMode": "Yerel misafir modu aktif",
+    "signedInAs": "{{email}} olarak giriş yapıldı",
+    "emailPlaceholder": "E-posta adresi",
+    "passwordPlaceholder": "Şifre (en az 6 karakter)",
+    "signIn": "Giriş yap",
+    "signUp": "Kayıt ol",
+    "signOut": "Çıkış yap",
+    "syncNow": "Şimdi senkronize et",
+    "syncLocalNote": "Supabase senkronizasyonu hazır. .env anahtarları olmadan ilerleme yerel olarak kaydedilir.",
+    "resetProgress": "İlerlemeyi sıfırla"
+  }
+}

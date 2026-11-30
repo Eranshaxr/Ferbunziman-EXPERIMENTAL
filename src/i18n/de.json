@@ -1,0 +1,92 @@
+{
+  "app": {
+    "name": "Ferbunziman",
+    "tagline": "Kurdisch Schritt für Schritt lernen",
+    "unverifiedBadge": "Ungeprüft (Muttersprachler-Review offen)",
+    "ttsFallbackNotice": "Notlösung: synthetische Stimme (Muttersprachler-Audio fehlt)"
+  },
+  "onboarding": {
+    "welcome": "Willkommen bei Ferbunziman",
+    "subtitle": "Lerne Kurmanci oder Sorani spielerisch – A1 bis A2.",
+    "chooseSourceLang": "Deine Ausgangssprache",
+    "chooseDialect": "Welchen Dialekt möchtest du lernen?",
+    "kurmanciDesc": "Lateinische Hawar-Schrift (LTR) · ç ê î ş û",
+    "soraniDesc": "Arabisch-persische Schrift (RTL) & Hawar-Schrift · ڕ ڵ ۆ ێ ە",
+    "chooseSoraniScript": "Bevorzugte Schrift für Sorani",
+    "scriptArabic": "Arabisch-Persisch (RTL)",
+    "scriptHawar": "Hawar / Lateinisch (LTR)",
+    "chooseDailyGoal": "Dein Tagesziel",
+    "minutesPerDay": "{{min}} Min / Tag",
+    "startLearning": "Jetzt starten"
+  },
+  "nav": {
+    "learn": "Lernen",
+    "review": "Wiederholen",
+    "profile": "Profil"
+  },
+  "path": {
+    "unit": "Einheit {{number}}",
+    "lesson": "Lektion {{number}}",
+    "start": "Starten",
+    "repeat": "Üben",
+    "locked": "Vorherige Lektion abschließen",
+    "dailyGoal": "Tagesziel: {{current}} / {{target}} XP",
+    "switchScript": "Schrift wechseln",
+    "courseTitle": "Kurs {{level}}",
+    "noHeartsTitle": "Keine Herzen übrig",
+    "noHeartsDesc": "Übe im Wiederholungsbereich oder fülle deine Herzen auf, um weiterzumachen.",
+    "refillHearts": "Herzen auffüllen (Übungsmodus)"
+  },
+  "lesson": {
+    "check": "Prüfen",
+    "continue": "Weiter",
+    "quit": "Beenden",
+    "correct": "Richtig!",
+    "incorrect": "Nicht ganz richtig",
+    "almostDiacritics": "Fast richtig! Achte auf kurdische Sonderzeichen (z. B. ç, ş, ê oder ڕ, ڵ, ە).",
+    "correctSolution": "Richtige Lösung:",
+    "typePlaceholder": "Antwort eingeben...",
+    "tapWordsHint": "Tippe die Wortbausteine in der richtigen Reihenfolge an:",
+    "playAudio": "Audio abspielen",
+    "playSlow": "Langsam",
+    "completedTitle": "Lektion abgeschlossen!",
+    "completedSubtitle": "Stark gemacht – deine Fortschritte wurden gespeichert.",
+    "earnedXp": "+{{xp}} XP",
+    "accuracy": "Genauigkeit: {{percent}}%",
+    "retryMistakesIntro": "Wiederholung: falsch beantwortete Aufgaben",
+    "backToPath": "Zurück zum Lernpfad",
+    "pairsLeft": "Verbinde jeweils ein kurdisches Wort mit seiner Übersetzung."
+  },
+  "review": {
+    "title": "Wiederholung (Spaced Repetition)",
+    "dueCount": "{{count}} fällige Wörter",
+    "emptyTitle": "Alles aufgefrischt!",
+    "emptyDesc": "Aktuell stehen keine falsch beantworteten Wörter zur Wiederholung an.",
+    "startReview": "Wiederholung starten",
+    "boxLabel": "Stufe {{box}}"
+  },
+  "profile": {
+    "title": "Dein Profil",
+    "totalXp": "Gesamt-XP",
+    "streak": "Tagesserie",
+    "days": "{{count}} Tage",
+    "learnedWords": "Gelernte Wörter",
+    "completedLessons": "Abgeschlossene Lektionen",
+    "settings": "Einstellungen",
+    "sourceLanguage": "Ausgangssprache",
+    "activeDialect": "Aktiver Kurs",
+    "soraniScript": "Sorani-Schrift",
+    "fontScale": "Schriftgröße (Barrierefreiheit)",
+    "accountSync": "Account & Cloud-Sync",
+    "guestMode": "Lokaler Gast-Modus aktiv",
+    "signedInAs": "Angemeldet als {{email}}",
+    "emailPlaceholder": "E-Mail-Adresse",
+    "passwordPlaceholder": "Passwort (min. 6 Zeichen)",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "signOut": "Abmelden",
+    "syncNow": "Jetzt synchronisieren",
+    "syncLocalNote": "Supabase-Sync ist vorbereitet. Ohne konfigurierte .env-Keys werden Fortschritte lokal gespeichert.",
+    "resetProgress": "Fortschritt zurücksetzen"
+  }
+}
