@@ -1,9 +1,10 @@
-import React, { useMemo, useState } from 'react';
+﻿import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { getDueSrsCards } from '../engine/srs';
 import {
   HAWAR_SPECIAL_CHARS,
+  LATIN_BASE_CHARS,
   SORANI_ARABIC_SPECIAL_CHARS,
   compareAnswerWithAccepted,
   getEffectiveScript,
@@ -49,6 +50,8 @@ export const ReviewScreen: React.FC = () => {
   const currentVocab = currentCard ? getVocabItem(activeDialect, currentCard.vocabId) : undefined;
 
   const specialChars = inputIsRtl ? SORANI_ARABIC_SPECIAL_CHARS : HAWAR_SPECIAL_CHARS;
+  // Show full a-z row for Hawar script (Kurmanci + Sorani Hawar)
+  const showLatinBaseRow = !inputIsRtl;
 
   const handleCheck = () => {
     if (!currentVocab) return;
@@ -84,7 +87,7 @@ export const ReviewScreen: React.FC = () => {
     return (
       <ScrollView contentContainerStyle={styles.container}>
         <View style={styles.emptyCard}>
-          <Text style={styles.emptyEmoji}>✨</Text>
+          <Text style={styles.emptyEmoji}>âœ¨</Text>
           <Text style={[styles.emptyTitle, { fontSize: 20 * fontScale }]}>
             {t('review.emptyTitle')}
           </Text>
@@ -174,6 +177,53 @@ export const ReviewScreen: React.FC = () => {
         ]}
       />
 
+      {showLatinBaseRow && (
+        <View style={styles.specialBar}>
+          <View style={styles.keyRow}>
+            {(LATIN_BASE_CHARS.slice(0, 13) as readonly string[]).map((ch) => (
+              <Pressable
+                key={ch}
+                disabled={feedback !== 'none'}
+                onPress={() => setAnswerText((prev) => `${prev}${ch}`)}
+                style={[styles.charBtn, styles.charBtnSmall]}
+                accessibilityLabel={`Insert ${ch}`}
+              >
+                <Text style={{ fontSize: 14 * fontScale, color: UI_COLORS.text }}>{ch}</Text>
+              </Pressable>
+            ))}
+          </View>
+          <View style={styles.keyRow}>
+            {(LATIN_BASE_CHARS.slice(13) as readonly string[]).map((ch) => (
+              <Pressable
+                key={ch}
+                disabled={feedback !== 'none'}
+                onPress={() => setAnswerText((prev) => `${prev}${ch}`)}
+                style={[styles.charBtn, styles.charBtnSmall]}
+                accessibilityLabel={`Insert ${ch}`}
+              >
+                <Text style={{ fontSize: 14 * fontScale, color: UI_COLORS.text }}>{ch}</Text>
+              </Pressable>
+            ))}
+            <Pressable
+              disabled={feedback !== 'none'}
+              onPress={() => setAnswerText((prev) => `${prev} `)}
+              style={[styles.charBtn, styles.spaceKey]}
+              accessibilityLabel="Insert space"
+            >
+              <Text style={{ fontSize: 12 * fontScale, color: UI_COLORS.text }}>␣</Text>
+            </Pressable>
+            <Pressable
+              disabled={feedback !== 'none'}
+              onPress={() => setAnswerText((prev) => prev.slice(0, -1))}
+              style={[styles.charBtn, styles.charBtnSmall]}
+              accessibilityLabel="Backspace"
+            >
+              <Text style={{ fontSize: 14 * fontScale, color: UI_COLORS.text }}>⌫</Text>
+            </Pressable>
+          </View>
+        </View>
+      )}
+
       <View style={[styles.specialBar, { flexDirection: inputIsRtl ? 'row-reverse' : 'row' }]}>
         {specialChars.map((ch) => (
           <Pressable
@@ -211,7 +261,7 @@ export const ReviewScreen: React.FC = () => {
               { color: feedback === 'correct' ? UI_COLORS.success : UI_COLORS.error },
             ]}
           >
-            {feedback === 'correct' ? `✓ ${t('lesson.correct')}` : `✕ ${t('lesson.incorrect')}`}
+            {feedback === 'correct' ? `âœ“ ${t('lesson.correct')}` : `âœ• ${t('lesson.incorrect')}`}
           </Text>
           {hintDiacritics && (
             <Text style={styles.hintText}>{t('lesson.almostDiacritics')}</Text>
@@ -341,6 +391,13 @@ const styles = StyleSheet.create({
     gap: 8,
     justifyContent: 'center',
   },
+  keyRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 5,
+    justifyContent: 'center',
+    width: '100%',
+  },
   charBtn: {
     backgroundColor: UI_COLORS.card,
     borderWidth: 1.5,
@@ -352,6 +409,18 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     paddingHorizontal: 8,
+  },
+  charBtnSmall: {
+    minWidth: 30,
+    height: 34,
+    paddingHorizontal: 4,
+    borderRadius: 8,
+  },
+  spaceKey: {
+    minWidth: 52,
+    height: 34,
+    paddingHorizontal: 8,
+    borderRadius: 8,
   },
   feedbackBox: {
     borderRadius: 14,
@@ -383,3 +452,4 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
   },
 });
+

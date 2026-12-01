@@ -113,7 +113,7 @@
           "instruction": { "de": "Schreibe „Hallo“ auf Sorani:", "en": "Type “Hello” in Sorani:", "tr": "Sorani “Merhaba” yaz:" },
           "explanation": { "de": "„سڵاو“ bzw. in Hawar „Silaw“.", "en": "“سڵاو” or in Hawar “Silaw”.", "tr": "“سڵاو” veya Hawar'da “Silaw”." },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["سڵاو"], "hawar": ["Silaw"] }
+          "acceptedAnswers": { "arabic": ["سڵاو"], "hawar": ["Silaw", "Slaw"] }
         },
         {
           "id": "s-u1-l1-e7",
@@ -174,7 +174,7 @@
           "instruction": { "de": "Schreibe „Gute Nacht“ auf Sorani:", "en": "Type “Good night” in Sorani:", "tr": "Sorani “İyi geceler” yaz:" },
           "explanation": { "de": "„شەو باش“ bzw. „Şew baş“.", "en": "“شەو باش” or “Şew baş”.", "tr": "“شەو باش” veya “Şew baş”." },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["شەو باش"], "hawar": ["Şew baş"] }
+          "acceptedAnswers": { "arabic": ["شەو باش", "شەوباش"], "hawar": ["Şew baş", "Şaw baş", "Şewbaş", "Şawbaş"] }
         }
       ]
     },
@@ -262,7 +262,7 @@
           "instruction": { "de": "Schreibe „Mir geht es gut“ auf Sorani:", "en": "Type “I am fine” in Sorani:", "tr": "Sorani “İyiyim” yaz:" },
           "explanation": { "de": "„باشم“ bzw. „Baş im“.", "en": "“باشم” or “Baş im”.", "tr": "“باشم” veya “Baş im”." },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["باشم"], "hawar": ["Baş im"] }
+          "acceptedAnswers": { "arabic": ["باشم"], "hawar": ["Baş im", "Başim"] }
         },
         {
           "id": "s-u1-l2-e6",
@@ -298,7 +298,7 @@
           "instruction": { "de": "Schreibe die Frage auf Sorani:", "en": "Type the question in Sorani:", "tr": "Soruyu Sorani yaz:" },
           "explanation": { "de": "„چۆنیت؟“ bzw. „Çonît?“.", "en": "“چۆنیت؟” or “Çonît?”.", "tr": "“چۆنیت؟” veya “Çonît?”." },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["چۆنیت"], "hawar": ["Çonît"] }
+          "acceptedAnswers": { "arabic": ["چۆنیت", "چۆنی"], "hawar": ["Çonît", "Çonî"] }
         },
         {
           "id": "s-u1-l2-e9",

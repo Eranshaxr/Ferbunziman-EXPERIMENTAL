@@ -5,7 +5,22 @@ export type TextDirection = 'ltr' | 'rtl';
 /**
  * Special character toolbars for mobile free-text inputs so learners
  * without a Kurdish keyboard can tap special letters effortlessly.
+ *
+ * The in-app keyboard consists of two rows for Hawar input:
+ *   Row 1 – Standard Latin a–z (and space / backspace) so learners don't need
+ *            the system keyboard at all.
+ *   Row 2 – Hawar-specific special characters not found on a standard keyboard.
+ * For Sorani Arabic script the SORANI_ARABIC_SPECIAL_CHARS bar is shown instead.
  */
+
+/** Row 1: all 26 standard Latin letters (lower-case; upper-case entered via
+ *  the keyboard's own shift key or by the system keyboard). */
+export const LATIN_BASE_CHARS = [
+  'a','b','c','d','e','f','g','h','i','j','k','l','m',
+  'n','o','p','q','r','s','t','u','v','w','x','y','z',
+] as const;
+
+/** Row 2: Hawar diacritic letters that are NOT on standard Latin keyboards. */
 export const HAWAR_SPECIAL_CHARS = ['ç', 'ê', 'î', 'ş', 'û', 'Ç', 'Ê', 'Î', 'Ş', 'Û'] as const;
 
 export const SORANI_ARABIC_SPECIAL_CHARS = [

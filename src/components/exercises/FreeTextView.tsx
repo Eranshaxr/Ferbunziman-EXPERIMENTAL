@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import {
   HAWAR_SPECIAL_CHARS,
+  LATIN_BASE_CHARS,
   SORANI_ARABIC_SPECIAL_CHARS,
   getEffectiveScript,
   getTextDirection,
@@ -61,6 +62,10 @@ export const FreeTextView: React.FC<Props> = ({
       : HAWAR_SPECIAL_CHARS
     : [];
 
+  // For Hawar script (Kurmanci + Sorani Hawar), we show the full Latin a–z row
+  // so learners can type without the system keyboard.
+  const showLatinBaseRow = exercise.answerIsKurdish && !inputIsRtl;
+
   return (
     <View style={styles.container}>
       <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
@@ -107,6 +112,59 @@ export const FreeTextView: React.FC<Props> = ({
         ]}
       />
 
+      {/* ── Latin base row (a–z): shown for all Hawar input ── */}
+      {showLatinBaseRow && (
+        <View style={styles.specialBar}>
+          {/* First sub-row: a–m */}
+          <View style={styles.keyRow}>
+            {(LATIN_BASE_CHARS.slice(0, 13) as readonly string[]).map((ch) => (
+              <Pressable
+                key={ch}
+                disabled={locked}
+                onPress={() => onChangeText(`${value}${ch}`)}
+                style={[styles.charButton, styles.charButtonSmall]}
+                accessibilityLabel={`Insert ${ch}`}
+              >
+                <Text style={[styles.charButtonText, { fontSize: 15 * fontScale }]}>{ch}</Text>
+              </Pressable>
+            ))}
+          </View>
+          {/* Second sub-row: n–z */}
+          <View style={styles.keyRow}>
+            {(LATIN_BASE_CHARS.slice(13) as readonly string[]).map((ch) => (
+              <Pressable
+                key={ch}
+                disabled={locked}
+                onPress={() => onChangeText(`${value}${ch}`)}
+                style={[styles.charButton, styles.charButtonSmall]}
+                accessibilityLabel={`Insert ${ch}`}
+              >
+                <Text style={[styles.charButtonText, { fontSize: 15 * fontScale }]}>{ch}</Text>
+              </Pressable>
+            ))}
+            {/* Space key */}
+            <Pressable
+              disabled={locked}
+              onPress={() => onChangeText(`${value} `)}
+              style={[styles.charButton, styles.spaceKey]}
+              accessibilityLabel="Insert space"
+            >
+              <Text style={[styles.charButtonText, { fontSize: 13 * fontScale }]}>␣</Text>
+            </Pressable>
+            {/* Backspace key */}
+            <Pressable
+              disabled={locked}
+              onPress={() => onChangeText(value.slice(0, -1))}
+              style={[styles.charButton, styles.charButtonSmall]}
+              accessibilityLabel="Backspace"
+            >
+              <Text style={[styles.charButtonText, { fontSize: 15 * fontScale }]}>⌫</Text>
+            </Pressable>
+          </View>
+        </View>
+      )}
+
+      {/* ── Special character bar: Hawar diacritics or Sorani Arabic chars ── */}
       {specialChars.length > 0 && (
         <View
           style={[
@@ -170,6 +228,13 @@ const styles = StyleSheet.create({
     gap: 8,
     justifyContent: 'center',
   },
+  keyRow: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 5,
+    justifyContent: 'center',
+    width: '100%',
+  },
   charButton: {
     backgroundColor: UI_COLORS.card,
     borderWidth: 1.5,
@@ -181,6 +246,18 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     paddingHorizontal: 8,
+  },
+  charButtonSmall: {
+    minWidth: 32,
+    height: 36,
+    paddingHorizontal: 4,
+    borderRadius: 8,
+  },
+  spaceKey: {
+    minWidth: 56,
+    height: 36,
+    paddingHorizontal: 8,
+    borderRadius: 8,
   },
   charButtonText: {
     color: UI_COLORS.text,
