@@ -93,22 +93,6 @@ Weitere Details zur Datenstruktur stehen in [docs/data-model.md](./docs/data-mod
 - **Supabase-Konfiguration:** `.env` mit `EXPO_PUBLIC_SUPABASE_URL` und `EXPO_PUBLIC_SUPABASE_ANON_KEY` hinterlegen sowie `supabase/schema.sql` im Supabase-Projekt ausführen.
 - **Spätere Erweiterungen (nicht im MVP):** Ligen/Rangliste, Freunde/Wettbewerbe, vollständiger Offline-Cache für Audio, Sprechübungen, Push-Benachrichtigungen sowie weitere Dialekte (z. B. Zazaki).
 
-## Soundeffekte & Start-Intro austauschen
-
-Die Sound-Dateien liegen unter `assets/sounds/`:
-- `intro_riser.mp3` – Start-Intro-Riser (Animationsdauer passt sich automatisch an die Dateilänge an)
-- `correct.mp3` – Feedback bei richtiger Antwort
-- `incorrect.mp3` – Feedback bei falscher Antwort
-
-Zum Austauschen einfach die jeweilige MP3-Datei unter demselben Namen ersetzen.
-
-## Darkmode & Design-Tokens (Ala-Rengin-Farbkonzept)
-
-- **Tokens ([tokens.ts](src/theme/tokens.ts)):** Zentrale Farbdefinitionen für Light und Dark (`LIGHT_TOKENS`, `DARK_TOKENS`) mit identischen Token-Namen (`background`, `surface`, `surfaceElevated`, `border`, `textPrimary`, `textSecondary`, `textDisabled`, `green`/`greenPressed`/`onGreen`/`greenContainer`, `gold`/`goldPressed`/`onGold`/`goldContainer`, `red`/`redText`/`redPressed`/`onRed`/`redContainer`).
-- **Live-Umschaltung ([useTheme.ts](src/theme/useTheme.ts)):** Über `useAppTheme()` und den Schalter im Profil (`System`, `Hell`, `Dunkel`) wechselt die gesamte App inklusive Statusleiste, Header-Logo ([FerbunzimanLogoSvg](src/components/ui/BrandLogo.tsx) mit Runtime-Umfärbung der SVG-Schrift `#17261D` ↔ `#FFFFFF` ohne zweite Logo-Datei) und Intro-Optik live und dauerhaft gespeichert.
-
----
-
 ## Copyright & License
 
 **Copyright (c) 2026 Eranshaxr. All Rights Reserved.**
