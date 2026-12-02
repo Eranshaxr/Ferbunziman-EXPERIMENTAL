@@ -106,3 +106,13 @@ Zum Austauschen einfach die jeweilige MP3-Datei unter demselben Namen ersetzen.
 
 - **Tokens ([tokens.ts](src/theme/tokens.ts)):** Zentrale Farbdefinitionen für Light und Dark (`LIGHT_TOKENS`, `DARK_TOKENS`) mit identischen Token-Namen (`background`, `surface`, `surfaceElevated`, `border`, `textPrimary`, `textSecondary`, `textDisabled`, `green`/`greenPressed`/`onGreen`/`greenContainer`, `gold`/`goldPressed`/`onGold`/`goldContainer`, `red`/`redText`/`redPressed`/`onRed`/`redContainer`).
 - **Live-Umschaltung ([useTheme.ts](src/theme/useTheme.ts)):** Über `useAppTheme()` und den Schalter im Profil (`System`, `Hell`, `Dunkel`) wechselt die gesamte App inklusive Statusleiste, Header-Logo ([FerbunzimanLogoSvg](src/components/ui/BrandLogo.tsx) mit Runtime-Umfärbung der SVG-Schrift `#17261D` ↔ `#FFFFFF` ohne zweite Logo-Datei) und Intro-Optik live und dauerhaft gespeichert.
+
+---
+
+## Copyright & License
+
+**Copyright (c) 2026 Eranshaxr. All Rights Reserved.**
+
+All contents of this repository — including the source code, the app **"Ferbunziman"**, its name, logo, design, learning content, texts, translations, and audio references — are the exclusive proprietary property of **Eranshaxr**. No license or permission is granted to copy, modify, distribute, or reuse any part of this software without prior written consent.
+
+See the full notice in [LICENSE](./LICENSE). Contact for licensing requests: `eranshaxr@gmail.com`.

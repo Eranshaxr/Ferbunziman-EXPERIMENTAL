@@ -1,6 +1,7 @@
 {
   "name": "ferbunziman",
   "version": "1.0.0",
+  "license": "UNLICENSED",
   "main": "index.ts",
   "dependencies": {
     "@expo-google-fonts/noto-naskh-arabic": "^0.4.5",
