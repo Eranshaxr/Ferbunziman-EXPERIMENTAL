@@ -1,7 +1,8 @@
+import { useAppStore } from '../../store/useAppStore';
 import React, { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { getEffectiveScript, getTextDirection, isRtlScript, selectKurdishText } from '../../engine/unicode';
+import { getEffectiveScript, getTextDirection, isRtlScript, selectKurdishText , getLocalizedText } from '../../engine/unicode';
 import {
   DialectId,
   KurdishText,
@@ -10,12 +11,8 @@ import {
   SourceLanguage,
   WordTilesExercise,
 } from '../../types/content';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../../theme/dialects';
+import { useAppTheme } from '../../theme/useTheme';
 
 export interface IndexedTile {
   id: string;
@@ -43,15 +40,17 @@ export const WordTilesView: React.FC<Props> = ({
   locked,
   onChangeSelection,
 }) => {
+  const persianScript = useAppStore((s) => s.persianScript ?? 'arabic');
   const { t } = useTranslation();
-  const theme = DIALECT_THEMES[dialect];
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(dialect, tokens);
   const effectiveScript = getEffectiveScript(dialect, soraniScript);
   const promptDir = getTextDirection(dialect, soraniScript);
   const answerIsRtl = exercise.answerIsKurdish && isRtlScript(dialect, effectiveScript);
 
   const promptDisplay = exercise.promptIsKurdish
     ? selectKurdishText(exercise.promptText as KurdishText, dialect, soraniScript)
-    : (exercise.promptText as LocalizedText)[sourceLanguage];
+    : getLocalizedText(exercise.promptText as LocalizedText, sourceLanguage, persianScript);
 
   const allTiles = useMemo<IndexedTile[]>(() => {
     let correct: string[] = [];
@@ -67,8 +66,11 @@ export const WordTilesView: React.FC<Props> = ({
           ? exercise.distractorTokens.arabic
           : exercise.distractorTokens?.hawar ?? [];
     } else {
-      correct = exercise.correctTokens.source?.[sourceLanguage] ?? [];
-      distractors = exercise.distractorTokens?.source?.[sourceLanguage] ?? [];
+      const srcKey = sourceLanguage === 'fa' && persianScript === 'hawar' ? 'fa_hawar' : sourceLanguage;
+      const cSrc = exercise.correctTokens.source as Record<string, string[]> | undefined;
+      const dSrc = exercise.distractorTokens?.source as Record<string, string[]> | undefined;
+      correct = cSrc?.[srcKey] ?? cSrc?.[sourceLanguage] ?? cSrc?.en ?? [];
+      distractors = dSrc?.[srcKey] ?? dSrc?.[sourceLanguage] ?? dSrc?.en ?? [];
     }
 
     const combined = [...correct, ...distractors].map((word, index) => ({
@@ -120,11 +122,11 @@ export const WordTilesView: React.FC<Props> = ({
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
-        {exercise.instruction[sourceLanguage]}
+      <Text style={[styles.instruction, { color: tokens.textPrimary, fontSize: 16 * fontScale }]}>
+        {getLocalizedText(exercise.instruction, sourceLanguage, persianScript)}
       </Text>
 
-      <View style={[styles.promptCard, { borderColor: theme.primaryLight, backgroundColor: theme.surfaceTint }]}>
+      <View style={[styles.promptCard, { borderColor: tokens.border, backgroundColor: tokens.surface }]}>
         <Text
           style={[
             styles.promptText,
@@ -135,6 +137,7 @@ export const WordTilesView: React.FC<Props> = ({
                 : getLatinFontFamily(true),
               writingDirection: exercise.promptIsKurdish ? promptDir : 'ltr',
               textAlign: 'center',
+              color: tokens.textPrimary,
             },
           ]}
         >
@@ -142,12 +145,13 @@ export const WordTilesView: React.FC<Props> = ({
         </Text>
       </View>
 
-      <Text style={[styles.hint, { fontSize: 13 * fontScale }]}>{t('lesson.tapWordsHint')}</Text>
+      <Text style={[styles.hint, { color: tokens.textSecondary, fontSize: 13 * fontScale }]}>{t('lesson.tapWordsHint')}</Text>
 
       {/* Answer tray — reverses horizontal flow cleanly when building RTL Sorani sentences */}
       <View
         style={[
           styles.answerTray,
+          { backgroundColor: tokens.surfaceElevated, borderColor: tokens.border },
           { flexDirection: answerIsRtl ? 'row-reverse' : 'row' },
         ]}
       >
@@ -156,7 +160,7 @@ export const WordTilesView: React.FC<Props> = ({
             key={tile.id}
             disabled={locked}
             onPress={() => removeTile(tile.id)}
-            style={[styles.wordChip, { borderColor: theme.primary, backgroundColor: theme.surfaceTint }]}
+            style={[styles.wordChip, { borderColor: tokens.green, backgroundColor: tokens.greenContainer }]}
           >
             <Text
               style={[
@@ -165,7 +169,7 @@ export const WordTilesView: React.FC<Props> = ({
                   fontFamily: tokenFont,
                   fontSize: 17 * fontScale,
                   writingDirection: answerIsRtl ? 'rtl' : 'ltr',
-                  color: theme.primaryDark,
+                  color: tokens.green,
                 },
               ]}
             >
@@ -191,7 +195,10 @@ export const WordTilesView: React.FC<Props> = ({
               onPress={() => addTile(tile)}
               style={[
                 styles.wordChip,
-                used && styles.wordChipUsed,
+                {
+                  backgroundColor: used ? tokens.surfaceElevated : tokens.surface,
+                  borderColor: used ? tokens.surfaceElevated : tokens.border,
+                },
               ]}
             >
               <Text
@@ -202,6 +209,7 @@ export const WordTilesView: React.FC<Props> = ({
                     fontSize: 17 * fontScale,
                     writingDirection: answerIsRtl ? 'rtl' : 'ltr',
                     opacity: used ? 0 : 1,
+                    color: tokens.textPrimary,
                   },
                 ]}
               >
@@ -218,9 +226,7 @@ export const WordTilesView: React.FC<Props> = ({
 const styles = StyleSheet.create({
   container: { gap: 16 },
   instruction: {
-    fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-  },
+    fontFamily: getLatinFontFamily(true),  },
   promptCard: {
     borderWidth: 2,
     borderRadius: 18,
@@ -228,12 +234,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
   },
   promptText: {
-    color: UI_COLORS.text,
-  },
+      },
   hint: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
-  },
+      },
   answerTray: {
     minHeight: 74,
     flexWrap: 'wrap',
@@ -242,9 +246,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     borderWidth: 2,
     borderStyle: 'dashed',
-    borderColor: UI_COLORS.borderStrong,
-    backgroundColor: UI_COLORS.card,
-    alignItems: 'center',
+            alignItems: 'center',
   },
   bankRow: {
     flexWrap: 'wrap',
@@ -253,19 +255,14 @@ const styles = StyleSheet.create({
     paddingTop: 6,
   },
   wordChip: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderBottomWidth: 4,
-    borderColor: UI_COLORS.border,
-    borderRadius: 14,
+        borderRadius: 14,
     paddingHorizontal: 14,
     paddingVertical: 10,
   },
   wordChipUsed: {
-    backgroundColor: UI_COLORS.lockedBg,
-    borderColor: UI_COLORS.lockedBg,
-  },
+          },
   wordChipText: {
-    color: UI_COLORS.text,
-  },
+      },
 });

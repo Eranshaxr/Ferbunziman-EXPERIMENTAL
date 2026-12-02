@@ -2,7 +2,11 @@
   "id": "k-u4",
   "courseId": "kurmanci-a1",
   "order": 4,
-  "title": { "de": "Familie & Zuhause", "en": "Family & Home", "tr": "Aile ve Ev" },
+  "title": {
+    "de": "Familie & Zuhause",
+    "en": "Family & Home",
+    "tr": "Aile ve Ev"
+  },
   "description": {
     "de": "Wichtige Wörter rund um Familie, Eltern und Geschwister.",
     "en": "Essential words for family, parents, and siblings.",
@@ -14,146 +18,474 @@
       "id": "k-u4-l1",
       "unitId": "k-u4",
       "order": 6,
-      "title": { "de": "Meine Familie", "en": "My Family", "tr": "Ailem" },
-      "subtitle": { "de": "malbat, dayik, bav, bira, xwişk", "en": "malbat, dayik, bav, bira, xwişk", "tr": "malbat, dayik, bav, bira, xwişk" },
+      "title": {
+        "de": "Meine Familie",
+        "en": "My Family",
+        "tr": "Ailem",
+        "fa": "خانواده من",
+        "fa_hawar": "Xânevâde-ye man"
+      },
+      "subtitle": {
+        "de": "malbat, dayik, bav, bira, xwişk",
+        "en": "malbat, dayik, bav, bira, xwişk",
+        "tr": "malbat, dayik, bav, bira, xwişk"
+      },
       "xpReward": 25,
-      "vocabIds": ["k-malbat", "k-dayik", "k-bav", "k-bira", "k-xwisk", "k-mal"],
+      "vocabIds": [
+        "k-malbat",
+        "k-dayik",
+        "k-bav",
+        "k-bira",
+        "k-xwisk",
+        "k-mal"
+      ],
       "reviewStatus": "unverified",
       "exercises": [
         {
           "id": "k-u4-l1-e1",
           "type": "image_match",
-          "vocabIds": ["k-malbat"],
-          "promptText": { "hawar": "malbat" },
-          "instruction": { "de": "Wähle das passende Bild zu „malbat“:", "en": "Choose the matching image for “malbat”:", "tr": "“malbat” için uygun resmi seç:" },
-          "explanation": { "de": "„malbat“ bedeutet „Familie“.", "en": "“malbat” means “family”.", "tr": "“malbat” “aile” demektir." },
+          "vocabIds": [
+            "k-malbat"
+          ],
+          "promptText": {
+            "hawar": "malbat"
+          },
+          "instruction": {
+            "de": "Wähle das passende Bild zu „malbat“:",
+            "en": "Choose the matching image for “malbat”:",
+            "tr": "“malbat” için uygun resmi seç:"
+          },
+          "explanation": {
+            "de": "„malbat“ bedeutet „Familie“.",
+            "en": "“malbat” means “family”.",
+            "tr": "“malbat” “aile” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "family", "label": { "de": "Familie", "en": "Family", "tr": "Aile" } },
-            { "id": "c2", "illustrationKey": "house", "label": { "de": "Haus", "en": "House", "tr": "Ev" } },
-            { "id": "c3", "illustrationKey": "water", "label": { "de": "Wasser", "en": "Water", "tr": "Su" } },
-            { "id": "c4", "illustrationKey": "sun", "label": { "de": "Sonne / Tag", "en": "Sun / Day", "tr": "Güneş / Gün" } }
+            {
+              "id": "c1",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Familie",
+                "en": "Family",
+                "tr": "Aile",
+                "fa": "خانواده",
+                "fa_hawar": "xânevâde"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Haus",
+                "en": "House",
+                "tr": "Ev"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Wasser",
+                "en": "Water",
+                "tr": "Su"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Sonne / Tag",
+                "en": "Sun / Day",
+                "tr": "Güneş / Gün"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "k-u4-l1-e2",
           "type": "image_match",
-          "vocabIds": ["k-mal"],
-          "promptText": { "hawar": "mal" },
-          "instruction": { "de": "Wähle das passende Bild zu „mal“:", "en": "Choose the matching image for “mal”:", "tr": "“mal” için uygun resmi seç:" },
-          "explanation": { "de": "„mal“ bedeutet „Haus / Zuhause“.", "en": "“mal” means “house / home”.", "tr": "“mal” “ev” demektir." },
+          "vocabIds": [
+            "k-mal"
+          ],
+          "promptText": {
+            "hawar": "mal"
+          },
+          "instruction": {
+            "de": "Wähle das passende Bild zu „mal“:",
+            "en": "Choose the matching image for “mal”:",
+            "tr": "“mal” için uygun resmi seç:"
+          },
+          "explanation": {
+            "de": "„mal“ bedeutet „Haus / Zuhause“.",
+            "en": "“mal” means “house / home”.",
+            "tr": "“mal” “ev” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "tea", "label": { "de": "Tee", "en": "Tea", "tr": "Çay" } },
-            { "id": "c2", "illustrationKey": "house", "label": { "de": "Haus", "en": "House", "tr": "Ev" } },
-            { "id": "c3", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } },
-            { "id": "c4", "illustrationKey": "family", "label": { "de": "Familie", "en": "Family", "tr": "Aile" } }
+            {
+              "id": "c1",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Tee",
+                "en": "Tea",
+                "tr": "Çay"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Haus",
+                "en": "House",
+                "tr": "Ev"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "apple",
+              "label": {
+                "de": "Apfel",
+                "en": "Apple",
+                "tr": "Elma"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Familie",
+                "en": "Family",
+                "tr": "Aile",
+                "fa": "خانواده",
+                "fa_hawar": "xânevâde"
+              }
+            }
           ],
           "correctChoiceId": "c2"
         },
         {
           "id": "k-u4-l1-e3",
           "type": "pair_match",
-          "vocabIds": ["k-dayik", "k-bav", "k-bira", "k-xwisk"],
-          "instruction": { "de": "Verbinde die Familienmitglieder:", "en": "Match the family members:", "tr": "Aile üyelerini eşleştir:" },
-          "explanation": { "de": "dayik = Mutter, bav = Vater, bira = Bruder, xwişk = Schwester.", "en": "dayik = mother, bav = father, bira = brother, xwişk = sister.", "tr": "dayik = anne, bav = baba, bira = erkek kardeş, xwişk = kız kardeş." },
+          "vocabIds": [
+            "k-dayik",
+            "k-bav",
+            "k-bira",
+            "k-xwisk"
+          ],
+          "instruction": {
+            "de": "Verbinde die Familienmitglieder:",
+            "en": "Match the family members:",
+            "tr": "Aile üyelerini eşleştir:"
+          },
+          "explanation": {
+            "de": "dayik = Mutter, bav = Vater, bira = Bruder, xwişk = Schwester.",
+            "en": "dayik = mother, bav = father, bira = brother, xwişk = sister.",
+            "tr": "dayik = anne, bav = baba, bira = erkek kardeş, xwişk = kız kardeş."
+          },
           "reviewStatus": "unverified",
           "pairs": [
-            { "id": "p1", "kurdish": { "hawar": "dayik" }, "translation": { "de": "Mutter", "en": "mother", "tr": "anne" } },
-            { "id": "p2", "kurdish": { "hawar": "bav" }, "translation": { "de": "Vater", "en": "father", "tr": "baba" } },
-            { "id": "p3", "kurdish": { "hawar": "bira" }, "translation": { "de": "Bruder", "en": "brother", "tr": "erkek kardeş" } },
-            { "id": "p4", "kurdish": { "hawar": "xwişk" }, "translation": { "de": "Schwester", "en": "sister", "tr": "kız kardeş" } }
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "dayik"
+              },
+              "translation": {
+                "de": "Mutter",
+                "en": "mother",
+                "tr": "anne",
+                "fa": "مادر",
+                "fa_hawar": "mâdar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "bav"
+              },
+              "translation": {
+                "de": "Vater",
+                "en": "father",
+                "tr": "baba",
+                "fa": "پدر",
+                "fa_hawar": "pedar"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "bira"
+              },
+              "translation": {
+                "de": "Bruder",
+                "en": "brother",
+                "tr": "erkek kardeş",
+                "fa": "برادر",
+                "fa_hawar": "barâdar"
+              }
+            },
+            {
+              "id": "p4",
+              "kurdish": {
+                "hawar": "xwişk"
+              },
+              "translation": {
+                "de": "Schwester",
+                "en": "sister",
+                "tr": "kız kardeş",
+                "fa": "خواهر",
+                "fa_hawar": "xâhar"
+              }
+            }
           ]
         },
         {
           "id": "k-u4-l1-e4",
           "type": "listening",
-          "vocabIds": ["k-dayik"],
-          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "dayik", "ttsIsEmergencyFallback": true },
-          "transcript": { "hawar": "dayik" },
-          "instruction": { "de": "Höre zu und wähle das Wort:", "en": "Listen and choose the word:", "tr": "Dinle ve kelimeyi seç:" },
-          "explanation": { "de": "„dayik“ bedeutet „Mutter“.", "en": "“dayik” means “mother”.", "tr": "“dayik” “anne” demektir." },
+          "vocabIds": [
+            "k-dayik"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": null,
+            "ttsFallbackText": "dayik",
+            "ttsIsEmergencyFallback": true
+          },
+          "transcript": {
+            "hawar": "dayik"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das Wort:",
+            "en": "Listen and choose the word:",
+            "tr": "Dinle ve kelimeyi seç:"
+          },
+          "explanation": {
+            "de": "„dayik“ bedeutet „Mutter“.",
+            "en": "“dayik” means “mother”.",
+            "tr": "“dayik” “anne” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "text": { "hawar": "dayik" } },
-            { "id": "c2", "text": { "hawar": "bav" } },
-            { "id": "c3", "text": { "hawar": "bira" } }
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dayik"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "bav"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "bira"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "k-u4-l1-e5",
           "type": "word_tiles",
-          "vocabIds": ["k-dayik", "k-bav"],
-          "promptText": { "de": "Mutter und Vater", "en": "Mother and father", "tr": "Anne ve baba" },
+          "vocabIds": [
+            "k-dayik",
+            "k-bav"
+          ],
+          "promptText": {
+            "de": "Mutter und Vater",
+            "en": "Mother and father",
+            "tr": "Anne ve baba"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Baue die Wortgruppe:", "en": "Build the phrase:", "tr": "İfadeyi oluştur:" },
-          "explanation": { "de": "„û“ bedeutet „und“ → „dayik û bav“.", "en": "“û” means “and” → “dayik û bav”.", "tr": "“û” “ve” demektir → “dayik û bav”." },
+          "instruction": {
+            "de": "Baue die Wortgruppe:",
+            "en": "Build the phrase:",
+            "tr": "İfadeyi oluştur:"
+          },
+          "explanation": {
+            "de": "„û“ bedeutet „und“ → „dayik û bav“.",
+            "en": "“û” means “and” → “dayik û bav”.",
+            "tr": "“û” “ve” demektir → “dayik û bav”."
+          },
           "reviewStatus": "unverified",
-          "correctTokens": { "hawar": ["dayik", "û", "bav"] },
-          "distractorTokens": { "hawar": ["bira", "mal"] }
+          "correctTokens": {
+            "hawar": [
+              "dayik",
+              "û",
+              "bav"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "bira",
+              "mal"
+            ]
+          }
         },
         {
           "id": "k-u4-l1-e6",
           "type": "free_text",
-          "vocabIds": ["k-dayik"],
-          "promptText": { "de": "Mutter", "en": "mother", "tr": "anne" },
+          "vocabIds": [
+            "k-dayik"
+          ],
+          "promptText": {
+            "de": "Mutter",
+            "en": "mother",
+            "tr": "anne",
+            "fa": "مادر",
+            "fa_hawar": "mâdar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Mutter“ auf Kurmanci:", "en": "Type “mother” in Kurmanji:", "tr": "Kurmanci “anne” yaz:" },
-          "explanation": { "de": "„dayik“.", "en": "“dayik”.", "tr": "“dayik”." },
+          "instruction": {
+            "de": "Schreibe „Mutter“ auf Kurmanci:",
+            "en": "Type “mother” in Kurmanji:",
+            "tr": "Kurmanci “anne” yaz:"
+          },
+          "explanation": {
+            "de": "„dayik“.",
+            "en": "“dayik”.",
+            "tr": "“dayik”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["dayik"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "dayik"
+            ]
+          }
         },
         {
           "id": "k-u4-l1-e7",
           "type": "free_text",
-          "vocabIds": ["k-bav"],
-          "promptText": { "de": "Vater", "en": "father", "tr": "baba" },
+          "vocabIds": [
+            "k-bav"
+          ],
+          "promptText": {
+            "de": "Vater",
+            "en": "father",
+            "tr": "baba",
+            "fa": "پدر",
+            "fa_hawar": "pedar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Vater“ auf Kurmanci:", "en": "Type “father” in Kurmanji:", "tr": "Kurmanci “baba” yaz:" },
-          "explanation": { "de": "„bav“.", "en": "“bav”.", "tr": "“bav”." },
+          "instruction": {
+            "de": "Schreibe „Vater“ auf Kurmanci:",
+            "en": "Type “father” in Kurmanji:",
+            "tr": "Kurmanci “baba” yaz:"
+          },
+          "explanation": {
+            "de": "„bav“.",
+            "en": "“bav”.",
+            "tr": "“bav”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["bav"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "bav"
+            ]
+          }
         },
         {
           "id": "k-u4-l1-e8",
           "type": "free_text",
-          "vocabIds": ["k-bira"],
-          "promptText": { "de": "Bruder", "en": "brother", "tr": "erkek kardeş" },
+          "vocabIds": [
+            "k-bira"
+          ],
+          "promptText": {
+            "de": "Bruder",
+            "en": "brother",
+            "tr": "erkek kardeş",
+            "fa": "برادر",
+            "fa_hawar": "barâdar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Bruder“ auf Kurmanci:", "en": "Type “brother” in Kurmanji:", "tr": "Kurmanci “erkek kardeş” yaz:" },
-          "explanation": { "de": "„bira“.", "en": "“bira”.", "tr": "“bira”." },
+          "instruction": {
+            "de": "Schreibe „Bruder“ auf Kurmanci:",
+            "en": "Type “brother” in Kurmanji:",
+            "tr": "Kurmanci “erkek kardeş” yaz:"
+          },
+          "explanation": {
+            "de": "„bira“.",
+            "en": "“bira”.",
+            "tr": "“bira”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["bira"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "bira"
+            ]
+          }
         },
         {
           "id": "k-u4-l1-e9",
           "type": "free_text",
-          "vocabIds": ["k-xwisk"],
-          "promptText": { "de": "Schwester", "en": "sister", "tr": "kız kardeş" },
+          "vocabIds": [
+            "k-xwisk"
+          ],
+          "promptText": {
+            "de": "Schwester",
+            "en": "sister",
+            "tr": "kız kardeş",
+            "fa": "خواهر",
+            "fa_hawar": "xâhar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Schwester“ auf Kurmanci:", "en": "Type “sister” in Kurmanji:", "tr": "Kurmanci “kız kardeş” yaz:" },
-          "explanation": { "de": "Achte auf „ş“ in „xwişk“.", "en": "Watch “ş” in “xwişk”.", "tr": "“xwişk” içindeki “ş” harfine dikkat et." },
+          "instruction": {
+            "de": "Schreibe „Schwester“ auf Kurmanci:",
+            "en": "Type “sister” in Kurmanji:",
+            "tr": "Kurmanci “kız kardeş” yaz:"
+          },
+          "explanation": {
+            "de": "Achte auf „ş“ in „xwişk“.",
+            "en": "Watch “ş” in “xwişk”.",
+            "tr": "“xwişk” içindeki “ş” harfine dikkat et."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["xwişk"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "xwişk"
+            ]
+          }
         },
         {
           "id": "k-u4-l1-e10",
           "type": "free_text",
-          "vocabIds": ["k-malbat"],
-          "promptText": { "de": "Familie", "en": "family", "tr": "aile" },
+          "vocabIds": [
+            "k-malbat"
+          ],
+          "promptText": {
+            "de": "Familie",
+            "en": "family",
+            "tr": "aile",
+            "fa": "خانواده",
+            "fa_hawar": "xânevâde"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Familie“ auf Kurmanci:", "en": "Type “family” in Kurmanji:", "tr": "Kurmanci “aile” yaz:" },
-          "explanation": { "de": "„malbat“.", "en": "“malbat”.", "tr": "“malbat”." },
+          "instruction": {
+            "de": "Schreibe „Familie“ auf Kurmanci:",
+            "en": "Type “family” in Kurmanji:",
+            "tr": "Kurmanci “aile” yaz:"
+          },
+          "explanation": {
+            "de": "„malbat“.",
+            "en": "“malbat”.",
+            "tr": "“malbat”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["malbat"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "malbat"
+            ]
+          }
         }
       ]
     }

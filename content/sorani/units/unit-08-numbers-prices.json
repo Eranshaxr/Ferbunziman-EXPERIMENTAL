@@ -1,0 +1,1764 @@
+{
+  "id": "s-u8",
+  "courseId": "sorani-a1",
+  "order": 8,
+  "title": {
+    "de": "Zahlen 11–100 & Preise",
+    "en": "Numbers 11–100 & Prices",
+    "tr": "Sayılar 11–100 ve Fiyatlar",
+    "fa": "اعداد ۱۱ تا ۱۰۰ و قیمت‌ها",
+    "fa_hawar": "A’dâd-e 11 tâ 100 va qeymat-hâ"
+  },
+  "description": {
+    "de": "Größere Zahlen, Zehner und Fragen nach dem Preis („Wie viel kostet das?“).",
+    "en": "Larger numbers, tens, and asking prices (“How much is it?”).",
+    "tr": "Büyük sayılar, onluklar ve fiyat sorma (“Ne kadar?”).",
+    "fa": "اعداد بزرگ‌تر، دهگان‌ها و پرسیدن قیمت («چند است؟») به سورانی.",
+    "fa_hawar": "A’dâd-e bozorgtar, dahgân-hâ va porsîdan-e qeymat be Sorânî."
+  },
+  "icon": "number",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Zehner & „چەند“ (çend = wie viel)",
+      "en": "Grammar: Tens & “چەند”",
+      "tr": "Dilbilgisi: Onluklar ve “چەند”",
+      "fa": "نکته دستوری: دهگان و «چەند»",
+      "fa_hawar": "Nokte-ye dastûrî: Dahgân va «çend»"
+    },
+    "summary": {
+      "de": "Für zusammengesetzte Zahlen verbindet man Zehner und Einer mit „و“ (u = und), z. B. „بیست و پێنج“ (25). „بە چەندە؟“ fragt nach dem Preis.",
+      "en": "Compound numbers link tens + “و” (u) + units, e.g. “بیست و پێنج” (25). Use “بە چەندە؟” to ask the price.",
+      "tr": "Bileşik sayılarda onluk + “و” + birlik kullanılır (ör. “بیست و پێنج” = 25). Fiyat için “بە چەندە؟” sorulur.",
+      "fa": "در اعداد مرکب دهگان و یکان با «و» (u) به هم پیوند می‌خورند (مثل بیست و پێنج = ۲۵). برای قیمت می‌پرسیم «بە چەندە؟».",
+      "fa_hawar": "Dar a’dâd-e morakkab dahgân va yekân bâ «u» peyvand mîxorand (mesl-e bîst u pênc = 25). Barâye qeymat mîporsîm «be çende?»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u8-l1",
+      "unitId": "s-u8",
+      "order": 1,
+      "title": {
+        "de": "Zahlen 11–20",
+        "en": "Numbers 11–20",
+        "tr": "Sayılar 11–20",
+        "fa": "اعداد ۱۱ تا ۲۰",
+        "fa_hawar": "A’dâd-e 11 tâ 20"
+      },
+      "subtitle": {
+        "de": "یازدە، دوازدە، پازدە، بیست",
+        "en": "yazde, dwazde, pazde, bîst",
+        "tr": "yazde, dwazde, pazde, bîst",
+        "fa": "یازدە، دوازدە، پازدە، بیست",
+        "fa_hawar": "yazde, dwazde, pazde, bîst"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u08-l01-v1",
+        "s-u08-l01-v2",
+        "s-u08-l01-v3",
+        "s-u08-l01-v4",
+        "s-u08-l01-v5",
+        "s-u08-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u8-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u08-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "یازدە",
+            "hawar": "yazde"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„یازدە“ (yazde) bedeutet „elf (11)“.",
+            "en": "“یازدە” (yazde) means “eleven (11)”.",
+            "tr": "“یازدە” (yazde) “on bir (11)” demektir.",
+            "fa": "«یازدە» به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yazde» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "zwölf (12)",
+                "en": "twelve (12)",
+                "tr": "on iki (12)",
+                "fa": "دوازده (۱۲)",
+                "fa_hawar": "davâzdah (12)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u8-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u08-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u08_l01_w02.mp3",
+            "ttsFallbackText": "dwazde",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دوازدە",
+            "hawar": "dwazde"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دوازدە“ (dwazde) bedeutet „zwölf (12)“.",
+            "en": "“دوازدە” (dwazde) means “twelve (12)”.",
+            "tr": "“دوازدە” (dwazde) “on iki (12)” demektir.",
+            "fa": "«دوازدە» به معنی «دوازده (۱۲)» است.",
+            "fa_hawar": "«dwazde» be ma’nî-ye «davâzdah (12)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دوازدە",
+                "hawar": "dwazde"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "سێزدە",
+                "hawar": "sêzde"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پازدە",
+                "hawar": "pazde"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u8-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u08-l01-v1",
+            "s-u08-l01-v2",
+            "s-u08-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„یازدە“ (yazde) bedeutet „elf (11)“.",
+            "en": "“یازدە” (yazde) means “eleven (11)”.",
+            "tr": "“یازدە” (yazde) “on bir (11)” demektir.",
+            "fa": "«یازدە» به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yazde» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "یازدە",
+                "hawar": "yazde"
+              },
+              "translation": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دوازدە",
+                "hawar": "dwazde"
+              },
+              "translation": {
+                "de": "zwölf (12)",
+                "en": "twelve (12)",
+                "tr": "on iki (12)",
+                "fa": "دوازده (۱۲)",
+                "fa_hawar": "davâzdah (12)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "سێزدە",
+                "hawar": "sêzde"
+              },
+              "translation": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u8-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l01-v3"
+          ],
+          "promptText": {
+            "de": "dreizehn (13)",
+            "en": "thirteen (13)",
+            "tr": "on üç (13)",
+            "fa": "سیزده (۱۳)",
+            "fa_hawar": "sîzdah (13)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„سێزدە“ (sêzde) bedeutet „dreizehn (13)“.",
+            "en": "“سێزدە” (sêzde) means “thirteen (13)”.",
+            "tr": "“سێزدە” (sêzde) “on üç (13)” demektir.",
+            "fa": "«سێزدە» به معنی «سیزده (۱۳)» است.",
+            "fa_hawar": "«sêzde» be ma’nî-ye «sîzdah (13)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "سێزدە"
+            ],
+            "hawar": [
+              "sêzde"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u08-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "پازدە",
+            "hawar": "pazde"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„پازدە“ (pazde) bedeutet „fünfzehn (15)“.",
+            "en": "“پازدە” (pazde) means “fifteen (15)”.",
+            "tr": "“پازدە” (pazde) “on beş (15)” demektir.",
+            "fa": "«پازدە» به معنی «پانزده (۱۵)» است.",
+            "fa_hawar": "«pazde» be ma’nî-ye «pânzdah (15)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "achtzehn (18)",
+                "en": "eighteen (18)",
+                "tr": "on sekiz (18)",
+                "fa": "هجده (۱۸)",
+                "fa_hawar": "hejdah (18)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "fünfzehn (15)",
+                "en": "fifteen (15)",
+                "tr": "on beş (15)",
+                "fa": "پانزده (۱۵)",
+                "fa_hawar": "pânzdah (15)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u8-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u08-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u08_l01_w05.mp3",
+            "ttsFallbackText": "hejde",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "هەژدە",
+            "hawar": "hejde"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„هەژدە“ (hejde) bedeutet „achtzehn (18)“.",
+            "en": "“هەژدە” (hejde) means “eighteen (18)”.",
+            "tr": "“هەژدە” (hejde) “on sekiz (18)” demektir.",
+            "fa": "«هەژدە» به معنی «هجده (۱۸)» است.",
+            "fa_hawar": "«hejde» be ma’nî-ye «hejdah (18)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "پازدە",
+                "hawar": "pazde"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "بیست",
+                "hawar": "bîst"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "هەژدە",
+                "hawar": "hejde"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u8-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u08-l01-v4",
+            "s-u08-l01-v5",
+            "s-u08-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„هەژدە“ (hejde) bedeutet „achtzehn (18)“.",
+            "en": "“هەژدە” (hejde) means “eighteen (18)”.",
+            "tr": "“هەژدە” (hejde) “on sekiz (18)” demektir.",
+            "fa": "«هەژدە» به معنی «هجده (۱۸)» است.",
+            "fa_hawar": "«hejde» be ma’nî-ye «hejdah (18)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "پازدە",
+                "hawar": "pazde"
+              },
+              "translation": {
+                "de": "fünfzehn (15)",
+                "en": "fifteen (15)",
+                "tr": "on beş (15)",
+                "fa": "پانزده (۱۵)",
+                "fa_hawar": "pânzdah (15)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "هەژدە",
+                "hawar": "hejde"
+              },
+              "translation": {
+                "de": "achtzehn (18)",
+                "en": "eighteen (18)",
+                "tr": "on sekiz (18)",
+                "fa": "هجده (۱۸)",
+                "fa_hawar": "hejdah (18)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "بیست",
+                "hawar": "bîst"
+              },
+              "translation": {
+                "de": "zwanzig (20)",
+                "en": "twenty (20)",
+                "tr": "yirmi (20)",
+                "fa": "بیست (۲۰)",
+                "fa_hawar": "bîst (20)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u8-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u08-l01-v1"
+          ],
+          "promptText": {
+            "de": "Es ist zwölf Uhr",
+            "en": "It is twelve o’clock",
+            "tr": "Saat on iki",
+            "fa": "ساعت دوازده است",
+            "fa_hawar": "Sâ’at davâzdah ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„کاتژمێر دوازدەیە“ = Es ist 12 Uhr.",
+            "en": "“کاتژمێر دوازدەیە” = It is 12 o’clock.",
+            "tr": "“کاتژمێر دوازدەیە” = Saat on iki.",
+            "fa": "«کاتژمێر دوازدەیە» یعنی ساعت دوازده است.",
+            "fa_hawar": "«Katjmêr dwazdeye» ya’nî sâ’at davâzdah ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "کاتژمێر",
+              "دوازدەیە"
+            ],
+            "hawar": [
+              "Katjmêr",
+              "dwazdeye"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "یازدە",
+              "ئەمڕۆ"
+            ],
+            "hawar": [
+              "yazde",
+              "emro"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l01-v6"
+          ],
+          "promptText": {
+            "de": "zwanzig (20)",
+            "en": "twenty (20)",
+            "tr": "yirmi (20)",
+            "fa": "بیست (۲۰)",
+            "fa_hawar": "bîst (20)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„بیست“ (bîst) bedeutet „zwanzig (20)“.",
+            "en": "“بیست” (bîst) means “twenty (20)”.",
+            "tr": "“بیست” (bîst) “yirmi (20)” demektir.",
+            "fa": "«بیست» به معنی «بیست (۲۰)» است.",
+            "fa_hawar": "«bîst» be ma’nî-ye «bîst (20)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "بیست"
+            ],
+            "hawar": [
+              "bîst"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l01-v2"
+          ],
+          "promptText": {
+            "de": "zwölf (12)",
+            "en": "twelve (12)",
+            "tr": "on iki (12)",
+            "fa": "دوازده (۱۲)",
+            "fa_hawar": "davâzdah (12)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دوازدە“ (dwazde) bedeutet „zwölf (12)“.",
+            "en": "“دوازدە” (dwazde) means “twelve (12)”.",
+            "tr": "“دوازدە” (dwazde) “on iki (12)” demektir.",
+            "fa": "«دوازدە» به معنی «دوازده (۱۲)» است.",
+            "fa_hawar": "«dwazde» be ma’nî-ye «davâzdah (12)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دوازدە"
+            ],
+            "hawar": [
+              "dwazde"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u8-l2",
+      "unitId": "s-u8",
+      "order": 2,
+      "title": {
+        "de": "Zehner 30–100 & Preise",
+        "en": "Tens 30–100 & Prices",
+        "tr": "30–100 ve Fiyatlar",
+        "fa": "دهگان ۳۰ تا ۱۰۰ و قیمت",
+        "fa_hawar": "Dahgân-e 30 tâ 100 va qeymat"
+      },
+      "subtitle": {
+        "de": "سی، پەنجا، سەد، پارە، چەند",
+        "en": "sî, penca, sed, pare, çend",
+        "tr": "sî, penca, sed, pare, çend",
+        "fa": "سی، پەنجا، سەد، پارە، چەند",
+        "fa_hawar": "sî, penca, sed, pare, çend"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u08-l02-v1",
+        "s-u08-l02-v2",
+        "s-u08-l02-v3",
+        "s-u08-l02-v4",
+        "s-u08-l02-v5",
+        "s-u08-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u8-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u08-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "سی",
+            "hawar": "sî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„سی“ (sî) bedeutet „dreißig (30)“.",
+            "en": "“سی” (sî) means “thirty (30)”.",
+            "tr": "“سی” (sî) “otuz (30)” demektir.",
+            "fa": "«سی» به معنی «سی (۳۰)» است.",
+            "fa_hawar": "«sî» be ma’nî-ye «sî (30)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "fünfzig (50)",
+                "en": "fifty (50)",
+                "tr": "elli (50)",
+                "fa": "پنجاه (۵۰)",
+                "fa_hawar": "pancâh (50)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u8-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u08-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u08_l02_w02.mp3",
+            "ttsFallbackText": "penca",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "پەنجا",
+            "hawar": "penca"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„پەنجا“ (penca) bedeutet „fünfzig (50)“.",
+            "en": "“پەنجا” (penca) means “fifty (50)”.",
+            "tr": "“پەنجا” (penca) “elli (50)” demektir.",
+            "fa": "«پەنجا» به معنی «پنجاه (۵۰)» است.",
+            "fa_hawar": "«penca» be ma’nî-ye «pancâh (50)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "پەنجا",
+                "hawar": "penca"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "سەد",
+                "hawar": "sed"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پارە",
+                "hawar": "pare"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u8-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u08-l02-v1",
+            "s-u08-l02-v2",
+            "s-u08-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„سی“ (sî) bedeutet „dreißig (30)“.",
+            "en": "“سی” (sî) means “thirty (30)”.",
+            "tr": "“سی” (sî) “otuz (30)” demektir.",
+            "fa": "«سی» به معنی «سی (۳۰)» است.",
+            "fa_hawar": "«sî» be ma’nî-ye «sî (30)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "سی",
+                "hawar": "sî"
+              },
+              "translation": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "پەنجا",
+                "hawar": "penca"
+              },
+              "translation": {
+                "de": "fünfzig (50)",
+                "en": "fifty (50)",
+                "tr": "elli (50)",
+                "fa": "پنجاه (۵۰)",
+                "fa_hawar": "pancâh (50)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "سەد",
+                "hawar": "sed"
+              },
+              "translation": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u8-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l02-v3"
+          ],
+          "promptText": {
+            "de": "hundert (100)",
+            "en": "one hundred (100)",
+            "tr": "yüz (100)",
+            "fa": "صد (۱۰۰)",
+            "fa_hawar": "sad (100)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„سەد“ (sed) bedeutet „hundert (100)“.",
+            "en": "“سەد” (sed) means “one hundred (100)”.",
+            "tr": "“سەد” (sed) “yüz (100)” demektir.",
+            "fa": "«سەد» به معنی «صد (۱۰۰)» است.",
+            "fa_hawar": "«sed» be ma’nî-ye «sad (100)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "سەد"
+            ],
+            "hawar": [
+              "sed"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u08-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "پارە",
+            "hawar": "pare"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„پارە“ (pare) bedeutet „Geld“.",
+            "en": "“پارە” (pare) means “money”.",
+            "tr": "“پارە” (pare) “para” demektir.",
+            "fa": "«پارە» به معنی «پول» است.",
+            "fa_hawar": "«pare» be ma’nî-ye «pûl» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Preis",
+                "en": "price",
+                "tr": "fiyat",
+                "fa": "قیمت",
+                "fa_hawar": "qeymat"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Geld",
+                "en": "money",
+                "tr": "para",
+                "fa": "پول",
+                "fa_hawar": "pûl"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u8-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u08-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u08_l02_w05.mp3",
+            "ttsFallbackText": "nirx",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "نرخ",
+            "hawar": "nirx"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„نرخ“ (nirx) bedeutet „Preis“.",
+            "en": "“نرخ” (nirx) means “price”.",
+            "tr": "“نرخ” (nirx) “fiyat” demektir.",
+            "fa": "«نرخ» به معنی «قیمت» است.",
+            "fa_hawar": "«nirx» be ma’nî-ye «qeymat» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "پارە",
+                "hawar": "pare"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "چەند",
+                "hawar": "çend"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "نرخ",
+                "hawar": "nirx"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u8-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u08-l02-v4",
+            "s-u08-l02-v5",
+            "s-u08-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„نرخ“ (nirx) bedeutet „Preis“.",
+            "en": "“نرخ” (nirx) means “price”.",
+            "tr": "“نرخ” (nirx) “fiyat” demektir.",
+            "fa": "«نرخ» به معنی «قیمت» است.",
+            "fa_hawar": "«nirx» be ma’nî-ye «qeymat» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "پارە",
+                "hawar": "pare"
+              },
+              "translation": {
+                "de": "Geld",
+                "en": "money",
+                "tr": "para",
+                "fa": "پول",
+                "fa_hawar": "pûl"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "نرخ",
+                "hawar": "nirx"
+              },
+              "translation": {
+                "de": "Preis",
+                "en": "price",
+                "tr": "fiyat",
+                "fa": "قیمت",
+                "fa_hawar": "qeymat"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "چەند",
+                "hawar": "çend"
+              },
+              "translation": {
+                "de": "wie viel?",
+                "en": "how much?",
+                "tr": "ne kadar?",
+                "fa": "چند؟",
+                "fa_hawar": "çand?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u8-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u08-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wie viel kostet das?",
+            "en": "How much does this cost?",
+            "tr": "Bu ne kadar?",
+            "fa": "این چند است؟",
+            "fa_hawar": "În çand ast?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئەمە بە چەندە؟“ = Wie viel kostet das?",
+            "en": "“ئەمە بە چەندە؟” = How much does this cost?",
+            "tr": "“ئەمە بە چەندە؟” = Bu ne kadar?",
+            "fa": "«ئەمە بە چەندە؟» یعنی این چند است؟",
+            "fa_hawar": "«Eme be çende?» ya’nî în çand ast?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئەمە",
+              "بە چەندە"
+            ],
+            "hawar": [
+              "Eme",
+              "be çende"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "پارە",
+              "سەد"
+            ],
+            "hawar": [
+              "pare",
+              "sed"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l02-v6"
+          ],
+          "promptText": {
+            "de": "wie viel?",
+            "en": "how much?",
+            "tr": "ne kadar?",
+            "fa": "چند؟",
+            "fa_hawar": "çand?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„چەند“ (çend) bedeutet „wie viel?“.",
+            "en": "“چەند” (çend) means “how much?”.",
+            "tr": "“چەند” (çend) “ne kadar?” demektir.",
+            "fa": "«چەند» به معنی «چند؟» است.",
+            "fa_hawar": "«çend» be ma’nî-ye «çand?» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "چەند"
+            ],
+            "hawar": [
+              "çend"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l02-v2"
+          ],
+          "promptText": {
+            "de": "fünfzig (50)",
+            "en": "fifty (50)",
+            "tr": "elli (50)",
+            "fa": "پنجاه (۵۰)",
+            "fa_hawar": "pancâh (50)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„پەنجا“ (penca) bedeutet „fünfzig (50)“.",
+            "en": "“پەنجا” (penca) means “fifty (50)”.",
+            "tr": "“پەنجا” (penca) “elli (50)” demektir.",
+            "fa": "«پەنجا» به معنی «پنجاه (۵۰)» است.",
+            "fa_hawar": "«penca» be ma’nî-ye «pancâh (50)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "پەنجا"
+            ],
+            "hawar": [
+              "penca"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u8-l3",
+      "unitId": "s-u8",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u08-l01-v1",
+        "s-u08-l01-v3",
+        "s-u08-l01-v6",
+        "s-u08-l02-v1",
+        "s-u08-l02-v3",
+        "s-u08-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u8-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u08-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "یازدە",
+            "hawar": "yazde"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„یازدە“ (yazde) bedeutet „elf (11)“.",
+            "en": "“یازدە” (yazde) means “eleven (11)”.",
+            "tr": "“یازدە” (yazde) “on bir (11)” demektir.",
+            "fa": "«یازدە» به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yazde» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "zwanzig (20)",
+                "en": "twenty (20)",
+                "tr": "yirmi (20)",
+                "fa": "بیست (۲۰)",
+                "fa_hawar": "bîst (20)"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u8-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u08-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u08_l01_w03.mp3",
+            "ttsFallbackText": "sêzde",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "سێزدە",
+            "hawar": "sêzde"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„سێزدە“ (sêzde) bedeutet „dreizehn (13)“.",
+            "en": "“سێزدە” (sêzde) means “thirteen (13)”.",
+            "tr": "“سێزدە” (sêzde) “on üç (13)” demektir.",
+            "fa": "«سێزدە» به معنی «سیزده (۱۳)» است.",
+            "fa_hawar": "«sêzde» be ma’nî-ye «sîzdah (13)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "سێزدە",
+                "hawar": "sêzde"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "بیست",
+                "hawar": "bîst"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "سی",
+                "hawar": "sî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u8-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u08-l01-v1",
+            "s-u08-l01-v3",
+            "s-u08-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„یازدە“ (yazde) bedeutet „elf (11)“.",
+            "en": "“یازدە” (yazde) means “eleven (11)”.",
+            "tr": "“یازدە” (yazde) “on bir (11)” demektir.",
+            "fa": "«یازدە» به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yazde» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "یازدە",
+                "hawar": "yazde"
+              },
+              "translation": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "سێزدە",
+                "hawar": "sêzde"
+              },
+              "translation": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "بیست",
+                "hawar": "bîst"
+              },
+              "translation": {
+                "de": "zwanzig (20)",
+                "en": "twenty (20)",
+                "tr": "yirmi (20)",
+                "fa": "بیست (۲۰)",
+                "fa_hawar": "bîst (20)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u8-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l01-v6"
+          ],
+          "promptText": {
+            "de": "zwanzig (20)",
+            "en": "twenty (20)",
+            "tr": "yirmi (20)",
+            "fa": "بیست (۲۰)",
+            "fa_hawar": "bîst (20)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„بیست“ (bîst) bedeutet „zwanzig (20)“.",
+            "en": "“بیست” (bîst) means “twenty (20)”.",
+            "tr": "“بیست” (bîst) “yirmi (20)” demektir.",
+            "fa": "«بیست» به معنی «بیست (۲۰)» است.",
+            "fa_hawar": "«bîst» be ma’nî-ye «bîst (20)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "بیست"
+            ],
+            "hawar": [
+              "bîst"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u08-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "سی",
+            "hawar": "sî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„سی“ (sî) bedeutet „dreißig (30)“.",
+            "en": "“سی” (sî) means “thirty (30)”.",
+            "tr": "“سی” (sî) “otuz (30)” demektir.",
+            "fa": "«سی» به معنی «سی (۳۰)» است.",
+            "fa_hawar": "«sî» be ma’nî-ye «sî (30)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u8-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u08-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u08_l02_w03.mp3",
+            "ttsFallbackText": "sed",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "سەد",
+            "hawar": "sed"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„سەد“ (sed) bedeutet „hundert (100)“.",
+            "en": "“سەد” (sed) means “one hundred (100)”.",
+            "tr": "“سەد” (sed) “yüz (100)” demektir.",
+            "fa": "«سەد» به معنی «صد (۱۰۰)» است.",
+            "fa_hawar": "«sed» be ma’nî-ye «sad (100)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "سی",
+                "hawar": "sî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "نرخ",
+                "hawar": "nirx"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "سەد",
+                "hawar": "sed"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u8-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u08-l02-v1",
+            "s-u08-l02-v3",
+            "s-u08-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„سەد“ (sed) bedeutet „hundert (100)“.",
+            "en": "“سەد” (sed) means “one hundred (100)”.",
+            "tr": "“سەد” (sed) “yüz (100)” demektir.",
+            "fa": "«سەد» به معنی «صد (۱۰۰)» است.",
+            "fa_hawar": "«sed» be ma’nî-ye «sad (100)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "سی",
+                "hawar": "sî"
+              },
+              "translation": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "سەد",
+                "hawar": "sed"
+              },
+              "translation": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "نرخ",
+                "hawar": "nirx"
+              },
+              "translation": {
+                "de": "Preis",
+                "en": "price",
+                "tr": "fiyat",
+                "fa": "قیمت",
+                "fa_hawar": "qeymat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u8-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u08-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wie viel kostet das?",
+            "en": "How much does this cost?",
+            "tr": "Bu ne kadar?",
+            "fa": "این چند است؟",
+            "fa_hawar": "În çand ast?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئەمە بە چەندە؟“ = Wie viel kostet das?",
+            "en": "“ئەمە بە چەندە؟” = How much does this cost?",
+            "tr": "“ئەمە بە چەندە؟” = Bu ne kadar?",
+            "fa": "«ئەمە بە چەندە؟» یعنی این چند است؟",
+            "fa_hawar": "«Eme be çende?» ya’nî în çand ast?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئەمە",
+              "بە چەندە"
+            ],
+            "hawar": [
+              "Eme",
+              "be çende"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "پارە",
+              "سەد"
+            ],
+            "hawar": [
+              "pare",
+              "sed"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l02-v5"
+          ],
+          "promptText": {
+            "de": "Preis",
+            "en": "price",
+            "tr": "fiyat",
+            "fa": "قیمت",
+            "fa_hawar": "qeymat"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„نرخ“ (nirx) bedeutet „Preis“.",
+            "en": "“نرخ” (nirx) means “price”.",
+            "tr": "“نرخ” (nirx) “fiyat” demektir.",
+            "fa": "«نرخ» به معنی «قیمت» است.",
+            "fa_hawar": "«nirx» be ma’nî-ye «qeymat» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "نرخ"
+            ],
+            "hawar": [
+              "nirx"
+            ]
+          }
+        },
+        {
+          "id": "s-u8-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u08-l01-v3"
+          ],
+          "promptText": {
+            "de": "dreizehn (13)",
+            "en": "thirteen (13)",
+            "tr": "on üç (13)",
+            "fa": "سیزده (۱۳)",
+            "fa_hawar": "sîzdah (13)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„سێزدە“ (sêzde) bedeutet „dreizehn (13)“.",
+            "en": "“سێزدە” (sêzde) means “thirteen (13)”.",
+            "tr": "“سێزدە” (sêzde) “on üç (13)” demektir.",
+            "fa": "«سێزدە» به معنی «سیزده (۱۳)» است.",
+            "fa_hawar": "«sêzde» be ma’nî-ye «sîzdah (13)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "سێزدە"
+            ],
+            "hawar": [
+              "sêzde"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

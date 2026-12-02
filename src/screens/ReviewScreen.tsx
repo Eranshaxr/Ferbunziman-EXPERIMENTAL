@@ -1,24 +1,20 @@
-﻿import React, { useMemo, useState } from 'react';
+import { SoundManager } from '../services/soundManager';
+import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { getDueSrsCards } from '../engine/srs';
 import {
   HAWAR_SPECIAL_CHARS,
-  LATIN_BASE_CHARS,
+  QWERTY_ROWS,
   SORANI_ARABIC_SPECIAL_CHARS,
   compareAnswerWithAccepted,
   getEffectiveScript,
   isRtlScript,
-  selectKurdishText,
-} from '../engine/unicode';
+  selectKurdishText, getLocalizedText } from '../engine/unicode';
 import { getVocabItem } from '../services/contentLoader';
 import { useAppStore } from '../store/useAppStore';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../theme/dialects';
+import { useAppTheme } from '../theme/useTheme';
 
 export const ReviewScreen: React.FC = () => {
   const { t } = useTranslation();
@@ -26,13 +22,16 @@ export const ReviewScreen: React.FC = () => {
     activeDialect,
     soraniScript,
     sourceLanguage,
+    persianScript,
     fontScale,
     srsQueue,
     recordSrsReviewSuccess,
     recordExerciseMistake,
   } = useAppStore();
 
-  const theme = DIALECT_THEMES[activeDialect];
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(activeDialect, tokens);
+  const [inputFocused, setInputFocused] = useState(false);
   const effectiveScript = getEffectiveScript(activeDialect, soraniScript);
   const inputIsRtl = isRtlScript(activeDialect, effectiveScript);
 
@@ -63,9 +62,11 @@ export const ReviewScreen: React.FC = () => {
     });
 
     if (res.isMatch) {
+      SoundManager.playCorrect().catch(() => {});
       setFeedback('correct');
       setHintDiacritics(false);
     } else {
+      SoundManager.playIncorrect().catch(() => {});
       setFeedback('wrong');
       setHintDiacritics(res.almostMatchHint === 'diacritics');
     }
@@ -85,13 +86,13 @@ export const ReviewScreen: React.FC = () => {
 
   if (dueCards.length === 0 || !currentVocab) {
     return (
-      <ScrollView contentContainerStyle={styles.container}>
-        <View style={styles.emptyCard}>
-          <Text style={styles.emptyEmoji}>âœ¨</Text>
-          <Text style={[styles.emptyTitle, { fontSize: 20 * fontScale }]}>
+      <ScrollView style={{ backgroundColor: tokens.background }} contentContainerStyle={styles.container}>
+        <View style={[styles.emptyCard, { backgroundColor: tokens.surface, borderColor: tokens.border }]}>
+          <Text style={styles.emptyEmoji}>✨</Text>
+          <Text style={[styles.emptyTitle, { color: tokens.textPrimary, fontSize: 20 * fontScale }]}>
             {t('review.emptyTitle')}
           </Text>
-          <Text style={[styles.emptyDesc, { fontSize: 14 * fontScale }]}>
+          <Text style={[styles.emptyDesc, { color: tokens.textSecondary, fontSize: 14 * fontScale }]}>
             {t('review.emptyDesc')}
           </Text>
         </View>
@@ -101,9 +102,9 @@ export const ReviewScreen: React.FC = () => {
 
   if (!sessionActive) {
     return (
-      <ScrollView contentContainerStyle={styles.container}>
-        <View style={[styles.overviewCard, { borderColor: theme.primaryLight }]}>
-          <Text style={[styles.title, { fontSize: 20 * fontScale }]}>{t('review.title')}</Text>
+      <ScrollView style={{ backgroundColor: tokens.background }} contentContainerStyle={styles.container}>
+        <View style={[styles.overviewCard, { backgroundColor: tokens.surface, borderColor: tokens.border }]}>
+          <Text style={[styles.title, { color: tokens.textPrimary, fontSize: 20 * fontScale }]}>{t('review.title')}</Text>
           <Text style={[styles.dueBadge, { color: theme.primary, fontSize: 16 * fontScale }]}>
             {t('review.dueCount', { count: dueCards.length })}
           </Text>
@@ -113,18 +114,17 @@ export const ReviewScreen: React.FC = () => {
               const vocab = getVocabItem(activeDialect, card.vocabId);
               if (!vocab) return null;
               return (
-                <View key={card.vocabId} style={styles.previewRow}>
+                <View key={card.vocabId} style={[styles.previewRow, { backgroundColor: tokens.surfaceElevated }]}>
                   <Text
                     style={{
                       fontFamily: getKurdishFontFamily(activeDialect, soraniScript, true),
                       fontSize: 16 * fontScale,
                       writingDirection: inputIsRtl ? 'rtl' : 'ltr',
-                      color: UI_COLORS.text,
-                    }}
+                                          }}
                   >
                     {selectKurdishText(vocab.text, activeDialect, soraniScript)}
                   </Text>
-                  <Text style={styles.boxTag}>{t('review.boxLabel', { box: card.box })}</Text>
+                  <Text style={[styles.boxTag, { color: tokens.textSecondary }]}>{t('review.boxLabel', { box: card.box })}</Text>
                 </View>
               );
             })}
@@ -132,9 +132,9 @@ export const ReviewScreen: React.FC = () => {
 
           <Pressable
             onPress={() => setSessionActive(true)}
-            style={[styles.primaryBtn, { backgroundColor: theme.primary }]}
+            style={[styles.primaryBtn, { backgroundColor: tokens.green, borderBottomWidth: 3, borderBottomColor: tokens.greenPressed }]}
           >
-            <Text style={styles.primaryBtnText}>{t('review.startReview')}</Text>
+            <Text style={[styles.primaryBtnText, { color: tokens.onGreen }]}>{t('review.startReview')}</Text>
           </Pressable>
         </View>
       </ScrollView>
@@ -144,17 +144,17 @@ export const ReviewScreen: React.FC = () => {
   const expectedDisplay = selectKurdishText(currentVocab.text, activeDialect, soraniScript);
 
   return (
-    <ScrollView contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
+    <ScrollView style={{ backgroundColor: tokens.background }} contentContainerStyle={styles.container} keyboardShouldPersistTaps="handled">
       <View style={styles.reviewHeader}>
-        <Text style={[styles.title, { fontSize: 18 * fontScale }]}>{t('review.title')}</Text>
+        <Text style={[styles.title, { color: tokens.textPrimary, fontSize: 18 * fontScale }]}>{t('review.title')}</Text>
         <Text style={[styles.dueBadge, { color: theme.primary }]}>
           {t('review.dueCount', { count: dueCards.length })}
         </Text>
       </View>
 
-      <View style={[styles.promptCard, { borderColor: theme.primaryLight, backgroundColor: theme.surfaceTint }]}>
-        <Text style={[styles.promptText, { fontSize: 22 * fontScale }]}>
-          {currentVocab.translations[sourceLanguage]}
+      <View style={[styles.promptCard, { borderColor: tokens.border, backgroundColor: tokens.surface }]}>
+        <Text style={[styles.promptText, { color: tokens.textPrimary, fontSize: 22 * fontScale }]}>
+          {getLocalizedText(currentVocab.translations, sourceLanguage, persianScript)}
         </Text>
       </View>
 
@@ -163,7 +163,9 @@ export const ReviewScreen: React.FC = () => {
         value={answerText}
         onChangeText={setAnswerText}
         placeholder={t('lesson.typePlaceholder')}
-        placeholderTextColor={UI_COLORS.textMuted}
+        placeholderTextColor={tokens.textDisabled}
+        onFocus={() => setInputFocused(true)}
+        onBlur={() => setInputFocused(false)}
         autoCapitalize="none"
         autoCorrect={false}
         style={[
@@ -173,54 +175,50 @@ export const ReviewScreen: React.FC = () => {
             fontFamily: getKurdishFontFamily(activeDialect, soraniScript, false),
             writingDirection: inputIsRtl ? 'rtl' : 'ltr',
             textAlign: inputIsRtl ? 'right' : 'left',
+            backgroundColor: tokens.surface,
+            color: tokens.textPrimary,
+            borderColor: inputFocused ? tokens.green : tokens.border,
           },
         ]}
       />
 
       {showLatinBaseRow && (
         <View style={styles.specialBar}>
-          <View style={styles.keyRow}>
-            {(LATIN_BASE_CHARS.slice(0, 13) as readonly string[]).map((ch) => (
-              <Pressable
-                key={ch}
-                disabled={feedback !== 'none'}
-                onPress={() => setAnswerText((prev) => `${prev}${ch}`)}
-                style={[styles.charBtn, styles.charBtnSmall]}
-                accessibilityLabel={`Insert ${ch}`}
-              >
-                <Text style={{ fontSize: 14 * fontScale, color: UI_COLORS.text }}>{ch}</Text>
-              </Pressable>
-            ))}
-          </View>
-          <View style={styles.keyRow}>
-            {(LATIN_BASE_CHARS.slice(13) as readonly string[]).map((ch) => (
-              <Pressable
-                key={ch}
-                disabled={feedback !== 'none'}
-                onPress={() => setAnswerText((prev) => `${prev}${ch}`)}
-                style={[styles.charBtn, styles.charBtnSmall]}
-                accessibilityLabel={`Insert ${ch}`}
-              >
-                <Text style={{ fontSize: 14 * fontScale, color: UI_COLORS.text }}>{ch}</Text>
-              </Pressable>
-            ))}
-            <Pressable
-              disabled={feedback !== 'none'}
-              onPress={() => setAnswerText((prev) => `${prev} `)}
-              style={[styles.charBtn, styles.spaceKey]}
-              accessibilityLabel="Insert space"
-            >
-              <Text style={{ fontSize: 12 * fontScale, color: UI_COLORS.text }}>␣</Text>
-            </Pressable>
-            <Pressable
-              disabled={feedback !== 'none'}
-              onPress={() => setAnswerText((prev) => prev.slice(0, -1))}
-              style={[styles.charBtn, styles.charBtnSmall]}
-              accessibilityLabel="Backspace"
-            >
-              <Text style={{ fontSize: 14 * fontScale, color: UI_COLORS.text }}>⌫</Text>
-            </Pressable>
-          </View>
+          {QWERTY_ROWS.map((row, rowIdx) => (
+            <View key={rowIdx} style={styles.keyRow}>
+              {row.map((ch) => (
+                <Pressable
+                  key={ch}
+                  disabled={feedback !== 'none'}
+                  onPress={() => setAnswerText((prev) => `${prev}${ch}`)}
+                  style={[styles.charBtn, styles.charBtnSmall, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
+                  accessibilityLabel={`Insert ${ch}`}
+                >
+                  <Text style={{ fontSize: 14 * fontScale, color: tokens.textPrimary }}>{ch}</Text>
+                </Pressable>
+              ))}
+              {rowIdx === 2 && (
+                <>
+                  <Pressable
+                    disabled={feedback !== 'none'}
+                    onPress={() => setAnswerText((prev) => `${prev} `)}
+                    style={[styles.charBtn, styles.spaceKey, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
+                    accessibilityLabel="Insert space"
+                  >
+                    <Text style={{ fontSize: 12 * fontScale, color: tokens.textPrimary }}>␣</Text>
+                  </Pressable>
+                  <Pressable
+                    disabled={feedback !== 'none'}
+                    onPress={() => setAnswerText((prev) => prev.slice(0, -1))}
+                    style={[styles.charBtn, styles.charBtnSmall, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
+                    accessibilityLabel="Backspace"
+                  >
+                    <Text style={{ fontSize: 14 * fontScale, color: tokens.textPrimary }}>⌫</Text>
+                  </Pressable>
+                </>
+              )}
+            </View>
+          ))}
         </View>
       )}
 
@@ -230,14 +228,13 @@ export const ReviewScreen: React.FC = () => {
             key={ch}
             disabled={feedback !== 'none'}
             onPress={() => setAnswerText((prev) => `${prev}${ch}`)}
-            style={styles.charBtn}
+            style={[styles.charBtn, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
           >
             <Text
               style={{
                 fontFamily: getKurdishFontFamily(activeDialect, soraniScript, true),
                 fontSize: 16 * fontScale,
-                color: UI_COLORS.text,
-              }}
+                              }}
             >
               {ch}
             </Text>
@@ -251,23 +248,23 @@ export const ReviewScreen: React.FC = () => {
             styles.feedbackBox,
             {
               backgroundColor:
-                feedback === 'correct' ? UI_COLORS.successBg : UI_COLORS.errorBg,
+                feedback === 'correct' ? tokens.greenContainer : tokens.redContainer,
             },
           ]}
         >
           <Text
             style={[
               styles.feedbackTitle,
-              { color: feedback === 'correct' ? UI_COLORS.success : UI_COLORS.error },
+              { color: feedback === 'correct' ? tokens.green : tokens.redText },
             ]}
           >
-            {feedback === 'correct' ? `âœ“ ${t('lesson.correct')}` : `âœ• ${t('lesson.incorrect')}`}
+            {feedback === 'correct' ? `✓ ${t('lesson.correct')}` : `✕ ${t('lesson.incorrect')}`}
           </Text>
           {hintDiacritics && (
-            <Text style={styles.hintText}>{t('lesson.almostDiacritics')}</Text>
+            <Text style={[styles.hintText, { color: tokens.gold }]}>{t('lesson.almostDiacritics')}</Text>
           )}
           {feedback === 'wrong' && (
-            <Text style={styles.solutionText}>
+            <Text style={[styles.solutionText, { color: tokens.textPrimary }]}>
               {t('lesson.correctSolution')}{' '}
               <Text style={{ fontFamily: getKurdishFontFamily(activeDialect, soraniScript, true) }}>
                 {expectedDisplay}
@@ -283,20 +280,20 @@ export const ReviewScreen: React.FC = () => {
           onPress={handleCheck}
           style={[
             styles.primaryBtn,
-            { backgroundColor: answerText.trim() ? theme.primary : UI_COLORS.locked },
+            { backgroundColor: answerText.trim() ? tokens.green : tokens.surfaceElevated },
           ]}
         >
-          <Text style={styles.primaryBtnText}>{t('lesson.check')}</Text>
+          <Text style={[styles.primaryBtnText, { color: tokens.onGreen }]}>{t('lesson.check')}</Text>
         </Pressable>
       ) : (
         <Pressable
           onPress={handleNext}
           style={[
             styles.primaryBtn,
-            { backgroundColor: feedback === 'correct' ? UI_COLORS.success : UI_COLORS.error },
+            { backgroundColor: feedback === 'correct' ? tokens.green : tokens.red },
           ]}
         >
-          <Text style={styles.primaryBtnText}>{t('lesson.continue')}</Text>
+          <Text style={[styles.primaryBtnText, { color: tokens.onGreen }]}>{t('lesson.continue')}</Text>
         </Pressable>
       )}
     </ScrollView>
@@ -310,10 +307,8 @@ const styles = StyleSheet.create({
     gap: 16,
   },
   emptyCard: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
-    borderColor: UI_COLORS.border,
-    borderRadius: 20,
+        borderWidth: 2,
+        borderRadius: 20,
     padding: 28,
     alignItems: 'center',
     gap: 10,
@@ -322,17 +317,14 @@ const styles = StyleSheet.create({
   emptyEmoji: { fontSize: 42 },
   emptyTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-    textAlign: 'center',
+        textAlign: 'center',
   },
   emptyDesc: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
-    textAlign: 'center',
+        textAlign: 'center',
   },
   overviewCard: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderRadius: 20,
     padding: 20,
     gap: 14,
@@ -344,8 +336,7 @@ const styles = StyleSheet.create({
   },
   title: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-  },
+      },
   dueBadge: {
     fontFamily: getLatinFontFamily(true),
   },
@@ -356,16 +347,14 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
-    backgroundColor: UI_COLORS.bg,
-    borderRadius: 12,
+        borderRadius: 12,
     paddingHorizontal: 12,
     paddingVertical: 10,
   },
   boxTag: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 12,
-    color: UI_COLORS.textMuted,
-  },
+      },
   promptCard: {
     borderWidth: 2,
     borderRadius: 18,
@@ -375,17 +364,13 @@ const styles = StyleSheet.create({
   },
   promptText: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-  },
+      },
   input: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
-    borderColor: UI_COLORS.borderStrong,
-    borderRadius: 16,
+        borderWidth: 2,
+        borderRadius: 16,
     paddingHorizontal: 16,
     paddingVertical: 14,
-    color: UI_COLORS.text,
-  },
+      },
   specialBar: {
     flexWrap: 'wrap',
     gap: 8,
@@ -399,11 +384,9 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   charBtn: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 1.5,
+        borderWidth: 1.5,
     borderBottomWidth: 3,
-    borderColor: UI_COLORS.borderStrong,
-    borderRadius: 10,
+        borderRadius: 10,
     minWidth: 38,
     height: 38,
     alignItems: 'center',
@@ -434,13 +417,11 @@ const styles = StyleSheet.create({
   hintText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 13,
-    color: UI_COLORS.warning,
-  },
+      },
   solutionText: {
     fontFamily: getLatinFontFamily(false),
     fontSize: 14,
-    color: UI_COLORS.text,
-  },
+      },
   primaryBtn: {
     borderRadius: 16,
     paddingVertical: 15,
@@ -449,7 +430,8 @@ const styles = StyleSheet.create({
   primaryBtnText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 16,
-    color: '#FFFFFF',
-  },
+      },
 });
+
+
 

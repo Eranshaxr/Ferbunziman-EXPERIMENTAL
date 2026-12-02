@@ -1,0 +1,1667 @@
+{
+  "id": "k-u10",
+  "courseId": "kurmanci-a1",
+  "order": 10,
+  "title": {
+    "de": "Farben & Kleidung",
+    "en": "Colors & Clothing",
+    "tr": "Renkler ve Kıyafetler",
+    "fa": "رنگ‌ها و پوشاک",
+    "fa_hawar": "Rang-hâ va pûşâk"
+  },
+  "description": {
+    "de": "Grundfarben und Kleidungsstücke über Kurmanci-Ezafe (-ê/-a) verbinden.",
+    "en": "Combine basic colors and clothing items using Kurmanji izafe (-ê/-a).",
+    "tr": "Kurmanci izafe (-ê/-a) ile renkleri ve kıyafetleri birleştirme.",
+    "fa": "ترکیب رنگ‌ها و پوشاک با کسره اضافه در کرمانجی.",
+    "fa_hawar": "Tarkîb-e rang-hâ va pûşâk bâ ezâfe dar Kormancî."
+  },
+  "icon": "shirt",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Ezafe „-ê“ (mask.) & „-a“ (fem.)",
+      "en": "Grammar: Izafe “-ê” & “-a”",
+      "tr": "Dilbilgisi: İzafe “-ê” & “-a”",
+      "fa": "نکته دستوری: اضافه مذکر «-ê» و مؤنث «-a»",
+      "fa_hawar": "Nokte-ye dastûrî: Ezâfe «-ê» va «-a»"
+    },
+    "summary": {
+      "de": "Maskuline Nomen nehmen „-ê“ (kirasê spî = weißes Hemd), feminine Nomen „-a“ vor dem Adjektiv.",
+      "en": "Masculine nouns take “-ê” (kirasê spî = white shirt), feminine nouns take “-a” before adjectives.",
+      "tr": "Eril isimler “-ê” (kirasê spî = beyaz gömlek), dişil isimler “-a” eki alır.",
+      "fa": "در کرمانجی نام‌های مذکر با «-ê» و مؤنث با «-a» به صفت پیوند می‌خورند.",
+      "fa_hawar": "Dar Kormancî nâm-hâ-ye mozakkar bâ «-ê» va mo’annas bâ «-a» be sefat peyvand mîxorand."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "k-u10-l1",
+      "unitId": "k-u10",
+      "order": 1,
+      "title": {
+        "de": "Die Farben",
+        "en": "Colors",
+        "tr": "Renkler",
+        "fa": "رنگ‌ها",
+        "fa_hawar": "Rang-hâ"
+      },
+      "subtitle": {
+        "de": "sor, kesk, zer, spî, reş, şîn",
+        "en": "sor, kesk, zer, spî, reş, şîn",
+        "tr": "sor, kesk, zer, spî, reş, şîn",
+        "fa": "سرخ، سبز، زرد، سپید، سیاه، آبی",
+        "fa_hawar": "sor, kesk, zer, spî, reş, şîn"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u10-l01-v1",
+        "k-u10-l01-v2",
+        "k-u10-l01-v3",
+        "k-u10-l01-v4",
+        "k-u10-l01-v5",
+        "k-u10-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u10-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u10-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "sor"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„sor“ bedeutet „rot“.",
+            "en": "“sor” means “red”.",
+            "tr": "“sor” “kırmızı” demektir.",
+            "fa": "این واژه به معنی «سرخ» است.",
+            "fa_hawar": "«sor» be ma’nî-ye «sorx» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "rot",
+                "en": "red",
+                "tr": "kırmızı",
+                "fa": "سرخ",
+                "fa_hawar": "sorx"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "grün",
+                "en": "green",
+                "tr": "yeşil",
+                "fa": "سبز",
+                "fa_hawar": "sabz"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "gelb",
+                "en": "yellow",
+                "tr": "sarı",
+                "fa": "زرد",
+                "fa_hawar": "zard"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u10-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u10-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u10_l01_w02.mp3",
+            "ttsFallbackText": "kesk",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "kesk"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„kesk“ bedeutet „grün“.",
+            "en": "“kesk” means “green”.",
+            "tr": "“kesk” “yeşil” demektir.",
+            "fa": "این واژه به معنی «سبز» است.",
+            "fa_hawar": "«kesk» be ma’nî-ye «sabz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "kesk"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "zer"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "spî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u10-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u10-l01-v1",
+            "k-u10-l01-v2",
+            "k-u10-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„sor“ bedeutet „rot“.",
+            "en": "“sor” means “red”.",
+            "tr": "“sor” “kırmızı” demektir.",
+            "fa": "این واژه به معنی «سرخ» است.",
+            "fa_hawar": "«sor» be ma’nî-ye «sorx» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "sor"
+              },
+              "translation": {
+                "de": "rot",
+                "en": "red",
+                "tr": "kırmızı",
+                "fa": "سرخ",
+                "fa_hawar": "sorx"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "kesk"
+              },
+              "translation": {
+                "de": "grün",
+                "en": "green",
+                "tr": "yeşil",
+                "fa": "سبز",
+                "fa_hawar": "sabz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "zer"
+              },
+              "translation": {
+                "de": "gelb",
+                "en": "yellow",
+                "tr": "sarı",
+                "fa": "زرد",
+                "fa_hawar": "zard"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u10-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l01-v3"
+          ],
+          "promptText": {
+            "de": "gelb",
+            "en": "yellow",
+            "tr": "sarı",
+            "fa": "زرد",
+            "fa_hawar": "zard"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„zer“ bedeutet „gelb“.",
+            "en": "“zer” means “yellow”.",
+            "tr": "“zer” “sarı” demektir.",
+            "fa": "این واژه به معنی «زرد» است.",
+            "fa_hawar": "«zer» be ma’nî-ye «zard» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "zer"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u10-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "spî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„spî“ bedeutet „weiß“.",
+            "en": "“spî” means “white”.",
+            "tr": "“spî” “beyaz” demektir.",
+            "fa": "این واژه به معنی «سپید» است.",
+            "fa_hawar": "«spî» be ma’nî-ye «sepîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "schwarz",
+                "en": "black",
+                "tr": "siyah",
+                "fa": "سیاه",
+                "fa_hawar": "sîyâh"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "weiß",
+                "en": "white",
+                "tr": "beyaz",
+                "fa": "سپید",
+                "fa_hawar": "sepîd"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "rot",
+                "en": "red",
+                "tr": "kırmızı",
+                "fa": "سرخ",
+                "fa_hawar": "sorx"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u10-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u10-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u10_l01_w05.mp3",
+            "ttsFallbackText": "reş",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "reş"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„reş“ bedeutet „schwarz“.",
+            "en": "“reş” means “black”.",
+            "tr": "“reş” “siyah” demektir.",
+            "fa": "این واژه به معنی «سیاه» است.",
+            "fa_hawar": "«reş» be ma’nî-ye «sîyâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "spî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "şîn"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "reş"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u10-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u10-l01-v4",
+            "k-u10-l01-v5",
+            "k-u10-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„reş“ bedeutet „schwarz“.",
+            "en": "“reş” means “black”.",
+            "tr": "“reş” “siyah” demektir.",
+            "fa": "این واژه به معنی «سیاه» است.",
+            "fa_hawar": "«reş» be ma’nî-ye «sîyâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "spî"
+              },
+              "translation": {
+                "de": "weiß",
+                "en": "white",
+                "tr": "beyaz",
+                "fa": "سپید",
+                "fa_hawar": "sepîd"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "reş"
+              },
+              "translation": {
+                "de": "schwarz",
+                "en": "black",
+                "tr": "siyah",
+                "fa": "سیاه",
+                "fa_hawar": "sîyâh"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "şîn"
+              },
+              "translation": {
+                "de": "blau",
+                "en": "blue",
+                "tr": "mavi",
+                "fa": "آبی",
+                "fa_hawar": "âbî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u10-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u10-l01-v1"
+          ],
+          "promptText": {
+            "de": "Grün, Gelb und Rot",
+            "en": "Green, yellow and red",
+            "tr": "Yeşil, sarı ve kırmızı",
+            "fa": "سبز، زرد و سرخ",
+            "fa_hawar": "Sabz, zard va sorx"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Kesk, zer û sor“ = Grün, Gelb und Rot (Ala Rengîn).",
+            "en": "“Kesk, zer û sor” = Green, yellow and red.",
+            "tr": "“Kesk, zer û sor” = Yeşil, sarı ve kırmızı.",
+            "fa": "این ترکیب یعنی «سبز، زرد و سرخ».",
+            "fa_hawar": "«Kesk, zer û sor» ya’nî sabz, zard u sorx."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Kesk,",
+              "zer",
+              "û",
+              "sor"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "reş",
+              "şîn"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l01-v6"
+          ],
+          "promptText": {
+            "de": "blau",
+            "en": "blue",
+            "tr": "mavi",
+            "fa": "آبی",
+            "fa_hawar": "âbî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„şîn“ bedeutet „blau“.",
+            "en": "“şîn” means “blue”.",
+            "tr": "“şîn” “mavi” demektir.",
+            "fa": "این واژه به معنی «آبی» است.",
+            "fa_hawar": "«şîn» be ma’nî-ye «âbî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "şîn"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l01-v2"
+          ],
+          "promptText": {
+            "de": "grün",
+            "en": "green",
+            "tr": "yeşil",
+            "fa": "سبز",
+            "fa_hawar": "sabz"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kesk“ bedeutet „grün“.",
+            "en": "“kesk” means “green”.",
+            "tr": "“kesk” “yeşil” demektir.",
+            "fa": "این واژه به معنی «سبز» است.",
+            "fa_hawar": "«kesk» be ma’nî-ye «sabz» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kesk"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u10-l2",
+      "unitId": "k-u10",
+      "order": 2,
+      "title": {
+        "de": "Kleidung",
+        "en": "Clothing",
+        "tr": "Kıyafetler",
+        "fa": "پوشاک",
+        "fa_hawar": "Pûşâk"
+      },
+      "subtitle": {
+        "de": "kinc, kiras, pantor, pêlav, nû, kevn",
+        "en": "kinc, kiras, pantor, pêlav, nû, kevn",
+        "tr": "kinc, kiras, pantor, pêlav, nû, kevn",
+        "fa": "لباس، پیراهن، شلوار، کفش، نو",
+        "fa_hawar": "kinc, kiras, pantor, pêlav, nû, kevn"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u10-l02-v1",
+        "k-u10-l02-v2",
+        "k-u10-l02-v3",
+        "k-u10-l02-v4",
+        "k-u10-l02-v5",
+        "k-u10-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u10-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u10-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "kinc"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„kinc“ bedeutet „Kleidung“.",
+            "en": "“kinc” means “clothes”.",
+            "tr": "“kinc” “kıyafet” demektir.",
+            "fa": "این واژه به معنی «لباس» است.",
+            "fa_hawar": "«kinc» be ma’nî-ye «lebâs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Kleidung",
+                "en": "clothes",
+                "tr": "kıyafet",
+                "fa": "لباس",
+                "fa_hawar": "lebâs"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hemd / Kleid",
+                "en": "shirt / dress",
+                "tr": "gömlek / elbise",
+                "fa": "پیراهن",
+                "fa_hawar": "pîrâhan"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Hose",
+                "en": "pants / trousers",
+                "tr": "pantolon",
+                "fa": "شلوار",
+                "fa_hawar": "şalvâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u10-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u10-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u10_l02_w02.mp3",
+            "ttsFallbackText": "kiras",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "kiras"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„kiras“ bedeutet „Hemd / Kleid“.",
+            "en": "“kiras” means “shirt / dress”.",
+            "tr": "“kiras” “gömlek / elbise” demektir.",
+            "fa": "این واژه به معنی «پیراهن» است.",
+            "fa_hawar": "«kiras» be ma’nî-ye «pîrâhan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "kiras"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "pantor"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "pêlav"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u10-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u10-l02-v1",
+            "k-u10-l02-v2",
+            "k-u10-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„kinc“ bedeutet „Kleidung“.",
+            "en": "“kinc” means “clothes”.",
+            "tr": "“kinc” “kıyafet” demektir.",
+            "fa": "این واژه به معنی «لباس» است.",
+            "fa_hawar": "«kinc» be ma’nî-ye «lebâs» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "kinc"
+              },
+              "translation": {
+                "de": "Kleidung",
+                "en": "clothes",
+                "tr": "kıyafet",
+                "fa": "لباس",
+                "fa_hawar": "lebâs"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "kiras"
+              },
+              "translation": {
+                "de": "Hemd / Kleid",
+                "en": "shirt / dress",
+                "tr": "gömlek / elbise",
+                "fa": "پیراهن",
+                "fa_hawar": "pîrâhan"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "pantor"
+              },
+              "translation": {
+                "de": "Hose",
+                "en": "pants / trousers",
+                "tr": "pantolon",
+                "fa": "شلوار",
+                "fa_hawar": "şalvâr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u10-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l02-v3"
+          ],
+          "promptText": {
+            "de": "Hose",
+            "en": "pants / trousers",
+            "tr": "pantolon",
+            "fa": "شلوار",
+            "fa_hawar": "şalvâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„pantor“ bedeutet „Hose“.",
+            "en": "“pantor” means “pants / trousers”.",
+            "tr": "“pantor” “pantolon” demektir.",
+            "fa": "این واژه به معنی «شلوار» است.",
+            "fa_hawar": "«pantor» be ma’nî-ye «şalvâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "pantor"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u10-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "pêlav"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„pêlav“ bedeutet „Schuh(e)“.",
+            "en": "“pêlav” means “shoe(s)”.",
+            "tr": "“pêlav” “ayakkabı” demektir.",
+            "fa": "این واژه به معنی «کفش» است.",
+            "fa_hawar": "«pêlav» be ma’nî-ye «kafş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "neu",
+                "en": "new",
+                "tr": "yeni",
+                "fa": "نو",
+                "fa_hawar": "now"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Schuh(e)",
+                "en": "shoe(s)",
+                "tr": "ayakkabı",
+                "fa": "کفش",
+                "fa_hawar": "kafş"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Kleidung",
+                "en": "clothes",
+                "tr": "kıyafet",
+                "fa": "لباس",
+                "fa_hawar": "lebâs"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u10-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u10-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u10_l02_w05.mp3",
+            "ttsFallbackText": "nû",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "nû"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„nû“ bedeutet „neu“.",
+            "en": "“nû” means “new”.",
+            "tr": "“nû” “yeni” demektir.",
+            "fa": "این واژه به معنی «نو» است.",
+            "fa_hawar": "«nû» be ma’nî-ye «now» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "pêlav"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "kevn"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "nû"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u10-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u10-l02-v4",
+            "k-u10-l02-v5",
+            "k-u10-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„nû“ bedeutet „neu“.",
+            "en": "“nû” means “new”.",
+            "tr": "“nû” “yeni” demektir.",
+            "fa": "این واژه به معنی «نو» است.",
+            "fa_hawar": "«nû» be ma’nî-ye «now» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "pêlav"
+              },
+              "translation": {
+                "de": "Schuh(e)",
+                "en": "shoe(s)",
+                "tr": "ayakkabı",
+                "fa": "کفش",
+                "fa_hawar": "kafş"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "nû"
+              },
+              "translation": {
+                "de": "neu",
+                "en": "new",
+                "tr": "yeni",
+                "fa": "نو",
+                "fa_hawar": "now"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "kevn"
+              },
+              "translation": {
+                "de": "alt",
+                "en": "old",
+                "tr": "eski",
+                "fa": "کهنه",
+                "fa_hawar": "kohne"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u10-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u10-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ein weißes Hemd",
+            "en": "A white shirt",
+            "tr": "Beyaz bir gömlek",
+            "fa": "یک پیراهن سپید",
+            "fa_hawar": "Yek pîrâhan-e sepîd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Kirasê spî“ = weißes Hemd.",
+            "en": "“Kirasê spî” = white shirt.",
+            "tr": "“Kirasê spî” = beyaz gömlek.",
+            "fa": "این ترکیب یعنی «پیراهن سپید».",
+            "fa_hawar": "«Kirasê spî» ya’nî pîrâhan-e sepîd."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Kirasê",
+              "spî"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "kevn",
+              "pêlav"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l02-v6"
+          ],
+          "promptText": {
+            "de": "alt",
+            "en": "old",
+            "tr": "eski",
+            "fa": "کهنه",
+            "fa_hawar": "kohne"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kevn“ bedeutet „alt“.",
+            "en": "“kevn” means “old”.",
+            "tr": "“kevn” “eski” demektir.",
+            "fa": "این واژه به معنی «کهنه» است.",
+            "fa_hawar": "«kevn» be ma’nî-ye «kohne» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kevn"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l02-v2"
+          ],
+          "promptText": {
+            "de": "Hemd / Kleid",
+            "en": "shirt / dress",
+            "tr": "gömlek / elbise",
+            "fa": "پیراهن",
+            "fa_hawar": "pîrâhan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kiras“ bedeutet „Hemd / Kleid“.",
+            "en": "“kiras” means “shirt / dress”.",
+            "tr": "“kiras” “gömlek / elbise” demektir.",
+            "fa": "این واژه به معنی «پیراهن» است.",
+            "fa_hawar": "«kiras» be ma’nî-ye «pîrâhan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kiras"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u10-l3",
+      "unitId": "k-u10",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u10-l01-v1",
+        "k-u10-l01-v3",
+        "k-u10-l01-v6",
+        "k-u10-l02-v1",
+        "k-u10-l02-v3",
+        "k-u10-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u10-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u10-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "sor"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„sor“ bedeutet „rot“.",
+            "en": "“sor” means “red”.",
+            "tr": "“sor” “kırmızı” demektir.",
+            "fa": "این واژه به معنی «سرخ» است.",
+            "fa_hawar": "«sor» be ma’nî-ye «sorx» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "rot",
+                "en": "red",
+                "tr": "kırmızı",
+                "fa": "سرخ",
+                "fa_hawar": "sorx"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "gelb",
+                "en": "yellow",
+                "tr": "sarı",
+                "fa": "زرد",
+                "fa_hawar": "zard"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "blau",
+                "en": "blue",
+                "tr": "mavi",
+                "fa": "آبی",
+                "fa_hawar": "âbî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u10-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u10-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u10_l01_w03.mp3",
+            "ttsFallbackText": "zer",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "zer"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„zer“ bedeutet „gelb“.",
+            "en": "“zer” means “yellow”.",
+            "tr": "“zer” “sarı” demektir.",
+            "fa": "این واژه به معنی «زرد» است.",
+            "fa_hawar": "«zer» be ma’nî-ye «zard» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "zer"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "şîn"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "kinc"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u10-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u10-l01-v1",
+            "k-u10-l01-v3",
+            "k-u10-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„sor“ bedeutet „rot“.",
+            "en": "“sor” means “red”.",
+            "tr": "“sor” “kırmızı” demektir.",
+            "fa": "این واژه به معنی «سرخ» است.",
+            "fa_hawar": "«sor» be ma’nî-ye «sorx» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "sor"
+              },
+              "translation": {
+                "de": "rot",
+                "en": "red",
+                "tr": "kırmızı",
+                "fa": "سرخ",
+                "fa_hawar": "sorx"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "zer"
+              },
+              "translation": {
+                "de": "gelb",
+                "en": "yellow",
+                "tr": "sarı",
+                "fa": "زرد",
+                "fa_hawar": "zard"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "şîn"
+              },
+              "translation": {
+                "de": "blau",
+                "en": "blue",
+                "tr": "mavi",
+                "fa": "آبی",
+                "fa_hawar": "âbî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u10-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l01-v6"
+          ],
+          "promptText": {
+            "de": "blau",
+            "en": "blue",
+            "tr": "mavi",
+            "fa": "آبی",
+            "fa_hawar": "âbî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„şîn“ bedeutet „blau“.",
+            "en": "“şîn” means “blue”.",
+            "tr": "“şîn” “mavi” demektir.",
+            "fa": "این واژه به معنی «آبی» است.",
+            "fa_hawar": "«şîn» be ma’nî-ye «âbî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "şîn"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u10-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "kinc"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„kinc“ bedeutet „Kleidung“.",
+            "en": "“kinc” means “clothes”.",
+            "tr": "“kinc” “kıyafet” demektir.",
+            "fa": "این واژه به معنی «لباس» است.",
+            "fa_hawar": "«kinc» be ma’nî-ye «lebâs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Hose",
+                "en": "pants / trousers",
+                "tr": "pantolon",
+                "fa": "شلوار",
+                "fa_hawar": "şalvâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Kleidung",
+                "en": "clothes",
+                "tr": "kıyafet",
+                "fa": "لباس",
+                "fa_hawar": "lebâs"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "rot",
+                "en": "red",
+                "tr": "kırmızı",
+                "fa": "سرخ",
+                "fa_hawar": "sorx"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u10-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u10-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u10_l02_w03.mp3",
+            "ttsFallbackText": "pantor",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "pantor"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„pantor“ bedeutet „Hose“.",
+            "en": "“pantor” means “pants / trousers”.",
+            "tr": "“pantor” “pantolon” demektir.",
+            "fa": "این واژه به معنی «شلوار» است.",
+            "fa_hawar": "«pantor» be ma’nî-ye «şalvâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "kinc"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "nû"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "pantor"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u10-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u10-l02-v1",
+            "k-u10-l02-v3",
+            "k-u10-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„pantor“ bedeutet „Hose“.",
+            "en": "“pantor” means “pants / trousers”.",
+            "tr": "“pantor” “pantolon” demektir.",
+            "fa": "این واژه به معنی «شلوار» است.",
+            "fa_hawar": "«pantor» be ma’nî-ye «şalvâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "kinc"
+              },
+              "translation": {
+                "de": "Kleidung",
+                "en": "clothes",
+                "tr": "kıyafet",
+                "fa": "لباس",
+                "fa_hawar": "lebâs"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "pantor"
+              },
+              "translation": {
+                "de": "Hose",
+                "en": "pants / trousers",
+                "tr": "pantolon",
+                "fa": "شلوار",
+                "fa_hawar": "şalvâr"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "nû"
+              },
+              "translation": {
+                "de": "neu",
+                "en": "new",
+                "tr": "yeni",
+                "fa": "نو",
+                "fa_hawar": "now"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u10-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u10-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ein weißes Hemd",
+            "en": "A white shirt",
+            "tr": "Beyaz bir gömlek",
+            "fa": "یک پیراهن سپید",
+            "fa_hawar": "Yek pîrâhan-e sepîd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Kirasê spî“ = weißes Hemd.",
+            "en": "“Kirasê spî” = white shirt.",
+            "tr": "“Kirasê spî” = beyaz gömlek.",
+            "fa": "این ترکیب یعنی «پیراهن سپید».",
+            "fa_hawar": "«Kirasê spî» ya’nî pîrâhan-e sepîd."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Kirasê",
+              "spî"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "kevn",
+              "pêlav"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l02-v5"
+          ],
+          "promptText": {
+            "de": "neu",
+            "en": "new",
+            "tr": "yeni",
+            "fa": "نو",
+            "fa_hawar": "now"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„nû“ bedeutet „neu“.",
+            "en": "“nû” means “new”.",
+            "tr": "“nû” “yeni” demektir.",
+            "fa": "این واژه به معنی «نو» است.",
+            "fa_hawar": "«nû» be ma’nî-ye «now» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "nû"
+            ]
+          }
+        },
+        {
+          "id": "k-u10-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u10-l01-v3"
+          ],
+          "promptText": {
+            "de": "gelb",
+            "en": "yellow",
+            "tr": "sarı",
+            "fa": "زرد",
+            "fa_hawar": "zard"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„zer“ bedeutet „gelb“.",
+            "en": "“zer” means “yellow”.",
+            "tr": "“zer” “sarı” demektir.",
+            "fa": "این واژه به معنی «زرد» است.",
+            "fa_hawar": "«zer» be ma’nî-ye «zard» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "zer"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

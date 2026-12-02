@@ -88,5 +88,18 @@
     "syncNow": "Sync now",
     "syncLocalNote": "Supabase sync is ready. Without configured .env keys, progress stays saved locally.",
     "resetProgress": "Reset progress"
+  },
+  "auth": {
+    "registerSubtitle": "Create your account to save your learning progress on your PC.",
+    "loginSubtitle": "Sign in to load your saved learning progress.",
+    "registerTab": "Register",
+    "loginTab": "Sign in",
+    "emailPlaceholder": "Email address",
+    "passwordPlaceholder": "Password (min 4 chars)",
+    "registerBtn": "Register & continue",
+    "loginBtn": "Sign in & load",
+    "loading": "Please wait...",
+    "skipGuest": "Continue without account",
+    "chooseLang": "1. Choose language"
   }
 }

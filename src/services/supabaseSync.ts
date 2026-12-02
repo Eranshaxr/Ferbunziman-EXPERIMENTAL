@@ -1,3 +1,4 @@
+import { loginLocalUser, registerLocalUser } from './localAuthSync';
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 import { AppProgressState } from '../types/progress';
 
@@ -30,10 +31,12 @@ export interface AuthResult {
 export async function signUpWithEmail(email: string, password: string): Promise<AuthResult> {
   const client = getSupabaseClient();
   if (!client) {
-    return {
-      ok: false,
-      error: 'Supabase is not configured (.env missing). Using local guest storage.',
-    };
+    try {
+      const res = await registerLocalUser(email, password);
+      return { ok: true, userId: res.email };
+    } catch (err) {
+      return { ok: false, error: err instanceof Error ? err.message : 'PC-Server Fehler' };
+    }
   }
   const { data, error } = await client.auth.signUp({ email, password });
   if (error) {
@@ -45,10 +48,12 @@ export async function signUpWithEmail(email: string, password: string): Promise<
 export async function signInWithEmail(email: string, password: string): Promise<AuthResult> {
   const client = getSupabaseClient();
   if (!client) {
-    return {
-      ok: false,
-      error: 'Supabase is not configured (.env missing). Using local guest storage.',
-    };
+    try {
+      const res = await loginLocalUser(email, password);
+      return { ok: true, userId: res.email };
+    } catch (err) {
+      return { ok: false, error: err instanceof Error ? err.message : 'PC-Server Fehler' };
+    }
   }
   const { data, error } = await client.auth.signInWithPassword({ email, password });
   if (error) {

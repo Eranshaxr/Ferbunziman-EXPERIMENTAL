@@ -7,11 +7,17 @@ export type DialectId = 'kurmanci' | 'sorani';
 
 export type ScriptType = 'hawar' | 'arabic';
 
-export type SourceLanguage = 'de' | 'en' | 'tr';
+export type SourceLanguage = 'de' | 'en' | 'tr' | 'fa';
 
 export type ReviewStatus = 'unverified' | 'native_reviewed';
 
-export type LocalizedText = Record<SourceLanguage, string>;
+export type LocalizedText = {
+  de: string;
+  en: string;
+  tr: string;
+  fa?: string;
+  fa_hawar?: string;
+};
 
 /**
  * Bilingual script representation for Kurdish text.
@@ -165,6 +171,16 @@ export type Exercise =
   | PairMatchExercise
   | ListeningExercise;
 
+export interface ReadingLine {
+  text: KurdishText;
+  translation: LocalizedText;
+}
+
+export interface ReadingPassage {
+  title?: LocalizedText;
+  lines: ReadingLine[];
+}
+
 export interface Lesson {
   id: string;
   unitId: string;
@@ -173,17 +189,34 @@ export interface Lesson {
   subtitle: LocalizedText;
   xpReward: number;
   vocabIds: string[];
+  readingText?: ReadingPassage;
   exercises: Exercise[];
   reviewStatus: ReviewStatus;
+}
+
+export interface GrammarNote {
+  title: LocalizedText;
+  summary: LocalizedText;
+  reviewStatus?: ReviewStatus;
+}
+
+export interface CultureCard {
+  title: LocalizedText;
+  body: LocalizedText;
+  reviewStatus: ReviewStatus;
+  factCheckNote?: string;
 }
 
 export interface Unit {
   id: string;
   courseId: string;
   order: number;
+  chapter?: 'foundations' | 'culture';
   title: LocalizedText;
   description: LocalizedText;
   icon: string;
+  grammarNote?: GrammarNote;
+  cultureCard?: CultureCard;
   lessons: Lesson[];
 }
 

@@ -2,13 +2,35 @@
   "k-silav": {
     "id": "k-silav",
     "dialect": "kurmanci",
-    "text": { "hawar": "Silav" },
-    "translations": { "de": "Hallo", "en": "Hello", "tr": "Merhaba" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Silav", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Silav"
+    },
+    "translations": {
+      "de": "Hallo",
+      "en": "Hello",
+      "tr": "Merhaba"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Silav",
+      "ttsIsEmergencyFallback": true
+    },
     "example": {
-      "text": { "hawar": "Silav, çawa yî?" },
-      "translations": { "de": "Hallo, wie geht es dir?", "en": "Hello, how are you?", "tr": "Merhaba, nasılsın?" },
-      "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Silav, çawa yî?", "ttsIsEmergencyFallback": true }
+      "text": {
+        "hawar": "Silav, çawa yî?"
+      },
+      "translations": {
+        "de": "Hallo, wie geht es dir?",
+        "en": "Hello, how are you?",
+        "tr": "Merhaba, nasılsın?"
+      },
+      "audio": {
+        "status": "placeholder",
+        "nativeFile": null,
+        "ttsFallbackText": "Silav, çawa yî?",
+        "ttsIsEmergencyFallback": true
+      }
     },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
@@ -16,9 +38,20 @@
   "k-rojbas": {
     "id": "k-rojbas",
     "dialect": "kurmanci",
-    "text": { "hawar": "Rojbaş" },
-    "translations": { "de": "Guten Tag", "en": "Good day", "tr": "İyi günler" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Rojbaş", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Rojbaş"
+    },
+    "translations": {
+      "de": "Guten Tag",
+      "en": "Good day",
+      "tr": "İyi günler"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Rojbaş",
+      "ttsIsEmergencyFallback": true
+    },
     "illustrationKey": "sun",
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
@@ -26,149 +59,4921 @@
   "k-sibehbas": {
     "id": "k-sibehbas",
     "dialect": "kurmanci",
-    "text": { "hawar": "Sibeh baş" },
-    "translations": { "de": "Guten Morgen", "en": "Good morning", "tr": "Günaydın" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Sibeh baş", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Sibeh baş"
+    },
+    "translations": {
+      "de": "Guten Morgen",
+      "en": "Good morning",
+      "tr": "Günaydın"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Sibeh baş",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
   },
   "k-sevbas": {
     "id": "k-sevbas",
     "dialect": "kurmanci",
-    "text": { "hawar": "Şev baş" },
-    "translations": { "de": "Gute Nacht", "en": "Good night", "tr": "İyi geceler" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Şev baş", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Şev baş"
+    },
+    "translations": {
+      "de": "Gute Nacht",
+      "en": "Good night",
+      "tr": "İyi geceler"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Şev baş",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
   },
   "k-spas": {
     "id": "k-spas",
     "dialect": "kurmanci",
-    "text": { "hawar": "Spas" },
-    "translations": { "de": "Danke", "en": "Thank you", "tr": "Teşekkürler" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Spas", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Spas"
+    },
+    "translations": {
+      "de": "Danke",
+      "en": "Thank you",
+      "tr": "Teşekkürler"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Spas",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-cawayi": {
     "id": "k-cawayi",
     "dialect": "kurmanci",
-    "text": { "hawar": "Çawa yî?" },
-    "translations": { "de": "Wie geht es dir?", "en": "How are you?", "tr": "Nasılsın?" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Çawa yî", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Çawa yî?"
+    },
+    "translations": {
+      "de": "Wie geht es dir?",
+      "en": "How are you?",
+      "tr": "Nasılsın?"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Çawa yî",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-ezbasim": {
     "id": "k-ezbasim",
     "dialect": "kurmanci",
-    "text": { "hawar": "Ez baş im" },
-    "translations": { "de": "Mir geht es gut", "en": "I am fine", "tr": "İyiyim" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Ez baş im", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Ez baş im"
+    },
+    "translations": {
+      "de": "Mir geht es gut",
+      "en": "I am fine",
+      "tr": "İyiyim"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Ez baş im",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-ere": {
     "id": "k-ere",
     "dialect": "kurmanci",
-    "text": { "hawar": "Erê" },
-    "translations": { "de": "Ja", "en": "Yes", "tr": "Evet" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Erê", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Erê"
+    },
+    "translations": {
+      "de": "Ja",
+      "en": "Yes",
+      "tr": "Evet"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Erê",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-na": {
     "id": "k-na",
     "dialect": "kurmanci",
-    "text": { "hawar": "Na" },
-    "translations": { "de": "Nein", "en": "No", "tr": "Hayır" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Na", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Na"
+    },
+    "translations": {
+      "de": "Nein",
+      "en": "No",
+      "tr": "Hayır"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Na",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-bixerhati": {
     "id": "k-bixerhati",
     "dialect": "kurmanci",
-    "text": { "hawar": "Bi xêr hatî" },
-    "translations": { "de": "Willkommen", "en": "Welcome", "tr": "Hoş geldin" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Bi xêr hatî", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Bi xêr hatî"
+    },
+    "translations": {
+      "de": "Willkommen",
+      "en": "Welcome",
+      "tr": "Hoş geldin"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Bi xêr hatî",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "greeting",
     "reviewStatus": "unverified"
   },
   "k-ez": {
     "id": "k-ez",
     "dialect": "kurmanci",
-    "text": { "hawar": "Ez" },
-    "translations": { "de": "Ich", "en": "I", "tr": "Ben" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Ez", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Ez"
+    },
+    "translations": {
+      "de": "Ich",
+      "en": "I",
+      "tr": "Ben",
+      "fa": "من",
+      "fa_hawar": "Man"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Ez",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "pronoun",
     "reviewStatus": "unverified"
   },
   "k-tu": {
     "id": "k-tu",
     "dialect": "kurmanci",
-    "text": { "hawar": "Tu" },
-    "translations": { "de": "Du", "en": "You", "tr": "Sen" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Tu", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Tu"
+    },
+    "translations": {
+      "de": "Du",
+      "en": "You",
+      "tr": "Sen",
+      "fa": "تو",
+      "fa_hawar": "To"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Tu",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "pronoun",
     "reviewStatus": "unverified"
   },
   "k-navemin": {
     "id": "k-navemin",
     "dialect": "kurmanci",
-    "text": { "hawar": "Navê min Azad e" },
-    "translations": { "de": "Mein Name ist Azad", "en": "My name is Azad", "tr": "Benim adım Azad" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Navê min Azad e", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Navê min Azad e"
+    },
+    "translations": {
+      "de": "Mein Name ist Azad",
+      "en": "My name is Azad",
+      "tr": "Benim adım Azad"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Navê min Azad e",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-navete": {
     "id": "k-navete",
     "dialect": "kurmanci",
-    "text": { "hawar": "Navê te çi ye?" },
-    "translations": { "de": "Wie heißt du?", "en": "What is your name?", "tr": "Adın ne?" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Navê te çi ye", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Navê te çi ye?"
+    },
+    "translations": {
+      "de": "Wie heißt du?",
+      "en": "What is your name?",
+      "tr": "Adın ne?",
+      "fa": "نام شما چیست؟",
+      "fa_hawar": "Nâm-e şomâ çîst?"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Navê te çi ye",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-jikudere": {
     "id": "k-jikudere",
     "dialect": "kurmanci",
-    "text": { "hawar": "Tu ji ku derê yî?" },
-    "translations": { "de": "Woher kommst du?", "en": "Where are you from?", "tr": "Nerelisin?" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Tu ji ku derê yî", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Tu ji ku derê yî?"
+    },
+    "translations": {
+      "de": "Woher kommst du?",
+      "en": "Where are you from?",
+      "tr": "Nerelisin?",
+      "fa": "اهل کجا هستید؟",
+      "fa_hawar": "Ahl-e kocâ hastîd?"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Tu ji ku derê yî",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
   "k-ezkurdim": {
     "id": "k-ezkurdim",
     "dialect": "kurmanci",
-    "text": { "hawar": "Ez kurd im" },
-    "translations": { "de": "Ich bin Kurde / Kurdin", "en": "I am Kurdish", "tr": "Ben Kürdüm" },
-    "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "Ez kurd im", "ttsIsEmergencyFallback": true },
+    "text": {
+      "hawar": "Ez kurd im"
+    },
+    "translations": {
+      "de": "Ich bin Kurde / Kurdin",
+      "en": "I am Kurdish",
+      "tr": "Ben Kürdüm",
+      "fa": "من کرد هستم",
+      "fa_hawar": "Man Kord hastam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "Ez kurd im",
+      "ttsIsEmergencyFallback": true
+    },
     "partOfSpeech": "phrase",
     "reviewStatus": "unverified"
   },
-  "k-yek": { "id": "k-yek", "dialect": "kurmanci", "text": { "hawar": "yek" }, "translations": { "de": "eins", "en": "one", "tr": "bir" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "yek", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-du": { "id": "k-du", "dialect": "kurmanci", "text": { "hawar": "du" }, "translations": { "de": "zwei", "en": "two", "tr": "iki" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "du", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-se": { "id": "k-se", "dialect": "kurmanci", "text": { "hawar": "sê" }, "translations": { "de": "drei", "en": "three", "tr": "üç" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "sê", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-car": { "id": "k-car", "dialect": "kurmanci", "text": { "hawar": "çar" }, "translations": { "de": "vier", "en": "four", "tr": "dört" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "çar", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-penc": { "id": "k-penc", "dialect": "kurmanci", "text": { "hawar": "pênc" }, "translations": { "de": "fünf", "en": "five", "tr": "beş" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "pênc", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-ses": { "id": "k-ses", "dialect": "kurmanci", "text": { "hawar": "şeş" }, "translations": { "de": "sechs", "en": "six", "tr": "altı" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "şeş", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-heft": { "id": "k-heft", "dialect": "kurmanci", "text": { "hawar": "heft" }, "translations": { "de": "sieben", "en": "seven", "tr": "yedi" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "heft", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-hest": { "id": "k-hest", "dialect": "kurmanci", "text": { "hawar": "heşt" }, "translations": { "de": "acht", "en": "eight", "tr": "sekiz" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "heşt", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-neh": { "id": "k-neh", "dialect": "kurmanci", "text": { "hawar": "neh" }, "translations": { "de": "neun", "en": "nine", "tr": "dokuz" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "neh", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-deh": { "id": "k-deh", "dialect": "kurmanci", "text": { "hawar": "deh" }, "translations": { "de": "zehn", "en": "ten", "tr": "on" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "deh", "ttsIsEmergencyFallback": true }, "partOfSpeech": "number", "reviewStatus": "unverified" },
-  "k-malbat": { "id": "k-malbat", "dialect": "kurmanci", "text": { "hawar": "malbat" }, "translations": { "de": "Familie", "en": "family", "tr": "aile" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "malbat", "ttsIsEmergencyFallback": true }, "illustrationKey": "family", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-dayik": { "id": "k-dayik", "dialect": "kurmanci", "text": { "hawar": "dayik" }, "translations": { "de": "Mutter", "en": "mother", "tr": "anne" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "dayik", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-bav": { "id": "k-bav", "dialect": "kurmanci", "text": { "hawar": "bav" }, "translations": { "de": "Vater", "en": "father", "tr": "baba" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "bav", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-bira": { "id": "k-bira", "dialect": "kurmanci", "text": { "hawar": "bira" }, "translations": { "de": "Bruder", "en": "brother", "tr": "erkek kardeş" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "bira", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-xwisk": { "id": "k-xwisk", "dialect": "kurmanci", "text": { "hawar": "xwişk" }, "translations": { "de": "Schwester", "en": "sister", "tr": "kız kardeş" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "xwişk", "ttsIsEmergencyFallback": true }, "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-mal": { "id": "k-mal", "dialect": "kurmanci", "text": { "hawar": "mal" }, "translations": { "de": "Haus / Zuhause", "en": "house / home", "tr": "ev" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "mal", "ttsIsEmergencyFallback": true }, "illustrationKey": "house", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-av": { "id": "k-av", "dialect": "kurmanci", "text": { "hawar": "av" }, "translations": { "de": "Wasser", "en": "water", "tr": "su" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "av", "ttsIsEmergencyFallback": true }, "illustrationKey": "water", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-nan": { "id": "k-nan", "dialect": "kurmanci", "text": { "hawar": "nan" }, "translations": { "de": "Brot", "en": "bread", "tr": "ekmek" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "nan", "ttsIsEmergencyFallback": true }, "illustrationKey": "bread", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-cay": { "id": "k-cay", "dialect": "kurmanci", "text": { "hawar": "çay" }, "translations": { "de": "Tee", "en": "tea", "tr": "çay" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "çay", "ttsIsEmergencyFallback": true }, "illustrationKey": "tea", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-qehwe": { "id": "k-qehwe", "dialect": "kurmanci", "text": { "hawar": "qehwe" }, "translations": { "de": "Kaffee", "en": "coffee", "tr": "kahve" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "qehwe", "ttsIsEmergencyFallback": true }, "illustrationKey": "coffee", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-sir": { "id": "k-sir", "dialect": "kurmanci", "text": { "hawar": "şîr" }, "translations": { "de": "Milch", "en": "milk", "tr": "süt" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "şîr", "ttsIsEmergencyFallback": true }, "illustrationKey": "milk", "partOfSpeech": "noun", "reviewStatus": "unverified" },
-  "k-sev": { "id": "k-sev", "dialect": "kurmanci", "text": { "hawar": "sêv" }, "translations": { "de": "Apfel", "en": "apple", "tr": "elma" }, "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "sêv", "ttsIsEmergencyFallback": true }, "illustrationKey": "apple", "partOfSpeech": "noun", "reviewStatus": "unverified" }
+  "k-yek": {
+    "id": "k-yek",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "yek"
+    },
+    "translations": {
+      "de": "eins",
+      "en": "one",
+      "tr": "bir",
+      "fa": "یک",
+      "fa_hawar": "yek"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "yek",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-du": {
+    "id": "k-du",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "du"
+    },
+    "translations": {
+      "de": "zwei",
+      "en": "two",
+      "tr": "iki",
+      "fa": "دو",
+      "fa_hawar": "do"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "du",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-se": {
+    "id": "k-se",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "sê"
+    },
+    "translations": {
+      "de": "drei",
+      "en": "three",
+      "tr": "üç",
+      "fa": "سه",
+      "fa_hawar": "se"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "sê",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-car": {
+    "id": "k-car",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "çar"
+    },
+    "translations": {
+      "de": "vier",
+      "en": "four",
+      "tr": "dört",
+      "fa": "چهار",
+      "fa_hawar": "çahâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "çar",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-penc": {
+    "id": "k-penc",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "pênc"
+    },
+    "translations": {
+      "de": "fünf",
+      "en": "five",
+      "tr": "beş",
+      "fa": "پنج",
+      "fa_hawar": "panc"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "pênc",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-ses": {
+    "id": "k-ses",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "şeş"
+    },
+    "translations": {
+      "de": "sechs",
+      "en": "six",
+      "tr": "altı",
+      "fa": "شش",
+      "fa_hawar": "şeş"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "şeş",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-heft": {
+    "id": "k-heft",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "heft"
+    },
+    "translations": {
+      "de": "sieben",
+      "en": "seven",
+      "tr": "yedi",
+      "fa": "هفت",
+      "fa_hawar": "haft"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "heft",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-hest": {
+    "id": "k-hest",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "heşt"
+    },
+    "translations": {
+      "de": "acht",
+      "en": "eight",
+      "tr": "sekiz",
+      "fa": "هشت",
+      "fa_hawar": "haşt"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "heşt",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-neh": {
+    "id": "k-neh",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "neh"
+    },
+    "translations": {
+      "de": "neun",
+      "en": "nine",
+      "tr": "dokuz",
+      "fa": "نه",
+      "fa_hawar": "noh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "neh",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-deh": {
+    "id": "k-deh",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "deh"
+    },
+    "translations": {
+      "de": "zehn",
+      "en": "ten",
+      "tr": "on",
+      "fa": "ده",
+      "fa_hawar": "dah"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "deh",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "number",
+    "reviewStatus": "unverified"
+  },
+  "k-malbat": {
+    "id": "k-malbat",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "malbat"
+    },
+    "translations": {
+      "de": "Familie",
+      "en": "family",
+      "tr": "aile",
+      "fa": "خانواده",
+      "fa_hawar": "xânevâde"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "malbat",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "family",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-dayik": {
+    "id": "k-dayik",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "dayik"
+    },
+    "translations": {
+      "de": "Mutter",
+      "en": "mother",
+      "tr": "anne",
+      "fa": "مادر",
+      "fa_hawar": "mâdar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "dayik",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-bav": {
+    "id": "k-bav",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "bav"
+    },
+    "translations": {
+      "de": "Vater",
+      "en": "father",
+      "tr": "baba",
+      "fa": "پدر",
+      "fa_hawar": "pedar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "bav",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-bira": {
+    "id": "k-bira",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "bira"
+    },
+    "translations": {
+      "de": "Bruder",
+      "en": "brother",
+      "tr": "erkek kardeş",
+      "fa": "برادر",
+      "fa_hawar": "barâdar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "bira",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-xwisk": {
+    "id": "k-xwisk",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "xwişk"
+    },
+    "translations": {
+      "de": "Schwester",
+      "en": "sister",
+      "tr": "kız kardeş",
+      "fa": "خواهر",
+      "fa_hawar": "xâhar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "xwişk",
+      "ttsIsEmergencyFallback": true
+    },
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-mal": {
+    "id": "k-mal",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "mal"
+    },
+    "translations": {
+      "de": "Haus / Zuhause",
+      "en": "house / home",
+      "tr": "ev"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "mal",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "house",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-av": {
+    "id": "k-av",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "av"
+    },
+    "translations": {
+      "de": "Wasser",
+      "en": "water",
+      "tr": "su",
+      "fa": "آب",
+      "fa_hawar": "âb"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "av",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "water",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-nan": {
+    "id": "k-nan",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "nan"
+    },
+    "translations": {
+      "de": "Brot",
+      "en": "bread",
+      "tr": "ekmek",
+      "fa": "نان",
+      "fa_hawar": "nân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "nan",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "bread",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-cay": {
+    "id": "k-cay",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "çay"
+    },
+    "translations": {
+      "de": "Tee",
+      "en": "tea",
+      "tr": "çay",
+      "fa": "چای",
+      "fa_hawar": "çây"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "çay",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "tea",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-qehwe": {
+    "id": "k-qehwe",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "qehwe"
+    },
+    "translations": {
+      "de": "Kaffee",
+      "en": "coffee",
+      "tr": "kahve",
+      "fa": "قهوه",
+      "fa_hawar": "qahve"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "qehwe",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "coffee",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-sir": {
+    "id": "k-sir",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "şîr"
+    },
+    "translations": {
+      "de": "Milch",
+      "en": "milk",
+      "tr": "süt",
+      "fa": "شیر",
+      "fa_hawar": "şîr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "şîr",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "milk",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-sev": {
+    "id": "k-sev",
+    "dialect": "kurmanci",
+    "text": {
+      "hawar": "sêv"
+    },
+    "translations": {
+      "de": "Apfel",
+      "en": "apple",
+      "tr": "elma",
+      "fa": "سیب",
+      "fa_hawar": "sîb"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": null,
+      "ttsFallbackText": "sêv",
+      "ttsIsEmergencyFallback": true
+    },
+    "illustrationKey": "apple",
+    "partOfSpeech": "noun",
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l01-v1": {
+    "id": "k-u06-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "Şemî"
+    },
+    "translations": {
+      "de": "Samstag",
+      "en": "Saturday",
+      "tr": "Cumartesi",
+      "fa": "شنبه",
+      "fa_hawar": "Şanbe"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l01_w01.mp3",
+      "ttsFallbackText": "Şemî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l01-v2": {
+    "id": "k-u06-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "Yekşem"
+    },
+    "translations": {
+      "de": "Sonntag",
+      "en": "Sunday",
+      "tr": "Pazar",
+      "fa": "یکشنبه",
+      "fa_hawar": "Yekşanbe"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l01_w02.mp3",
+      "ttsFallbackText": "Yekşem",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l01-v3": {
+    "id": "k-u06-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "Duşem"
+    },
+    "translations": {
+      "de": "Montag",
+      "en": "Monday",
+      "tr": "Pazartesi",
+      "fa": "دوشنبه",
+      "fa_hawar": "Doşanbe"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l01_w03.mp3",
+      "ttsFallbackText": "Duşem",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l01-v4": {
+    "id": "k-u06-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "Sêşem"
+    },
+    "translations": {
+      "de": "Dienstag",
+      "en": "Tuesday",
+      "tr": "Salı",
+      "fa": "سه‌شنبه",
+      "fa_hawar": "Seşanbe"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l01_w04.mp3",
+      "ttsFallbackText": "Sêşem",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l01-v5": {
+    "id": "k-u06-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "Çarşem"
+    },
+    "translations": {
+      "de": "Mittwoch",
+      "en": "Wednesday",
+      "tr": "Çarşamba",
+      "fa": "چهارشنبه",
+      "fa_hawar": "Çahârşanbe"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l01_w05.mp3",
+      "ttsFallbackText": "Çarşem",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l01-v6": {
+    "id": "k-u06-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "Înî"
+    },
+    "translations": {
+      "de": "Freitag",
+      "en": "Friday",
+      "tr": "Cuma",
+      "fa": "جمعه",
+      "fa_hawar": "Com’e"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l01_w06.mp3",
+      "ttsFallbackText": "Înî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Regional variant: Roja înê"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l02-v1": {
+    "id": "k-u06-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "îro"
+    },
+    "translations": {
+      "de": "heute",
+      "en": "today",
+      "tr": "bugün",
+      "fa": "امروز",
+      "fa_hawar": "emrûz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l02_w01.mp3",
+      "ttsFallbackText": "îro",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l02-v2": {
+    "id": "k-u06-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "sibê"
+    },
+    "translations": {
+      "de": "morgen",
+      "en": "tomorrow",
+      "tr": "yarın",
+      "fa": "فردا",
+      "fa_hawar": "fardâ"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l02_w02.mp3",
+      "ttsFallbackText": "sibê",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l02-v3": {
+    "id": "k-u06-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "duh"
+    },
+    "translations": {
+      "de": "gestern",
+      "en": "yesterday",
+      "tr": "dün",
+      "fa": "دیروز",
+      "fa_hawar": "dîrûz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l02_w03.mp3",
+      "ttsFallbackText": "duh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l02-v4": {
+    "id": "k-u06-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "hefte"
+    },
+    "translations": {
+      "de": "Woche",
+      "en": "week",
+      "tr": "hafta",
+      "fa": "هفته",
+      "fa_hawar": "hafte"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l02_w04.mp3",
+      "ttsFallbackText": "hefte",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l02-v5": {
+    "id": "k-u06-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "meh"
+    },
+    "translations": {
+      "de": "Monat",
+      "en": "month",
+      "tr": "ay",
+      "fa": "ماه",
+      "fa_hawar": "mâh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l02_w05.mp3",
+      "ttsFallbackText": "meh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u06-l02-v6": {
+    "id": "k-u06-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 6,
+    "text": {
+      "hawar": "sal"
+    },
+    "translations": {
+      "de": "Jahr",
+      "en": "year",
+      "tr": "yıl",
+      "fa": "سال",
+      "fa_hawar": "sâl"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u06_l02_w06.mp3",
+      "ttsFallbackText": "sal",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l01-v1": {
+    "id": "k-u07-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "saet"
+    },
+    "translations": {
+      "de": "Stunde / Uhr",
+      "en": "hour / o’clock",
+      "tr": "saat",
+      "fa": "ساعت",
+      "fa_hawar": "sâ’at"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l01_w01.mp3",
+      "ttsFallbackText": "saet",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l01-v2": {
+    "id": "k-u07-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "deqîqe"
+    },
+    "translations": {
+      "de": "Minute",
+      "en": "minute",
+      "tr": "dakika",
+      "fa": "دقیقه",
+      "fa_hawar": "daqîqe"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l01_w02.mp3",
+      "ttsFallbackText": "deqîqe",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l01-v3": {
+    "id": "k-u07-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "niha"
+    },
+    "translations": {
+      "de": "jetzt",
+      "en": "now",
+      "tr": "şimdi",
+      "fa": "اکنون",
+      "fa_hawar": "aknûn"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l01_w03.mp3",
+      "ttsFallbackText": "niha",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l01-v4": {
+    "id": "k-u07-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "nîvro"
+    },
+    "translations": {
+      "de": "Mittag",
+      "en": "noon",
+      "tr": "öğle",
+      "fa": "ظهر",
+      "fa_hawar": "zohr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l01_w04.mp3",
+      "ttsFallbackText": "nîvro",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l01-v5": {
+    "id": "k-u07-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "êvar"
+    },
+    "translations": {
+      "de": "Abend",
+      "en": "evening",
+      "tr": "akşam",
+      "fa": "عصر",
+      "fa_hawar": "asr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l01_w05.mp3",
+      "ttsFallbackText": "êvar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l01-v6": {
+    "id": "k-u07-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "zû"
+    },
+    "translations": {
+      "de": "früh",
+      "en": "early",
+      "tr": "erken",
+      "fa": "زود",
+      "fa_hawar": "zûd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l01_w06.mp3",
+      "ttsFallbackText": "zû",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l02-v1": {
+    "id": "k-u07-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "ez dixebitim"
+    },
+    "translations": {
+      "de": "ich arbeite",
+      "en": "I work",
+      "tr": "çalışıyorum",
+      "fa": "کار می‌کنم",
+      "fa_hawar": "kâr mîkonam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l02_w01.mp3",
+      "ttsFallbackText": "ez dixebitim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l02-v2": {
+    "id": "k-u07-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "ez fêr dibim"
+    },
+    "translations": {
+      "de": "ich lerne",
+      "en": "I learn",
+      "tr": "öğreniyorum",
+      "fa": "یاد می‌گیرم",
+      "fa_hawar": "yâd mîgîram"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l02_w02.mp3",
+      "ttsFallbackText": "ez fêr dibim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l02-v3": {
+    "id": "k-u07-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "ez diçim"
+    },
+    "translations": {
+      "de": "ich gehe",
+      "en": "I go",
+      "tr": "gidiyorum",
+      "fa": "می‌روم",
+      "fa_hawar": "mîravam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l02_w03.mp3",
+      "ttsFallbackText": "ez diçim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l02-v4": {
+    "id": "k-u07-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "ez têm"
+    },
+    "translations": {
+      "de": "ich komme",
+      "en": "I come",
+      "tr": "geliyorum",
+      "fa": "می‌آیم",
+      "fa_hawar": "mîâyam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l02_w04.mp3",
+      "ttsFallbackText": "ez têm",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l02-v5": {
+    "id": "k-u07-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "ez radizim"
+    },
+    "translations": {
+      "de": "ich schlafe",
+      "en": "I sleep",
+      "tr": "uyuyorum",
+      "fa": "می‌خوابم",
+      "fa_hawar": "mîxâbam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l02_w05.mp3",
+      "ttsFallbackText": "ez radizim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u07-l02-v6": {
+    "id": "k-u07-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 7,
+    "text": {
+      "hawar": "ez radibim"
+    },
+    "translations": {
+      "de": "ich stehe auf",
+      "en": "I wake up",
+      "tr": "kalkıyorum",
+      "fa": "بیدار می‌شوم",
+      "fa_hawar": "bîdâr mîşavam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u07_l02_w06.mp3",
+      "ttsFallbackText": "ez radibim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l01-v1": {
+    "id": "k-u08-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "yanzdeh"
+    },
+    "translations": {
+      "de": "elf (11)",
+      "en": "eleven (11)",
+      "tr": "on bir (11)",
+      "fa": "یازده (۱۱)",
+      "fa_hawar": "yâzdah (11)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l01_w01.mp3",
+      "ttsFallbackText": "yanzdeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l01-v2": {
+    "id": "k-u08-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "dwanzdeh"
+    },
+    "translations": {
+      "de": "zwölf (12)",
+      "en": "twelve (12)",
+      "tr": "on iki (12)",
+      "fa": "دوازده (۱۲)",
+      "fa_hawar": "davâzdah (12)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l01_w02.mp3",
+      "ttsFallbackText": "dwanzdeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l01-v3": {
+    "id": "k-u08-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "sêzdeh"
+    },
+    "translations": {
+      "de": "dreizehn (13)",
+      "en": "thirteen (13)",
+      "tr": "on üç (13)",
+      "fa": "سیزده (۱۳)",
+      "fa_hawar": "sîzdah (13)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l01_w03.mp3",
+      "ttsFallbackText": "sêzdeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l01-v4": {
+    "id": "k-u08-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "panzdeh"
+    },
+    "translations": {
+      "de": "fünfzehn (15)",
+      "en": "fifteen (15)",
+      "tr": "on beş (15)",
+      "fa": "پانزده (۱۵)",
+      "fa_hawar": "pânzdah (15)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l01_w04.mp3",
+      "ttsFallbackText": "panzdeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l01-v5": {
+    "id": "k-u08-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "hijdeh"
+    },
+    "translations": {
+      "de": "achtzehn (18)",
+      "en": "eighteen (18)",
+      "tr": "on sekiz (18)",
+      "fa": "هجده (۱۸)",
+      "fa_hawar": "hejdah (18)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l01_w05.mp3",
+      "ttsFallbackText": "hijdeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l01-v6": {
+    "id": "k-u08-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "bîst"
+    },
+    "translations": {
+      "de": "zwanzig (20)",
+      "en": "twenty (20)",
+      "tr": "yirmi (20)",
+      "fa": "بیست (۲۰)",
+      "fa_hawar": "bîst (20)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l01_w06.mp3",
+      "ttsFallbackText": "bîst",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l02-v1": {
+    "id": "k-u08-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "sî"
+    },
+    "translations": {
+      "de": "dreißig (30)",
+      "en": "thirty (30)",
+      "tr": "otuz (30)",
+      "fa": "سی (۳۰)",
+      "fa_hawar": "sî (30)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l02_w01.mp3",
+      "ttsFallbackText": "sî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l02-v2": {
+    "id": "k-u08-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "pêncî"
+    },
+    "translations": {
+      "de": "fünfzig (50)",
+      "en": "fifty (50)",
+      "tr": "elli (50)",
+      "fa": "پنجاه (۵۰)",
+      "fa_hawar": "pancâh (50)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l02_w02.mp3",
+      "ttsFallbackText": "pêncî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l02-v3": {
+    "id": "k-u08-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "sed"
+    },
+    "translations": {
+      "de": "hundert (100)",
+      "en": "one hundred (100)",
+      "tr": "yüz (100)",
+      "fa": "صد (۱۰۰)",
+      "fa_hawar": "sad (100)"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l02_w03.mp3",
+      "ttsFallbackText": "sed",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l02-v4": {
+    "id": "k-u08-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "pere"
+    },
+    "translations": {
+      "de": "Geld",
+      "en": "money",
+      "tr": "para",
+      "fa": "پول",
+      "fa_hawar": "pûl"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l02_w04.mp3",
+      "ttsFallbackText": "pere",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l02-v5": {
+    "id": "k-u08-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "biha"
+    },
+    "translations": {
+      "de": "Preis / Wert",
+      "en": "price / value",
+      "tr": "fiyat / değer",
+      "fa": "قیمت",
+      "fa_hawar": "qeymat"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l02_w05.mp3",
+      "ttsFallbackText": "biha",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u08-l02-v6": {
+    "id": "k-u08-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 8,
+    "text": {
+      "hawar": "çend"
+    },
+    "translations": {
+      "de": "wie viel?",
+      "en": "how much?",
+      "tr": "ne kadar?",
+      "fa": "چند؟",
+      "fa_hawar": "çand?"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u08_l02_w06.mp3",
+      "ttsFallbackText": "çend",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l01-v1": {
+    "id": "k-u09-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "bazar"
+    },
+    "translations": {
+      "de": "Markt / Basar",
+      "en": "market / bazaar",
+      "tr": "pazar / çarşı",
+      "fa": "بازار",
+      "fa_hawar": "bâzâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l01_w01.mp3",
+      "ttsFallbackText": "bazar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l01-v2": {
+    "id": "k-u09-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "dikan"
+    },
+    "translations": {
+      "de": "Laden / Geschäft",
+      "en": "shop / store",
+      "tr": "dükkân / mağaza",
+      "fa": "مغازه",
+      "fa_hawar": "maqâze"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l01_w02.mp3",
+      "ttsFallbackText": "dikan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l01-v3": {
+    "id": "k-u09-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "kirîn"
+    },
+    "translations": {
+      "de": "kaufen",
+      "en": "to buy",
+      "tr": "satın almak",
+      "fa": "خریدن",
+      "fa_hawar": "xarîdan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l01_w03.mp3",
+      "ttsFallbackText": "kirîn",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l01-v4": {
+    "id": "k-u09-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "erzan"
+    },
+    "translations": {
+      "de": "billig / günstig",
+      "en": "cheap",
+      "tr": "ucuz",
+      "fa": "ارزان",
+      "fa_hawar": "arzân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l01_w04.mp3",
+      "ttsFallbackText": "erzan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l01-v5": {
+    "id": "k-u09-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "biha"
+    },
+    "translations": {
+      "de": "teuer",
+      "en": "expensive",
+      "tr": "pahalı",
+      "fa": "گران",
+      "fa_hawar": "gerân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l01_w05.mp3",
+      "ttsFallbackText": "biha",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l01-v6": {
+    "id": "k-u09-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "ji kerema xwe"
+    },
+    "translations": {
+      "de": "bitte",
+      "en": "please",
+      "tr": "lütfen",
+      "fa": "لطفاً",
+      "fa_hawar": "lotfan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l01_w06.mp3",
+      "ttsFallbackText": "ji kerema xwe",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l02-v1": {
+    "id": "k-u09-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "fêkî"
+    },
+    "translations": {
+      "de": "Obst",
+      "en": "fruit",
+      "tr": "meyve",
+      "fa": "میوه",
+      "fa_hawar": "mîve"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l02_w01.mp3",
+      "ttsFallbackText": "fêkî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l02-v2": {
+    "id": "k-u09-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "hêşînahî"
+    },
+    "translations": {
+      "de": "Gemüse",
+      "en": "vegetables",
+      "tr": "sebze",
+      "fa": "سبزیجات",
+      "fa_hawar": "sabzîcât"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l02_w02.mp3",
+      "ttsFallbackText": "hêşînahî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l02-v3": {
+    "id": "k-u09-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "bacanê sor"
+    },
+    "translations": {
+      "de": "Tomate",
+      "en": "tomato",
+      "tr": "domates",
+      "fa": "گوجه‌فرنگی",
+      "fa_hawar": "gocefarangî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l02_w03.mp3",
+      "ttsFallbackText": "bacanê sor",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l02-v4": {
+    "id": "k-u09-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "goşt"
+    },
+    "translations": {
+      "de": "Fleisch",
+      "en": "meat",
+      "tr": "et",
+      "fa": "گوشت",
+      "fa_hawar": "gûşt"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l02_w04.mp3",
+      "ttsFallbackText": "goşt",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l02-v5": {
+    "id": "k-u09-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "ez dixwazim"
+    },
+    "translations": {
+      "de": "ich möchte",
+      "en": "I want",
+      "tr": "istiyorum",
+      "fa": "می‌خواهم",
+      "fa_hawar": "mîxâham"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l02_w05.mp3",
+      "ttsFallbackText": "ez dixwazim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u09-l02-v6": {
+    "id": "k-u09-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 9,
+    "text": {
+      "hawar": "ez naxwazim"
+    },
+    "translations": {
+      "de": "ich möchte nicht",
+      "en": "I do not want",
+      "tr": "istemiyorum",
+      "fa": "نمی‌خواهم",
+      "fa_hawar": "nemîxâham"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u09_l02_w06.mp3",
+      "ttsFallbackText": "ez naxwazim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l01-v1": {
+    "id": "k-u10-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "sor"
+    },
+    "translations": {
+      "de": "rot",
+      "en": "red",
+      "tr": "kırmızı",
+      "fa": "سرخ",
+      "fa_hawar": "sorx"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l01_w01.mp3",
+      "ttsFallbackText": "sor",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l01-v2": {
+    "id": "k-u10-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "kesk"
+    },
+    "translations": {
+      "de": "grün",
+      "en": "green",
+      "tr": "yeşil",
+      "fa": "سبز",
+      "fa_hawar": "sabz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l01_w02.mp3",
+      "ttsFallbackText": "kesk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l01-v3": {
+    "id": "k-u10-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "zer"
+    },
+    "translations": {
+      "de": "gelb",
+      "en": "yellow",
+      "tr": "sarı",
+      "fa": "زرد",
+      "fa_hawar": "zard"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l01_w03.mp3",
+      "ttsFallbackText": "zer",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l01-v4": {
+    "id": "k-u10-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "spî"
+    },
+    "translations": {
+      "de": "weiß",
+      "en": "white",
+      "tr": "beyaz",
+      "fa": "سپید",
+      "fa_hawar": "sepîd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l01_w04.mp3",
+      "ttsFallbackText": "spî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l01-v5": {
+    "id": "k-u10-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "reş"
+    },
+    "translations": {
+      "de": "schwarz",
+      "en": "black",
+      "tr": "siyah",
+      "fa": "سیاه",
+      "fa_hawar": "sîyâh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l01_w05.mp3",
+      "ttsFallbackText": "reş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l01-v6": {
+    "id": "k-u10-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "şîn"
+    },
+    "translations": {
+      "de": "blau",
+      "en": "blue",
+      "tr": "mavi",
+      "fa": "آبی",
+      "fa_hawar": "âbî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l01_w06.mp3",
+      "ttsFallbackText": "şîn",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l02-v1": {
+    "id": "k-u10-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "kinc"
+    },
+    "translations": {
+      "de": "Kleidung",
+      "en": "clothes",
+      "tr": "kıyafet",
+      "fa": "لباس",
+      "fa_hawar": "lebâs"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l02_w01.mp3",
+      "ttsFallbackText": "kinc",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l02-v2": {
+    "id": "k-u10-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "kiras"
+    },
+    "translations": {
+      "de": "Hemd / Kleid",
+      "en": "shirt / dress",
+      "tr": "gömlek / elbise",
+      "fa": "پیراهن",
+      "fa_hawar": "pîrâhan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l02_w02.mp3",
+      "ttsFallbackText": "kiras",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l02-v3": {
+    "id": "k-u10-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "pantor"
+    },
+    "translations": {
+      "de": "Hose",
+      "en": "pants / trousers",
+      "tr": "pantolon",
+      "fa": "شلوار",
+      "fa_hawar": "şalvâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l02_w03.mp3",
+      "ttsFallbackText": "pantor",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l02-v4": {
+    "id": "k-u10-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "pêlav"
+    },
+    "translations": {
+      "de": "Schuh(e)",
+      "en": "shoe(s)",
+      "tr": "ayakkabı",
+      "fa": "کفش",
+      "fa_hawar": "kafş"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l02_w04.mp3",
+      "ttsFallbackText": "pêlav",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l02-v5": {
+    "id": "k-u10-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "nû"
+    },
+    "translations": {
+      "de": "neu",
+      "en": "new",
+      "tr": "yeni",
+      "fa": "نو",
+      "fa_hawar": "now"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l02_w05.mp3",
+      "ttsFallbackText": "nû",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u10-l02-v6": {
+    "id": "k-u10-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 10,
+    "text": {
+      "hawar": "kevn"
+    },
+    "translations": {
+      "de": "alt",
+      "en": "old",
+      "tr": "eski",
+      "fa": "کهنه",
+      "fa_hawar": "kohne"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u10_l02_w06.mp3",
+      "ttsFallbackText": "kevn",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l01-v1": {
+    "id": "k-u11-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "ser"
+    },
+    "translations": {
+      "de": "Kopf",
+      "en": "head",
+      "tr": "baş",
+      "fa": "سر",
+      "fa_hawar": "sar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l01_w01.mp3",
+      "ttsFallbackText": "ser",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l01-v2": {
+    "id": "k-u11-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "çav"
+    },
+    "translations": {
+      "de": "Auge",
+      "en": "eye",
+      "tr": "göz",
+      "fa": "چشم",
+      "fa_hawar": "çaşm"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l01_w02.mp3",
+      "ttsFallbackText": "çav",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l01-v3": {
+    "id": "k-u11-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "dest"
+    },
+    "translations": {
+      "de": "Hand",
+      "en": "hand",
+      "tr": "el",
+      "fa": "دست",
+      "fa_hawar": "dast"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l01_w03.mp3",
+      "ttsFallbackText": "dest",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l01-v4": {
+    "id": "k-u11-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "dil"
+    },
+    "translations": {
+      "de": "Herz",
+      "en": "heart",
+      "tr": "kalp / gönül",
+      "fa": "دل",
+      "fa_hawar": "del"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l01_w04.mp3",
+      "ttsFallbackText": "dil",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l01-v5": {
+    "id": "k-u11-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "diran"
+    },
+    "translations": {
+      "de": "Zahn",
+      "en": "tooth",
+      "tr": "diş",
+      "fa": "دندان",
+      "fa_hawar": "dandân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l01_w05.mp3",
+      "ttsFallbackText": "diran",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l01-v6": {
+    "id": "k-u11-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "zik"
+    },
+    "translations": {
+      "de": "Bauch",
+      "en": "stomach / belly",
+      "tr": "karın",
+      "fa": "شکم",
+      "fa_hawar": "şekam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l01_w06.mp3",
+      "ttsFallbackText": "zik",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l02-v1": {
+    "id": "k-u11-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "nexweş"
+    },
+    "translations": {
+      "de": "krank",
+      "en": "sick / ill",
+      "tr": "hasta",
+      "fa": "بیمار",
+      "fa_hawar": "bîmâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l02_w01.mp3",
+      "ttsFallbackText": "nexweş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l02-v2": {
+    "id": "k-u11-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "sax"
+    },
+    "translations": {
+      "de": "gesund",
+      "en": "healthy",
+      "tr": "sağlıklı",
+      "fa": "تندرست",
+      "fa_hawar": "tandorost"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l02_w02.mp3",
+      "ttsFallbackText": "sax",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l02-v3": {
+    "id": "k-u11-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "bijîşk"
+    },
+    "translations": {
+      "de": "Arzt / Ärztin",
+      "en": "doctor",
+      "tr": "doktor",
+      "fa": "پزشک",
+      "fa_hawar": "pezeşk"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l02_w03.mp3",
+      "ttsFallbackText": "bijîşk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l02-v4": {
+    "id": "k-u11-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "derman"
+    },
+    "translations": {
+      "de": "Medikament",
+      "en": "medicine",
+      "tr": "ilaç",
+      "fa": "دارو",
+      "fa_hawar": "dârû"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l02_w04.mp3",
+      "ttsFallbackText": "derman",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l02-v5": {
+    "id": "k-u11-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "dermanxane"
+    },
+    "translations": {
+      "de": "Apotheke",
+      "en": "pharmacy",
+      "tr": "eczane",
+      "fa": "داروخانه",
+      "fa_hawar": "dârûxâne"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l02_w05.mp3",
+      "ttsFallbackText": "dermanxane",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u11-l02-v6": {
+    "id": "k-u11-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 11,
+    "text": {
+      "hawar": "êş"
+    },
+    "translations": {
+      "de": "Schmerz",
+      "en": "pain",
+      "tr": "ağrı",
+      "fa": "درد",
+      "fa_hawar": "dard"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u11_l02_w06.mp3",
+      "ttsFallbackText": "êş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l01-v1": {
+    "id": "k-u12-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "roj"
+    },
+    "translations": {
+      "de": "Sonne / Tag",
+      "en": "sun / day",
+      "tr": "güneş / gün",
+      "fa": "خورشید",
+      "fa_hawar": "xorşîd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l01_w01.mp3",
+      "ttsFallbackText": "roj",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l01-v2": {
+    "id": "k-u12-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "baran"
+    },
+    "translations": {
+      "de": "Regen",
+      "en": "rain",
+      "tr": "yağmur",
+      "fa": "باران",
+      "fa_hawar": "bârân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l01_w02.mp3",
+      "ttsFallbackText": "baran",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l01-v3": {
+    "id": "k-u12-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "berf"
+    },
+    "translations": {
+      "de": "Schnee",
+      "en": "snow",
+      "tr": "kar",
+      "fa": "برف",
+      "fa_hawar": "barf"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l01_w03.mp3",
+      "ttsFallbackText": "berf",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l01-v4": {
+    "id": "k-u12-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "ba"
+    },
+    "translations": {
+      "de": "Wind",
+      "en": "wind",
+      "tr": "rüzgar",
+      "fa": "باد",
+      "fa_hawar": "bâd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l01_w04.mp3",
+      "ttsFallbackText": "ba",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l01-v5": {
+    "id": "k-u12-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "germ"
+    },
+    "translations": {
+      "de": "warm / heiß",
+      "en": "warm / hot",
+      "tr": "sıcak",
+      "fa": "گرم",
+      "fa_hawar": "garm"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l01_w05.mp3",
+      "ttsFallbackText": "germ",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l01-v6": {
+    "id": "k-u12-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "sar"
+    },
+    "translations": {
+      "de": "kalt",
+      "en": "cold",
+      "tr": "soğuk",
+      "fa": "سرد",
+      "fa_hawar": "sard"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l01_w06.mp3",
+      "ttsFallbackText": "sar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l02-v1": {
+    "id": "k-u12-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "bihar"
+    },
+    "translations": {
+      "de": "Frühling",
+      "en": "spring",
+      "tr": "ilkbahar",
+      "fa": "بهار",
+      "fa_hawar": "bahâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l02_w01.mp3",
+      "ttsFallbackText": "bihar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l02-v2": {
+    "id": "k-u12-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "havîn"
+    },
+    "translations": {
+      "de": "Sommer",
+      "en": "summer",
+      "tr": "yaz",
+      "fa": "تابستان",
+      "fa_hawar": "tâbestân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l02_w02.mp3",
+      "ttsFallbackText": "havîn",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l02-v3": {
+    "id": "k-u12-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "payîz"
+    },
+    "translations": {
+      "de": "Herbst",
+      "en": "autumn / fall",
+      "tr": "sonbahar",
+      "fa": "پاییز",
+      "fa_hawar": "pâyîz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l02_w03.mp3",
+      "ttsFallbackText": "payîz",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l02-v4": {
+    "id": "k-u12-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "zivistan"
+    },
+    "translations": {
+      "de": "Winter",
+      "en": "winter",
+      "tr": "kış",
+      "fa": "زمستان",
+      "fa_hawar": "zemestân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l02_w04.mp3",
+      "ttsFallbackText": "zivistan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l02-v5": {
+    "id": "k-u12-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "çiya"
+    },
+    "translations": {
+      "de": "Berg",
+      "en": "mountain",
+      "tr": "dağ",
+      "fa": "کوه",
+      "fa_hawar": "kûh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l02_w05.mp3",
+      "ttsFallbackText": "çiya",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u12-l02-v6": {
+    "id": "k-u12-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 12,
+    "text": {
+      "hawar": "dar"
+    },
+    "translations": {
+      "de": "Baum",
+      "en": "tree",
+      "tr": "ağaç",
+      "fa": "درخت",
+      "fa_hawar": "deraxt"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u12_l02_w06.mp3",
+      "ttsFallbackText": "dar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l01-v1": {
+    "id": "k-u13-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "bajar"
+    },
+    "translations": {
+      "de": "Stadt",
+      "en": "city / town",
+      "tr": "şehir",
+      "fa": "شهر",
+      "fa_hawar": "şahr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l01_w01.mp3",
+      "ttsFallbackText": "bajar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l01-v2": {
+    "id": "k-u13-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "kolan"
+    },
+    "translations": {
+      "de": "Straße",
+      "en": "street",
+      "tr": "sokak / cadde",
+      "fa": "خیابان",
+      "fa_hawar": "xîyâbân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l01_w02.mp3",
+      "ttsFallbackText": "kolan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l01-v3": {
+    "id": "k-u13-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "dibistan"
+    },
+    "translations": {
+      "de": "Schule",
+      "en": "school",
+      "tr": "okul",
+      "fa": "مدرسه",
+      "fa_hawar": "madrese"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l01_w03.mp3",
+      "ttsFallbackText": "dibistan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l01-v4": {
+    "id": "k-u13-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "nexweşxane"
+    },
+    "translations": {
+      "de": "Krankenhaus",
+      "en": "hospital",
+      "tr": "hastane",
+      "fa": "بیمارستان",
+      "fa_hawar": "bîmârestân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l01_w04.mp3",
+      "ttsFallbackText": "nexweşxane",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l01-v5": {
+    "id": "k-u13-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "xwaringeh"
+    },
+    "translations": {
+      "de": "Restaurant",
+      "en": "restaurant",
+      "tr": "lokanta / restoran",
+      "fa": "رستوران",
+      "fa_hawar": "restûrân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l01_w05.mp3",
+      "ttsFallbackText": "xwaringeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l01-v6": {
+    "id": "k-u13-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "park"
+    },
+    "translations": {
+      "de": "Park",
+      "en": "park",
+      "tr": "park",
+      "fa": "پارک",
+      "fa_hawar": "pârk"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l01_w06.mp3",
+      "ttsFallbackText": "park",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l02-v1": {
+    "id": "k-u13-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "çep"
+    },
+    "translations": {
+      "de": "links",
+      "en": "left",
+      "tr": "sol",
+      "fa": "چپ",
+      "fa_hawar": "çap"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l02_w01.mp3",
+      "ttsFallbackText": "çep",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l02-v2": {
+    "id": "k-u13-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "rast"
+    },
+    "translations": {
+      "de": "rechts / gerade",
+      "en": "right / straight",
+      "tr": "sağ / doğru",
+      "fa": "راست",
+      "fa_hawar": "râst"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l02_w02.mp3",
+      "ttsFallbackText": "rast",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l02-v3": {
+    "id": "k-u13-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "li vir"
+    },
+    "translations": {
+      "de": "hier",
+      "en": "here",
+      "tr": "burada",
+      "fa": "اینجا",
+      "fa_hawar": "încâ"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l02_w03.mp3",
+      "ttsFallbackText": "li vir",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l02-v4": {
+    "id": "k-u13-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "li wir"
+    },
+    "translations": {
+      "de": "dort",
+      "en": "there",
+      "tr": "orada",
+      "fa": "آنجا",
+      "fa_hawar": "âncâ"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l02_w04.mp3",
+      "ttsFallbackText": "li wir",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l02-v5": {
+    "id": "k-u13-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "nêzîk"
+    },
+    "translations": {
+      "de": "nah",
+      "en": "near / close",
+      "tr": "yakın",
+      "fa": "نزدیک",
+      "fa_hawar": "nazdîk"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l02_w05.mp3",
+      "ttsFallbackText": "nêzîk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u13-l02-v6": {
+    "id": "k-u13-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 13,
+    "text": {
+      "hawar": "dûr"
+    },
+    "translations": {
+      "de": "weit",
+      "en": "far",
+      "tr": "uzak",
+      "fa": "دور",
+      "fa_hawar": "dûr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u13_l02_w06.mp3",
+      "ttsFallbackText": "dûr",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l01-v1": {
+    "id": "k-u14-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "erebe"
+    },
+    "translations": {
+      "de": "Auto",
+      "en": "car",
+      "tr": "araba / otomobil",
+      "fa": "خودرو",
+      "fa_hawar": "xodrow"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l01_w01.mp3",
+      "ttsFallbackText": "erebe",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l01-v2": {
+    "id": "k-u14-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "otobûs"
+    },
+    "translations": {
+      "de": "Bus",
+      "en": "bus",
+      "tr": "otobüs",
+      "fa": "اتوبوس",
+      "fa_hawar": "otobûs"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l01_w02.mp3",
+      "ttsFallbackText": "otobûs",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l01-v3": {
+    "id": "k-u14-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "trên"
+    },
+    "translations": {
+      "de": "Zug",
+      "en": "train",
+      "tr": "tren",
+      "fa": "قطار",
+      "fa_hawar": "qatâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l01_w03.mp3",
+      "ttsFallbackText": "trên",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l01-v4": {
+    "id": "k-u14-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "balafirgeh"
+    },
+    "translations": {
+      "de": "Flughafen",
+      "en": "airport",
+      "tr": "havaalanı",
+      "fa": "فرودگاه",
+      "fa_hawar": "forûdgâh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l01_w04.mp3",
+      "ttsFallbackText": "balafirgeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l01-v5": {
+    "id": "k-u14-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "bilet"
+    },
+    "translations": {
+      "de": "Ticket / Fahrkarte",
+      "en": "ticket",
+      "tr": "bilet",
+      "fa": "بلیت",
+      "fa_hawar": "belît"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l01_w05.mp3",
+      "ttsFallbackText": "bilet",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l01-v6": {
+    "id": "k-u14-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "rê"
+    },
+    "translations": {
+      "de": "Straße / Weg",
+      "en": "road / way",
+      "tr": "yol",
+      "fa": "راه",
+      "fa_hawar": "râh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l01_w06.mp3",
+      "ttsFallbackText": "rê",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l02-v1": {
+    "id": "k-u14-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "rêwîtî"
+    },
+    "translations": {
+      "de": "Reise",
+      "en": "trip / journey",
+      "tr": "seyahat",
+      "fa": "سفر",
+      "fa_hawar": "safar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l02_w01.mp3",
+      "ttsFallbackText": "rêwîtî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l02-v2": {
+    "id": "k-u14-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "hotêl"
+    },
+    "translations": {
+      "de": "Hotel",
+      "en": "hotel",
+      "tr": "otel",
+      "fa": "هتل",
+      "fa_hawar": "hotel"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l02_w02.mp3",
+      "ttsFallbackText": "hotêl",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l02-v3": {
+    "id": "k-u14-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "bahol"
+    },
+    "translations": {
+      "de": "Koffer / Tasche",
+      "en": "suitcase / bag",
+      "tr": "bavul / çanta",
+      "fa": "چمدان",
+      "fa_hawar": "çamedân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l02_w03.mp3",
+      "ttsFallbackText": "bahol",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l02-v4": {
+    "id": "k-u14-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "pasaport"
+    },
+    "translations": {
+      "de": "Reisepass",
+      "en": "passport",
+      "tr": "pasaport",
+      "fa": "گذرنامه",
+      "fa_hawar": "gozarnâme"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l02_w04.mp3",
+      "ttsFallbackText": "pasaport",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l02-v5": {
+    "id": "k-u14-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "gihîştin"
+    },
+    "translations": {
+      "de": "ankommen",
+      "en": "to arrive",
+      "tr": "varmak",
+      "fa": "رسیدن",
+      "fa_hawar": "resîdan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l02_w05.mp3",
+      "ttsFallbackText": "gihîştin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u14-l02-v6": {
+    "id": "k-u14-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 14,
+    "text": {
+      "hawar": "dûr e"
+    },
+    "translations": {
+      "de": "es ist weit",
+      "en": "it is far",
+      "tr": "uzaktır",
+      "fa": "دور است",
+      "fa_hawar": "dûr ast"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u14_l02_w06.mp3",
+      "ttsFallbackText": "dûr e",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l01-v1": {
+    "id": "k-u15-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "mamoste"
+    },
+    "translations": {
+      "de": "Lehrer/in",
+      "en": "teacher",
+      "tr": "öğretmen",
+      "fa": "آموزگار",
+      "fa_hawar": "âmûzegâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l01_w01.mp3",
+      "ttsFallbackText": "mamoste",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l01-v2": {
+    "id": "k-u15-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "xwendekar"
+    },
+    "translations": {
+      "de": "Schüler/in / Student/in",
+      "en": "student",
+      "tr": "öğrenci",
+      "fa": "دانش‌آموز",
+      "fa_hawar": "dâneşâmûz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l01_w02.mp3",
+      "ttsFallbackText": "xwendekar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l01-v3": {
+    "id": "k-u15-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "pirtûk"
+    },
+    "translations": {
+      "de": "Buch",
+      "en": "book",
+      "tr": "kitap",
+      "fa": "کتاب",
+      "fa_hawar": "ketâb"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l01_w03.mp3",
+      "ttsFallbackText": "pirtûk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l01-v4": {
+    "id": "k-u15-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "xwendin"
+    },
+    "translations": {
+      "de": "lesen / studieren",
+      "en": "to read / study",
+      "tr": "okumak",
+      "fa": "خواندن",
+      "fa_hawar": "xândan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l01_w04.mp3",
+      "ttsFallbackText": "xwendin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l01-v5": {
+    "id": "k-u15-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "nivîsandin"
+    },
+    "translations": {
+      "de": "schreiben",
+      "en": "to write",
+      "tr": "yazmak",
+      "fa": "نوشتن",
+      "fa_hawar": "neveştan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l01_w05.mp3",
+      "ttsFallbackText": "nivîsandin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l01-v6": {
+    "id": "k-u15-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "kar"
+    },
+    "translations": {
+      "de": "Arbeit / Beruf",
+      "en": "work / job",
+      "tr": "iş / meslek",
+      "fa": "کار",
+      "fa_hawar": "kâr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l01_w06.mp3",
+      "ttsFallbackText": "kar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l02-v1": {
+    "id": "k-u15-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "mûzîk"
+    },
+    "translations": {
+      "de": "Musik",
+      "en": "music",
+      "tr": "müzik",
+      "fa": "موسیقی",
+      "fa_hawar": "mûsîqî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l02_w01.mp3",
+      "ttsFallbackText": "mûzîk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l02-v2": {
+    "id": "k-u15-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "werzîş"
+    },
+    "translations": {
+      "de": "Sport",
+      "en": "sport",
+      "tr": "spor",
+      "fa": "ورزش",
+      "fa_hawar": "varzeş"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l02_w02.mp3",
+      "ttsFallbackText": "werzîş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l02-v3": {
+    "id": "k-u15-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "heval"
+    },
+    "translations": {
+      "de": "Freund/in",
+      "en": "friend",
+      "tr": "arkadaş",
+      "fa": "دوست",
+      "fa_hawar": "dûst"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l02_w03.mp3",
+      "ttsFallbackText": "heval",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l02-v4": {
+    "id": "k-u15-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "axaftin"
+    },
+    "translations": {
+      "de": "sprechen / reden",
+      "en": "to speak / talk",
+      "tr": "konuşmak",
+      "fa": "گفتگو کردن",
+      "fa_hawar": "goftegû kardan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l02_w04.mp3",
+      "ttsFallbackText": "axaftin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l02-v5": {
+    "id": "k-u15-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "çêkirin"
+    },
+    "translations": {
+      "de": "kochen / zubereiten",
+      "en": "to cook / make",
+      "tr": "pişirmek / yapmak",
+      "fa": "آشپزی",
+      "fa_hawar": "âşpazî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l02_w05.mp3",
+      "ttsFallbackText": "çêkirin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u15-l02-v6": {
+    "id": "k-u15-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 15,
+    "text": {
+      "hawar": "gelek baş"
+    },
+    "translations": {
+      "de": "sehr gut",
+      "en": "very good",
+      "tr": "çok iyi",
+      "fa": "بسیار خوب",
+      "fa_hawar": "besyâr xûb"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u15_l02_w06.mp3",
+      "ttsFallbackText": "gelek baş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l01-v1": {
+    "id": "k-u16-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "agir"
+    },
+    "translations": {
+      "de": "Feuer",
+      "en": "fire",
+      "tr": "ateş",
+      "fa": "آتش",
+      "fa_hawar": "âtaş"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l01_w01.mp3",
+      "ttsFallbackText": "agir",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l01-v2": {
+    "id": "k-u16-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "Newroz"
+    },
+    "translations": {
+      "de": "Newroz (Frühlingsfest)",
+      "en": "Newroz (Spring festival)",
+      "tr": "Newroz (Bahar bayramı)",
+      "fa": "نوروز",
+      "fa_hawar": "Nowrûz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l01_w02.mp3",
+      "ttsFallbackText": "Newroz",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l01-v3": {
+    "id": "k-u16-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "cejn"
+    },
+    "translations": {
+      "de": "Fest / Feiertag",
+      "en": "festival / celebration",
+      "tr": "bayram",
+      "fa": "جشن",
+      "fa_hawar": "caşn"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l01_w03.mp3",
+      "ttsFallbackText": "cejn",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Also spelt ceşn / cêjn in some regions"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l01-v4": {
+    "id": "k-u16-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "kulîlk"
+    },
+    "translations": {
+      "de": "Blume / Blüte",
+      "en": "flower / blossom",
+      "tr": "çiçek",
+      "fa": "گل",
+      "fa_hawar": "gol"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l01_w04.mp3",
+      "ttsFallbackText": "kulîlk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l01-v5": {
+    "id": "k-u16-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "seyrangeh"
+    },
+    "translations": {
+      "de": "Picknickplatz / Ausflugsziel",
+      "en": "picnic spot",
+      "tr": "mesire alanı",
+      "fa": "تفرجگاه",
+      "fa_hawar": "tafarrocgâh"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l01_w05.mp3",
+      "ttsFallbackText": "seyrangeh",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l01-v6": {
+    "id": "k-u16-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "çira"
+    },
+    "translations": {
+      "de": "Licht / Lampe",
+      "en": "light / lamp",
+      "tr": "ışık / lamba",
+      "fa": "چراغ",
+      "fa_hawar": "çerâğ"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l01_w06.mp3",
+      "ttsFallbackText": "çira",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l02-v1": {
+    "id": "k-u16-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "Newroza we pîroz be"
+    },
+    "translations": {
+      "de": "Frohes Newroz (euch)!",
+      "en": "Happy Newroz to you!",
+      "tr": "Newrozunuz kutlu olsun!",
+      "fa": "نوروزتان پیروز باد!",
+      "fa_hawar": "Nowrûzetân pîrûz bâd!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l02_w01.mp3",
+      "ttsFallbackText": "Newroza we pîroz be",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l02-v2": {
+    "id": "k-u16-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "şahî"
+    },
+    "translations": {
+      "de": "Freude / Feststimmung",
+      "en": "joy / celebration",
+      "tr": "sevinç / şenlik",
+      "fa": "شادی",
+      "fa_hawar": "şâdî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l02_w02.mp3",
+      "ttsFallbackText": "şahî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l02-v3": {
+    "id": "k-u16-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "hêvî"
+    },
+    "translations": {
+      "de": "Hoffnung",
+      "en": "hope",
+      "tr": "umut",
+      "fa": "امید",
+      "fa_hawar": "omîd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l02_w03.mp3",
+      "ttsFallbackText": "hêvî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l02-v4": {
+    "id": "k-u16-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "aştî"
+    },
+    "translations": {
+      "de": "Frieden",
+      "en": "peace",
+      "tr": "barış",
+      "fa": "آشتی",
+      "fa_hawar": "âştî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l02_w04.mp3",
+      "ttsFallbackText": "aştî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l02-v5": {
+    "id": "k-u16-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "pîrozbahî"
+    },
+    "translations": {
+      "de": "Glückwunsch",
+      "en": "congratulation",
+      "tr": "tebrik / kutlama",
+      "fa": "شادباش",
+      "fa_hawar": "şâdbâş"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l02_w05.mp3",
+      "ttsFallbackText": "pîrozbahî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u16-l02-v6": {
+    "id": "k-u16-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 16,
+    "text": {
+      "hawar": "bi hev re"
+    },
+    "translations": {
+      "de": "zusammen / gemeinsam",
+      "en": "together",
+      "tr": "birlikte",
+      "fa": "با هم",
+      "fa_hawar": "bâ ham"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u16_l02_w06.mp3",
+      "ttsFallbackText": "bi hev re",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l01-v1": {
+    "id": "k-u17-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "şelwar"
+    },
+    "translations": {
+      "de": "traditionelle weite Hose",
+      "en": "traditional wide trousers",
+      "tr": "şalvar",
+      "fa": "شلوار سنتی",
+      "fa_hawar": "şalvâr-e sonnatî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l01_w01.mp3",
+      "ttsFallbackText": "şelwar",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Regional variant: şalwar / şal"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l01-v2": {
+    "id": "k-u17-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "kiras û fîstan"
+    },
+    "translations": {
+      "de": "traditionelles Ober- und Unterkleid",
+      "en": "traditional layered dress",
+      "tr": "geleneksel elbise",
+      "fa": "پیراهن سنتی",
+      "fa_hawar": "pîrâhan-e sonnatî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l01_w02.mp3",
+      "ttsFallbackText": "kiras û fîstan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l01-v3": {
+    "id": "k-u17-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "kember"
+    },
+    "translations": {
+      "de": "Gürtel / Schärpe",
+      "en": "belt / sash",
+      "tr": "kuşak / kemer",
+      "fa": "کمربند / شال کمر",
+      "fa_hawar": "kamarband / şâl"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l01_w03.mp3",
+      "ttsFallbackText": "kember",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l01-v4": {
+    "id": "k-u17-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "destmal"
+    },
+    "translations": {
+      "de": "Tuch / Tanztuch",
+      "en": "scarf / handkerchief",
+      "tr": "mendil / halay mendili",
+      "fa": "دستمال",
+      "fa_hawar": "dastmâl"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l01_w04.mp3",
+      "ttsFallbackText": "destmal",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l01-v5": {
+    "id": "k-u17-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "şal û şapik"
+    },
+    "translations": {
+      "de": "traditioneller Zweiteiler (Jacke & Hose)",
+      "en": "traditional two-piece suit",
+      "tr": "şal u şapik takımı",
+      "fa": "پوشاک سنتی دو تکه",
+      "fa_hawar": "pûşâk-e do tekke"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l01_w05.mp3",
+      "ttsFallbackText": "şal û şapik",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l01-v6": {
+    "id": "k-u17-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "cilên kurdî"
+    },
+    "translations": {
+      "de": "kurdische Kleidung",
+      "en": "Kurdish attire",
+      "tr": "Kürt kıyafeti",
+      "fa": "پوشاک کردی",
+      "fa_hawar": "pûşâk-e kordî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l01_w06.mp3",
+      "ttsFallbackText": "cilên kurdî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l02-v1": {
+    "id": "k-u17-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "rengîn"
+    },
+    "translations": {
+      "de": "bunt / farbenfroh",
+      "en": "colorful",
+      "tr": "rengârenk",
+      "fa": "رنگارنگ",
+      "fa_hawar": "rangârang"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l02_w01.mp3",
+      "ttsFallbackText": "rengîn",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l02-v2": {
+    "id": "k-u17-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "hevrîşim"
+    },
+    "translations": {
+      "de": "Seide",
+      "en": "silk",
+      "tr": "ipek",
+      "fa": "ابریشم",
+      "fa_hawar": "abrîşam"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l02_w02.mp3",
+      "ttsFallbackText": "hevrîşim",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Also herîr"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l02-v3": {
+    "id": "k-u17-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "hirî"
+    },
+    "translations": {
+      "de": "Wolle",
+      "en": "wool",
+      "tr": "yün",
+      "fa": "پشم",
+      "fa_hawar": "paşm"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l02_w03.mp3",
+      "ttsFallbackText": "hirî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l02-v4": {
+    "id": "k-u17-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "xweşik"
+    },
+    "translations": {
+      "de": "schön / hübsch",
+      "en": "beautiful",
+      "tr": "güzel",
+      "fa": "زیبا",
+      "fa_hawar": "zîbâ"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l02_w04.mp3",
+      "ttsFallbackText": "xweşik",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l02-v5": {
+    "id": "k-u17-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "gelek xweşik e"
+    },
+    "translations": {
+      "de": "Das ist sehr schön!",
+      "en": "That is very beautiful!",
+      "tr": "Çok güzel!",
+      "fa": "بسیار زیباست!",
+      "fa_hawar": "Besyâr zîbâst!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l02_w05.mp3",
+      "ttsFallbackText": "gelek xweşik e",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u17-l02-v6": {
+    "id": "k-u17-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 17,
+    "text": {
+      "hawar": "li te tê"
+    },
+    "translations": {
+      "de": "Das steht dir gut!",
+      "en": "It suits you well!",
+      "tr": "Sana çok yakışmış!",
+      "fa": "به شما می‌آید!",
+      "fa_hawar": "Be şomâ mîâyad!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u17_l02_w06.mp3",
+      "ttsFallbackText": "li te tê",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l01-v1": {
+    "id": "k-u18-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "mêvan"
+    },
+    "translations": {
+      "de": "Gast",
+      "en": "guest",
+      "tr": "misafir",
+      "fa": "مهمان",
+      "fa_hawar": "mehmân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l01_w01.mp3",
+      "ttsFallbackText": "mêvan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l01-v2": {
+    "id": "k-u18-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "mazûvan"
+    },
+    "translations": {
+      "de": "Gastgeber/in",
+      "en": "host",
+      "tr": "ev sahibi",
+      "fa": "میزبان",
+      "fa_hawar": "mîzbân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l01_w02.mp3",
+      "ttsFallbackText": "mazûvan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Also xwediyê malê"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l01-v3": {
+    "id": "k-u18-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "sifre"
+    },
+    "translations": {
+      "de": "Esstisch / Tafel",
+      "en": "dining spread / table",
+      "tr": "sofra",
+      "fa": "سفره",
+      "fa_hawar": "sofre"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l01_w03.mp3",
+      "ttsFallbackText": "sifre",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l01-v4": {
+    "id": "k-u18-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "bi xêr hatin"
+    },
+    "translations": {
+      "de": "Herzlich willkommen (Plural)!",
+      "en": "Welcome (plural)!",
+      "tr": "Hoş geldiniz!",
+      "fa": "خوش آمدید!",
+      "fa_hawar": "Xoş âmadîd!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l01_w04.mp3",
+      "ttsFallbackText": "bi xêr hatin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l01-v5": {
+    "id": "k-u18-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "kerem bikin rûnin"
+    },
+    "translations": {
+      "de": "Nehmt Platz! / Setzt euch!",
+      "en": "Please sit down!",
+      "tr": "Buyurun oturun!",
+      "fa": "بفرمایید بنشینید!",
+      "fa_hawar": "Befarmâyîd beneşînîd!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l01_w05.mp3",
+      "ttsFallbackText": "kerem bikin rûnin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l01-v6": {
+    "id": "k-u18-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "vexwendin"
+    },
+    "translations": {
+      "de": "Einladung",
+      "en": "invitation",
+      "tr": "davet",
+      "fa": "دعوت",
+      "fa_hawar": "da’vat"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l01_w06.mp3",
+      "ttsFallbackText": "vexwendin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l02-v1": {
+    "id": "k-u18-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "birinc"
+    },
+    "translations": {
+      "de": "Reis",
+      "en": "rice",
+      "tr": "pilav / pirinç",
+      "fa": "برنج",
+      "fa_hawar": "berenc"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l02_w01.mp3",
+      "ttsFallbackText": "birinc",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l02-v2": {
+    "id": "k-u18-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "dolme"
+    },
+    "translations": {
+      "de": "Dolma (gefülltes Gemüse)",
+      "en": "dolma (stuffed vegetables)",
+      "tr": "dolma",
+      "fa": "دلمه",
+      "fa_hawar": "dolme"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l02_w02.mp3",
+      "ttsFallbackText": "dolme",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Also aprax"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l02-v3": {
+    "id": "k-u18-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "şorbe"
+    },
+    "translations": {
+      "de": "Suppe",
+      "en": "soup",
+      "tr": "çorba",
+      "fa": "آش / سوپ",
+      "fa_hawar": "âş / sûp"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l02_w03.mp3",
+      "ttsFallbackText": "şorbe",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l02-v4": {
+    "id": "k-u18-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "şîrînî"
+    },
+    "translations": {
+      "de": "Süßigkeit / Gebäck",
+      "en": "sweets / dessert",
+      "tr": "tatlı",
+      "fa": "شیرینی",
+      "fa_hawar": "şîrînî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l02_w04.mp3",
+      "ttsFallbackText": "şîrînî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l02-v5": {
+    "id": "k-u18-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "noşî can be"
+    },
+    "translations": {
+      "de": "Guten Appetit!",
+      "en": "Enjoy your meal!",
+      "tr": "Afiyet olsun!",
+      "fa": "نوش جان!",
+      "fa_hawar": "Nûş-e cân!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l02_w05.mp3",
+      "ttsFallbackText": "noşî can be",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u18-l02-v6": {
+    "id": "k-u18-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 18,
+    "text": {
+      "hawar": "destê te xweş be"
+    },
+    "translations": {
+      "de": "Danke für das Essen / die Mühe!",
+      "en": "Thank you (bless your hands)!",
+      "tr": "Ellerine sağlık!",
+      "fa": "دستت درد نکند!",
+      "fa_hawar": "Dastat dard nakonad!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u18_l02_w06.mp3",
+      "ttsFallbackText": "destê te xweş be",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l01-v1": {
+    "id": "k-u19-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "dahol"
+    },
+    "translations": {
+      "de": "große Trommel",
+      "en": "drum",
+      "tr": "davul",
+      "fa": "دهل",
+      "fa_hawar": "dohol"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l01_w01.mp3",
+      "ttsFallbackText": "dahol",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l01-v2": {
+    "id": "k-u19-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "stran"
+    },
+    "translations": {
+      "de": "Lied / Gesang",
+      "en": "song / singing",
+      "tr": "şarkı",
+      "fa": "ترانه",
+      "fa_hawar": "tarâne"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l01_w02.mp3",
+      "ttsFallbackText": "stran",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l01-v3": {
+    "id": "k-u19-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "def"
+    },
+    "translations": {
+      "de": "Rahmentrommel (Daf)",
+      "en": "frame drum (daf)",
+      "tr": "def",
+      "fa": "دف",
+      "fa_hawar": "daf"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l01_w03.mp3",
+      "ttsFallbackText": "def",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l01-v4": {
+    "id": "k-u19-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "bilûr"
+    },
+    "translations": {
+      "de": "Hirtenflöte",
+      "en": "shepherd flute",
+      "tr": "kaval / flüt",
+      "fa": "نی سنتی",
+      "fa_hawar": "ney-e sonnatî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l01_w04.mp3",
+      "ttsFallbackText": "bilûr",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l01-v5": {
+    "id": "k-u19-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "deng"
+    },
+    "translations": {
+      "de": "Stimme / Klang",
+      "en": "voice / sound",
+      "tr": "ses",
+      "fa": "صدا",
+      "fa_hawar": "sedâ"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l01_w05.mp3",
+      "ttsFallbackText": "deng",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l01-v6": {
+    "id": "k-u19-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "guhdarî kirin"
+    },
+    "translations": {
+      "de": "zuhören",
+      "en": "to listen",
+      "tr": "dinlemek",
+      "fa": "گوش دادن",
+      "fa_hawar": "gûş dâdan"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l01_w06.mp3",
+      "ttsFallbackText": "guhdarî kirin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l02-v1": {
+    "id": "k-u19-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "govend"
+    },
+    "translations": {
+      "de": "Kreistanz (Govend)",
+      "en": "circle dance",
+      "tr": "halay",
+      "fa": "رقص گروهی",
+      "fa_hawar": "raqs-e gorûhî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l02_w01.mp3",
+      "ttsFallbackText": "govend",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Also dîlan"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l02-v2": {
+    "id": "k-u19-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "çîrok"
+    },
+    "translations": {
+      "de": "Geschichte / Erzählung",
+      "en": "story / tale",
+      "tr": "hikâye / masal",
+      "fa": "داستان",
+      "fa_hawar": "dâstân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l02_w02.mp3",
+      "ttsFallbackText": "çîrok",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l02-v3": {
+    "id": "k-u19-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "dengbêj"
+    },
+    "translations": {
+      "de": "Erzähler/in & Sänger/in",
+      "en": "oral storyteller & singer",
+      "tr": "dengbêj / anlatıcı",
+      "fa": "قصه‌گو و آوازخوان",
+      "fa_hawar": "qessegû va âvâzxân"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l02_w03.mp3",
+      "ttsFallbackText": "dengbêj",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l02-v4": {
+    "id": "k-u19-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "dîlan"
+    },
+    "translations": {
+      "de": "Festtanz / Fröhlichkeit",
+      "en": "festivity / circle dance",
+      "tr": "şenlik",
+      "fa": "جشن و پایکوبی",
+      "fa_hawar": "caşn va pâykûbî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l02_w04.mp3",
+      "ttsFallbackText": "dîlan",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l02-v5": {
+    "id": "k-u19-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "xweş"
+    },
+    "translations": {
+      "de": "angenehm / schön",
+      "en": "pleasant / lovely",
+      "tr": "güzel / hoş",
+      "fa": "دلنشین",
+      "fa_hawar": "delneşîn"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l02_w05.mp3",
+      "ttsFallbackText": "xweş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u19-l02-v6": {
+    "id": "k-u19-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 19,
+    "text": {
+      "hawar": "dengê te xweş be"
+    },
+    "translations": {
+      "de": "Schöne Stimme!",
+      "en": "Lovely voice!",
+      "tr": "Sesine sağlık!",
+      "fa": "صدایت خوش باد!",
+      "fa_hawar": "Sedâyat xoş bâd!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u19_l02_w06.mp3",
+      "ttsFallbackText": "dengê te xweş be",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l01-v1": {
+    "id": "k-u20-l01-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "bûk"
+    },
+    "translations": {
+      "de": "Braut",
+      "en": "bride",
+      "tr": "gelin",
+      "fa": "عروس",
+      "fa_hawar": "arûs"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l01_w01.mp3",
+      "ttsFallbackText": "bûk",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l01-v2": {
+    "id": "k-u20-l01-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "zava"
+    },
+    "translations": {
+      "de": "Bräutigam",
+      "en": "groom",
+      "tr": "damat",
+      "fa": "داماد",
+      "fa_hawar": "dâmâd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l01_w02.mp3",
+      "ttsFallbackText": "zava",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l01-v3": {
+    "id": "k-u20-l01-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "dawet"
+    },
+    "translations": {
+      "de": "Hochzeitsfeier",
+      "en": "wedding celebration",
+      "tr": "düğün",
+      "fa": "جشن عروسی",
+      "fa_hawar": "caşn-e arûsî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l01_w03.mp3",
+      "ttsFallbackText": "dawet",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Also şahî / dîlan"
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l01-v4": {
+    "id": "k-u20-l01-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "diyarî"
+    },
+    "translations": {
+      "de": "Geschenk",
+      "en": "gift / present",
+      "tr": "hediye",
+      "fa": "هدیه",
+      "fa_hawar": "hedye"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l01_w04.mp3",
+      "ttsFallbackText": "diyarî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l01-v5": {
+    "id": "k-u20-l01-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "gustîl"
+    },
+    "translations": {
+      "de": "Ring",
+      "en": "ring",
+      "tr": "yüzük",
+      "fa": "انگشتر",
+      "fa_hawar": "angoştar"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l01_w05.mp3",
+      "ttsFallbackText": "gustîl",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l01-v6": {
+    "id": "k-u20-l01-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "cîran"
+    },
+    "translations": {
+      "de": "Nachbar/in",
+      "en": "neighbor",
+      "tr": "komşu",
+      "fa": "همسایه",
+      "fa_hawar": "hamsâye"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l01_w06.mp3",
+      "ttsFallbackText": "cîran",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l02-v1": {
+    "id": "k-u20-l02-v1",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "pîroz be"
+    },
+    "translations": {
+      "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+      "en": "Congratulations!",
+      "tr": "Kutlu olsun! / Tebrikler!",
+      "fa": "مبارک باد!",
+      "fa_hawar": "Mobârak bâd!"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l02_w01.mp3",
+      "ttsFallbackText": "pîroz be",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l02-v2": {
+    "id": "k-u20-l02-v2",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "temendirêjî"
+    },
+    "translations": {
+      "de": "langes Leben (Wunsch)",
+      "en": "long life (blessing)",
+      "tr": "uzun ömür",
+      "fa": "عمر دراز",
+      "fa_hawar": "omr-e derâz"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l02_w02.mp3",
+      "ttsFallbackText": "temendirêjî",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l02-v3": {
+    "id": "k-u20-l02-v3",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "kêfxweş"
+    },
+    "translations": {
+      "de": "glücklich / froh",
+      "en": "happy / glad",
+      "tr": "mutlu",
+      "fa": "دل‌خوش / شاد",
+      "fa_hawar": "delxoş / şâd"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l02_w03.mp3",
+      "ttsFallbackText": "kêfxweş",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l02-v4": {
+    "id": "k-u20-l02-v4",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "aheng"
+    },
+    "translations": {
+      "de": "Feier / Fest",
+      "en": "celebration / party",
+      "tr": "kutlama / tören",
+      "fa": "جشن",
+      "fa_hawar": "caşn"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l02_w04.mp3",
+      "ttsFallbackText": "aheng",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l02-v5": {
+    "id": "k-u20-l02-v5",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "hezkirin"
+    },
+    "translations": {
+      "de": "Liebe / Zuneigung",
+      "en": "love / affection",
+      "tr": "sevgi",
+      "fa": "دوستی / مهر",
+      "fa_hawar": "dûstî / mehr"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l02_w05.mp3",
+      "ttsFallbackText": "hezkirin",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  },
+  "k-u20-l02-v6": {
+    "id": "k-u20-l02-v6",
+    "dialect": "kurmanci",
+    "unitOrder": 20,
+    "text": {
+      "hawar": "hêviya bextewariyê"
+    },
+    "translations": {
+      "de": "Wünsche für Glück / Wohlergehen",
+      "en": "wishes of happiness",
+      "tr": "mutluluk dileği",
+      "fa": "آرزوی خوشبختی",
+      "fa_hawar": "ârezû-ye xoşbaxtî"
+    },
+    "audio": {
+      "status": "placeholder",
+      "nativeFile": "kmr_u20_l02_w06.mp3",
+      "ttsFallbackText": "hêviya bextewariyê",
+      "ttsIsEmergencyFallback": true,
+      "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+    },
+    "reviewStatus": "unverified"
+  }
 }

@@ -1,0 +1,1764 @@
+{
+  "id": "s-u13",
+  "courseId": "sorani-a1",
+  "order": 13,
+  "title": {
+    "de": "Stadt & Wegbeschreibung",
+    "en": "City & Directions",
+    "tr": "Şehir ve Yol Tarifi",
+    "fa": "شهر و نشانی دادن",
+    "fa_hawar": "Şahr va neşânî dâdan"
+  },
+  "description": {
+    "de": "Wichtige Orte in der Stadt nennen und nach dem Weg fragen.",
+    "en": "Name places in town and ask for directions.",
+    "tr": "Şehirdeki yerleri söyleme ve yol sorma.",
+    "fa": "نام جاهای شهر و پرسیدن نشانی به سورانی.",
+    "fa_hawar": "Nâm-e câ-hâ-ye şahr va porsîdan-e neşânî be Sorânî."
+  },
+  "icon": "map",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: „لە کوێیە؟“ (Wo ist…?) & Richtungen",
+      "en": "Grammar: “Where is…?”",
+      "tr": "Dilbilgisi: “Nerede?” ve Yönler",
+      "fa": "نکته دستوری: «لە کوێیە؟» و جهت‌ها",
+      "fa_hawar": "Nokte-ye dastûrî: «le kwêye?» va cehat-hâ"
+    },
+    "summary": {
+      "de": "„لە کوێیە؟“ heißt „Wo ist …?“; mit „بۆ لای ڕاست / چەپ“ gibt man Richtungen an („nach rechts / links“).",
+      "en": "“لە کوێیە؟” means “Where is…?”; use “چەپ” (left) and “ڕاست” (right) for directions.",
+      "tr": "“لە کوێیە؟” “Nerede?” demektir; yön için “چەپ” (sol) ve “ڕاست” (sağ) kullanılır.",
+      "fa": "«لە کوێیە؟» یعنی «کجاست؟» و برای جهت از «چەپ» (چپ) و «ڕاست» (راست) استفاده می‌کنیم.",
+      "fa_hawar": "«Le kwêye?» ya’nî «kocâst?» va barâye cehat az «çep» (çap) va «rast» (râst) estefâde mîkonîm."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u13-l1",
+      "unitId": "s-u13",
+      "order": 1,
+      "title": {
+        "de": "Orte in der Stadt",
+        "en": "Places in town",
+        "tr": "Şehirdeki yerler",
+        "fa": "جاهای شهر",
+        "fa_hawar": "Câ-hâ-ye şahr"
+      },
+      "subtitle": {
+        "de": "شار، شەقام، قوتابخانە، نەخۆشخانە",
+        "en": "şar, şeqam, qutabxane, nexweşxane",
+        "tr": "şar, şeqam, qutabxane, nexweşxane",
+        "fa": "شار، شەقام، قوتابخانە، نەخۆشخانە",
+        "fa_hawar": "şar, şeqam, qutabxane, nexweşxane"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u13-l01-v1",
+        "s-u13-l01-v2",
+        "s-u13-l01-v3",
+        "s-u13-l01-v4",
+        "s-u13-l01-v5",
+        "s-u13-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u13-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u13-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "شار",
+            "hawar": "şar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„شار“ (şar) bedeutet „Stadt“.",
+            "en": "“شار” (şar) means “city / town”.",
+            "tr": "“شار” (şar) “şehir” demektir.",
+            "fa": "«شار» به معنی «شهر» است.",
+            "fa_hawar": "«şar» be ma’nî-ye «şahr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stadt",
+                "en": "city / town",
+                "tr": "şehir",
+                "fa": "شهر",
+                "fa_hawar": "şahr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Straße",
+                "en": "street",
+                "tr": "cadde / sokak",
+                "fa": "خیابان",
+                "fa_hawar": "xîyâbân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Schule",
+                "en": "school",
+                "tr": "okul",
+                "fa": "مدرسه",
+                "fa_hawar": "madrese"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u13-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u13-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u13_l01_w02.mp3",
+            "ttsFallbackText": "şeqam",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "شەقام",
+            "hawar": "şeqam"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„شەقام“ (şeqam) bedeutet „Straße“.",
+            "en": "“شەقام” (şeqam) means “street”.",
+            "tr": "“شەقام” (şeqam) “cadde / sokak” demektir.",
+            "fa": "«شەقام» به معنی «خیابان» است.",
+            "fa_hawar": "«şeqam» be ma’nî-ye «xîyâbân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "شەقام",
+                "hawar": "şeqam"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "قوتابخانە",
+                "hawar": "qutabxane"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "نەخۆشخانە",
+                "hawar": "nexweşxane"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u13-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u13-l01-v1",
+            "s-u13-l01-v2",
+            "s-u13-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„شار“ (şar) bedeutet „Stadt“.",
+            "en": "“شار” (şar) means “city / town”.",
+            "tr": "“شار” (şar) “şehir” demektir.",
+            "fa": "«شار» به معنی «شهر» است.",
+            "fa_hawar": "«şar» be ma’nî-ye «şahr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "شار",
+                "hawar": "şar"
+              },
+              "translation": {
+                "de": "Stadt",
+                "en": "city / town",
+                "tr": "şehir",
+                "fa": "شهر",
+                "fa_hawar": "şahr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "شەقام",
+                "hawar": "şeqam"
+              },
+              "translation": {
+                "de": "Straße",
+                "en": "street",
+                "tr": "cadde / sokak",
+                "fa": "خیابان",
+                "fa_hawar": "xîyâbân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "قوتابخانە",
+                "hawar": "qutabxane"
+              },
+              "translation": {
+                "de": "Schule",
+                "en": "school",
+                "tr": "okul",
+                "fa": "مدرسه",
+                "fa_hawar": "madrese"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u13-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l01-v3"
+          ],
+          "promptText": {
+            "de": "Schule",
+            "en": "school",
+            "tr": "okul",
+            "fa": "مدرسه",
+            "fa_hawar": "madrese"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„قوتابخانە“ (qutabxane) bedeutet „Schule“.",
+            "en": "“قوتابخانە” (qutabxane) means “school”.",
+            "tr": "“قوتابخانە” (qutabxane) “okul” demektir.",
+            "fa": "«قوتابخانە» به معنی «مدرسه» است.",
+            "fa_hawar": "«qutabxane» be ma’nî-ye «madrese» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "قوتابخانە"
+            ],
+            "hawar": [
+              "qutabxane"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u13-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "نەخۆشخانە",
+            "hawar": "nexweşxane"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„نەخۆشخانە“ (nexweşxane) bedeutet „Krankenhaus“.",
+            "en": "“نەخۆشخانە” (nexweşxane) means “hospital”.",
+            "tr": "“نەخۆشخانە” (nexweşxane) “hastane” demektir.",
+            "fa": "«نەخۆشخانە» به معنی «بیمارستان» است.",
+            "fa_hawar": "«nexweşxane» be ma’nî-ye «bîmârestân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Restaurant",
+                "en": "restaurant",
+                "tr": "lokanta / restoran",
+                "fa": "رستوران",
+                "fa_hawar": "restûrân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Krankenhaus",
+                "en": "hospital",
+                "tr": "hastane",
+                "fa": "بیمارستان",
+                "fa_hawar": "bîmârestân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Stadt",
+                "en": "city / town",
+                "tr": "şehir",
+                "fa": "شهر",
+                "fa_hawar": "şahr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u13-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u13-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u13_l01_w05.mp3",
+            "ttsFallbackText": "çêştxane",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "چێشتخانە",
+            "hawar": "çêştxane"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„چێشتخانە“ (çêştxane) bedeutet „Restaurant“.",
+            "en": "“چێشتخانە” (çêştxane) means “restaurant”.",
+            "tr": "“چێشتخانە” (çêştxane) “lokanta / restoran” demektir.",
+            "fa": "«چێشتخانە» به معنی «رستوران» است.",
+            "fa_hawar": "«çêştxane» be ma’nî-ye «restûrân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "نەخۆشخانە",
+                "hawar": "nexweşxane"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "پارک",
+                "hawar": "park"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "چێشتخانە",
+                "hawar": "çêştxane"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u13-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u13-l01-v4",
+            "s-u13-l01-v5",
+            "s-u13-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„چێشتخانە“ (çêştxane) bedeutet „Restaurant“.",
+            "en": "“چێشتخانە” (çêştxane) means “restaurant”.",
+            "tr": "“چێشتخانە” (çêştxane) “lokanta / restoran” demektir.",
+            "fa": "«چێشتخانە» به معنی «رستوران» است.",
+            "fa_hawar": "«çêştxane» be ma’nî-ye «restûrân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "نەخۆشخانە",
+                "hawar": "nexweşxane"
+              },
+              "translation": {
+                "de": "Krankenhaus",
+                "en": "hospital",
+                "tr": "hastane",
+                "fa": "بیمارستان",
+                "fa_hawar": "bîmârestân"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "چێشتخانە",
+                "hawar": "çêştxane"
+              },
+              "translation": {
+                "de": "Restaurant",
+                "en": "restaurant",
+                "tr": "lokanta / restoran",
+                "fa": "رستوران",
+                "fa_hawar": "restûrân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "پارک",
+                "hawar": "park"
+              },
+              "translation": {
+                "de": "Park",
+                "en": "park",
+                "tr": "park",
+                "fa": "پارک",
+                "fa_hawar": "pârk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u13-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u13-l01-v1"
+          ],
+          "promptText": {
+            "de": "Wo ist das Krankenhaus?",
+            "en": "Where is the hospital?",
+            "tr": "Hastane nerede?",
+            "fa": "بیمارستان کجاست؟",
+            "fa_hawar": "Bîmârestân kocâst?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„نەخۆشخانە لە کوێیە؟“ = Wo ist das Krankenhaus?",
+            "en": "“نەخۆشخانە لە کوێیە؟” = Where is the hospital?",
+            "tr": "“نەخۆشخانە لە کوێیە؟” = Hastane nerede?",
+            "fa": "«نەخۆشخانە لە کوێیە؟» یعنی بیمارستان کجاست؟",
+            "fa_hawar": "«Nexweşxane le kwêye?» ya’nî bîmârestân kocâst?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "نەخۆشخانە",
+              "لە کوێیە"
+            ],
+            "hawar": [
+              "Nexweşxane",
+              "le kwêye"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "قوتابخانە",
+              "ئێستا"
+            ],
+            "hawar": [
+              "qutabxane",
+              "êsta"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l01-v6"
+          ],
+          "promptText": {
+            "de": "Park",
+            "en": "park",
+            "tr": "park",
+            "fa": "پارک",
+            "fa_hawar": "pârk"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„پارک“ (park) bedeutet „Park“.",
+            "en": "“پارک” (park) means “park”.",
+            "tr": "“پارک” (park) “park” demektir.",
+            "fa": "«پارک» به معنی «پارک» است.",
+            "fa_hawar": "«park» be ma’nî-ye «pârk» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "پارک"
+            ],
+            "hawar": [
+              "park"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l01-v2"
+          ],
+          "promptText": {
+            "de": "Straße",
+            "en": "street",
+            "tr": "cadde / sokak",
+            "fa": "خیابان",
+            "fa_hawar": "xîyâbân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„شەقام“ (şeqam) bedeutet „Straße“.",
+            "en": "“شەقام” (şeqam) means “street”.",
+            "tr": "“شەقام” (şeqam) “cadde / sokak” demektir.",
+            "fa": "«شەقام» به معنی «خیابان» است.",
+            "fa_hawar": "«şeqam» be ma’nî-ye «xîyâbân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "شەقام"
+            ],
+            "hawar": [
+              "şeqam"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u13-l2",
+      "unitId": "s-u13",
+      "order": 2,
+      "title": {
+        "de": "Richtungen",
+        "en": "Directions",
+        "tr": "Yönler",
+        "fa": "جهت‌ها",
+        "fa_hawar": "Cehat-hâ"
+      },
+      "subtitle": {
+        "de": "چەپ، ڕاست، لێرە، نزیک، دوور",
+        "en": "çep, rast, lêre, nizîk, dûr",
+        "tr": "çep, rast, lêre, nizîk, dûr",
+        "fa": "چەپ، ڕاست، لێرە، نزیک، دوور",
+        "fa_hawar": "çep, rast, lêre, nizîk, dûr"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u13-l02-v1",
+        "s-u13-l02-v2",
+        "s-u13-l02-v3",
+        "s-u13-l02-v4",
+        "s-u13-l02-v5",
+        "s-u13-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u13-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u13-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "چەپ",
+            "hawar": "çep"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„چەپ“ (çep) bedeutet „links“.",
+            "en": "“چەپ” (çep) means “left”.",
+            "tr": "“چەپ” (çep) “sol” demektir.",
+            "fa": "«چەپ» به معنی «چپ» است.",
+            "fa_hawar": "«çep» be ma’nî-ye «çap» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "links",
+                "en": "left",
+                "tr": "sol",
+                "fa": "چپ",
+                "fa_hawar": "çap"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "rechts / gerade",
+                "en": "right / straight",
+                "tr": "sağ / doğru",
+                "fa": "راست",
+                "fa_hawar": "râst"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "hier",
+                "en": "here",
+                "tr": "burada",
+                "fa": "اینجا",
+                "fa_hawar": "încâ"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u13-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u13-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u13_l02_w02.mp3",
+            "ttsFallbackText": "rast",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "ڕاست",
+            "hawar": "rast"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ڕاست“ (rast) bedeutet „rechts / gerade“.",
+            "en": "“ڕاست” (rast) means “right / straight”.",
+            "tr": "“ڕاست” (rast) “sağ / doğru” demektir.",
+            "fa": "«ڕاست» به معنی «راست» است.",
+            "fa_hawar": "«rast» be ma’nî-ye «râst» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "ڕاست",
+                "hawar": "rast"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "لێرە",
+                "hawar": "lêre"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "لەوێ",
+                "hawar": "lewê"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u13-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u13-l02-v1",
+            "s-u13-l02-v2",
+            "s-u13-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„چەپ“ (çep) bedeutet „links“.",
+            "en": "“چەپ” (çep) means “left”.",
+            "tr": "“چەپ” (çep) “sol” demektir.",
+            "fa": "«چەپ» به معنی «چپ» است.",
+            "fa_hawar": "«çep» be ma’nî-ye «çap» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "چەپ",
+                "hawar": "çep"
+              },
+              "translation": {
+                "de": "links",
+                "en": "left",
+                "tr": "sol",
+                "fa": "چپ",
+                "fa_hawar": "çap"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "ڕاست",
+                "hawar": "rast"
+              },
+              "translation": {
+                "de": "rechts / gerade",
+                "en": "right / straight",
+                "tr": "sağ / doğru",
+                "fa": "راست",
+                "fa_hawar": "râst"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "لێرە",
+                "hawar": "lêre"
+              },
+              "translation": {
+                "de": "hier",
+                "en": "here",
+                "tr": "burada",
+                "fa": "اینجا",
+                "fa_hawar": "încâ"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u13-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l02-v3"
+          ],
+          "promptText": {
+            "de": "hier",
+            "en": "here",
+            "tr": "burada",
+            "fa": "اینجا",
+            "fa_hawar": "încâ"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„لێرە“ (lêre) bedeutet „hier“.",
+            "en": "“لێرە” (lêre) means “here”.",
+            "tr": "“لێرە” (lêre) “burada” demektir.",
+            "fa": "«لێرە» به معنی «اینجا» است.",
+            "fa_hawar": "«lêre» be ma’nî-ye «încâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "لێرە"
+            ],
+            "hawar": [
+              "lêre"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u13-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "لەوێ",
+            "hawar": "lewê"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„لەوێ“ (lewê) bedeutet „dort“.",
+            "en": "“لەوێ” (lewê) means “there”.",
+            "tr": "“لەوێ” (lewê) “orada” demektir.",
+            "fa": "«لەوێ» به معنی «آنجا» است.",
+            "fa_hawar": "«lewê» be ma’nî-ye «âncâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "nah",
+                "en": "near / close",
+                "tr": "yakın",
+                "fa": "نزدیک",
+                "fa_hawar": "nazdîk"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "dort",
+                "en": "there",
+                "tr": "orada",
+                "fa": "آنجا",
+                "fa_hawar": "âncâ"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "links",
+                "en": "left",
+                "tr": "sol",
+                "fa": "چپ",
+                "fa_hawar": "çap"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u13-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u13-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u13_l02_w05.mp3",
+            "ttsFallbackText": "nizîk",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "نزیک",
+            "hawar": "nizîk"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„نزیک“ (nizîk) bedeutet „nah“.",
+            "en": "“نزیک” (nizîk) means “near / close”.",
+            "tr": "“نزیک” (nizîk) “yakın” demektir.",
+            "fa": "«نزیک» به معنی «نزدیک» است.",
+            "fa_hawar": "«nizîk» be ma’nî-ye «nazdîk» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "لەوێ",
+                "hawar": "lewê"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دوور",
+                "hawar": "dûr"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "نزیک",
+                "hawar": "nizîk"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u13-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u13-l02-v4",
+            "s-u13-l02-v5",
+            "s-u13-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„نزیک“ (nizîk) bedeutet „nah“.",
+            "en": "“نزیک” (nizîk) means “near / close”.",
+            "tr": "“نزیک” (nizîk) “yakın” demektir.",
+            "fa": "«نزیک» به معنی «نزدیک» است.",
+            "fa_hawar": "«nizîk» be ma’nî-ye «nazdîk» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "لەوێ",
+                "hawar": "lewê"
+              },
+              "translation": {
+                "de": "dort",
+                "en": "there",
+                "tr": "orada",
+                "fa": "آنجا",
+                "fa_hawar": "âncâ"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "نزیک",
+                "hawar": "nizîk"
+              },
+              "translation": {
+                "de": "nah",
+                "en": "near / close",
+                "tr": "yakın",
+                "fa": "نزدیک",
+                "fa_hawar": "nazdîk"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دوور",
+                "hawar": "dûr"
+              },
+              "translation": {
+                "de": "weit",
+                "en": "far",
+                "tr": "uzak",
+                "fa": "دور",
+                "fa_hawar": "dûr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u13-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u13-l02-v1"
+          ],
+          "promptText": {
+            "de": "Der Park ist ganz nah",
+            "en": "The park is near",
+            "tr": "Park yakın",
+            "fa": "پارک نزدیک است",
+            "fa_hawar": "Pârk nazdîk ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„پارک نزیکە“ = Der Park ist nah.",
+            "en": "“پارک نزیکە” = The park is near.",
+            "tr": "“پارک نزیکە” = Park yakın.",
+            "fa": "«پارک نزیکە» یعنی پارک نزدیک است.",
+            "fa_hawar": "«Park nizîke» ya’nî pârk nazdîk ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "پارک",
+              "نزیکە"
+            ],
+            "hawar": [
+              "Park",
+              "nizîke"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دوور",
+              "چەپ"
+            ],
+            "hawar": [
+              "dûr",
+              "çep"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l02-v6"
+          ],
+          "promptText": {
+            "de": "weit",
+            "en": "far",
+            "tr": "uzak",
+            "fa": "دور",
+            "fa_hawar": "dûr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دوور“ (dûr) bedeutet „weit“.",
+            "en": "“دوور” (dûr) means “far”.",
+            "tr": "“دوور” (dûr) “uzak” demektir.",
+            "fa": "«دوور» به معنی «دور» است.",
+            "fa_hawar": "«dûr» be ma’nî-ye «dûr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دوور"
+            ],
+            "hawar": [
+              "dûr"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l02-v2"
+          ],
+          "promptText": {
+            "de": "rechts / gerade",
+            "en": "right / straight",
+            "tr": "sağ / doğru",
+            "fa": "راست",
+            "fa_hawar": "râst"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ڕاست“ (rast) bedeutet „rechts / gerade“.",
+            "en": "“ڕاست” (rast) means “right / straight”.",
+            "tr": "“ڕاست” (rast) “sağ / doğru” demektir.",
+            "fa": "«ڕاست» به معنی «راست» است.",
+            "fa_hawar": "«rast» be ma’nî-ye «râst» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "ڕاست"
+            ],
+            "hawar": [
+              "rast"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u13-l3",
+      "unitId": "s-u13",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u13-l01-v1",
+        "s-u13-l01-v3",
+        "s-u13-l01-v6",
+        "s-u13-l02-v1",
+        "s-u13-l02-v3",
+        "s-u13-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u13-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u13-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "شار",
+            "hawar": "şar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„شار“ (şar) bedeutet „Stadt“.",
+            "en": "“شار” (şar) means “city / town”.",
+            "tr": "“شار” (şar) “şehir” demektir.",
+            "fa": "«شار» به معنی «شهر» است.",
+            "fa_hawar": "«şar» be ma’nî-ye «şahr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stadt",
+                "en": "city / town",
+                "tr": "şehir",
+                "fa": "شهر",
+                "fa_hawar": "şahr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Schule",
+                "en": "school",
+                "tr": "okul",
+                "fa": "مدرسه",
+                "fa_hawar": "madrese"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Park",
+                "en": "park",
+                "tr": "park",
+                "fa": "پارک",
+                "fa_hawar": "pârk"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u13-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u13-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u13_l01_w03.mp3",
+            "ttsFallbackText": "qutabxane",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "قوتابخانە",
+            "hawar": "qutabxane"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„قوتابخانە“ (qutabxane) bedeutet „Schule“.",
+            "en": "“قوتابخانە” (qutabxane) means “school”.",
+            "tr": "“قوتابخانە” (qutabxane) “okul” demektir.",
+            "fa": "«قوتابخانە» به معنی «مدرسه» است.",
+            "fa_hawar": "«qutabxane» be ma’nî-ye «madrese» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "قوتابخانە",
+                "hawar": "qutabxane"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "پارک",
+                "hawar": "park"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "چەپ",
+                "hawar": "çep"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u13-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u13-l01-v1",
+            "s-u13-l01-v3",
+            "s-u13-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„شار“ (şar) bedeutet „Stadt“.",
+            "en": "“شار” (şar) means “city / town”.",
+            "tr": "“شار” (şar) “şehir” demektir.",
+            "fa": "«شار» به معنی «شهر» است.",
+            "fa_hawar": "«şar» be ma’nî-ye «şahr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "شار",
+                "hawar": "şar"
+              },
+              "translation": {
+                "de": "Stadt",
+                "en": "city / town",
+                "tr": "şehir",
+                "fa": "شهر",
+                "fa_hawar": "şahr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "قوتابخانە",
+                "hawar": "qutabxane"
+              },
+              "translation": {
+                "de": "Schule",
+                "en": "school",
+                "tr": "okul",
+                "fa": "مدرسه",
+                "fa_hawar": "madrese"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "پارک",
+                "hawar": "park"
+              },
+              "translation": {
+                "de": "Park",
+                "en": "park",
+                "tr": "park",
+                "fa": "پارک",
+                "fa_hawar": "pârk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u13-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l01-v6"
+          ],
+          "promptText": {
+            "de": "Park",
+            "en": "park",
+            "tr": "park",
+            "fa": "پارک",
+            "fa_hawar": "pârk"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„پارک“ (park) bedeutet „Park“.",
+            "en": "“پارک” (park) means “park”.",
+            "tr": "“پارک” (park) “park” demektir.",
+            "fa": "«پارک» به معنی «پارک» است.",
+            "fa_hawar": "«park» be ma’nî-ye «pârk» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "پارک"
+            ],
+            "hawar": [
+              "park"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u13-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "چەپ",
+            "hawar": "çep"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„چەپ“ (çep) bedeutet „links“.",
+            "en": "“چەپ” (çep) means “left”.",
+            "tr": "“چەپ” (çep) “sol” demektir.",
+            "fa": "«چەپ» به معنی «چپ» است.",
+            "fa_hawar": "«çep» be ma’nî-ye «çap» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "hier",
+                "en": "here",
+                "tr": "burada",
+                "fa": "اینجا",
+                "fa_hawar": "încâ"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "links",
+                "en": "left",
+                "tr": "sol",
+                "fa": "چپ",
+                "fa_hawar": "çap"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Stadt",
+                "en": "city / town",
+                "tr": "şehir",
+                "fa": "شهر",
+                "fa_hawar": "şahr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u13-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u13-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u13_l02_w03.mp3",
+            "ttsFallbackText": "lêre",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "لێرە",
+            "hawar": "lêre"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„لێرە“ (lêre) bedeutet „hier“.",
+            "en": "“لێرە” (lêre) means “here”.",
+            "tr": "“لێرە” (lêre) “burada” demektir.",
+            "fa": "«لێرە» به معنی «اینجا» است.",
+            "fa_hawar": "«lêre» be ma’nî-ye «încâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "چەپ",
+                "hawar": "çep"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "نزیک",
+                "hawar": "nizîk"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "لێرە",
+                "hawar": "lêre"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u13-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u13-l02-v1",
+            "s-u13-l02-v3",
+            "s-u13-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„لێرە“ (lêre) bedeutet „hier“.",
+            "en": "“لێرە” (lêre) means “here”.",
+            "tr": "“لێرە” (lêre) “burada” demektir.",
+            "fa": "«لێرە» به معنی «اینجا» است.",
+            "fa_hawar": "«lêre» be ma’nî-ye «încâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "چەپ",
+                "hawar": "çep"
+              },
+              "translation": {
+                "de": "links",
+                "en": "left",
+                "tr": "sol",
+                "fa": "چپ",
+                "fa_hawar": "çap"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "لێرە",
+                "hawar": "lêre"
+              },
+              "translation": {
+                "de": "hier",
+                "en": "here",
+                "tr": "burada",
+                "fa": "اینجا",
+                "fa_hawar": "încâ"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "نزیک",
+                "hawar": "nizîk"
+              },
+              "translation": {
+                "de": "nah",
+                "en": "near / close",
+                "tr": "yakın",
+                "fa": "نزدیک",
+                "fa_hawar": "nazdîk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u13-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u13-l02-v1"
+          ],
+          "promptText": {
+            "de": "Der Park ist ganz nah",
+            "en": "The park is near",
+            "tr": "Park yakın",
+            "fa": "پارک نزدیک است",
+            "fa_hawar": "Pârk nazdîk ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„پارک نزیکە“ = Der Park ist nah.",
+            "en": "“پارک نزیکە” = The park is near.",
+            "tr": "“پارک نزیکە” = Park yakın.",
+            "fa": "«پارک نزیکە» یعنی پارک نزدیک است.",
+            "fa_hawar": "«Park nizîke» ya’nî pârk nazdîk ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "پارک",
+              "نزیکە"
+            ],
+            "hawar": [
+              "Park",
+              "nizîke"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دوور",
+              "چەپ"
+            ],
+            "hawar": [
+              "dûr",
+              "çep"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l02-v5"
+          ],
+          "promptText": {
+            "de": "nah",
+            "en": "near / close",
+            "tr": "yakın",
+            "fa": "نزدیک",
+            "fa_hawar": "nazdîk"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„نزیک“ (nizîk) bedeutet „nah“.",
+            "en": "“نزیک” (nizîk) means “near / close”.",
+            "tr": "“نزیک” (nizîk) “yakın” demektir.",
+            "fa": "«نزیک» به معنی «نزدیک» است.",
+            "fa_hawar": "«nizîk» be ma’nî-ye «nazdîk» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "نزیک"
+            ],
+            "hawar": [
+              "nizîk"
+            ]
+          }
+        },
+        {
+          "id": "s-u13-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u13-l01-v3"
+          ],
+          "promptText": {
+            "de": "Schule",
+            "en": "school",
+            "tr": "okul",
+            "fa": "مدرسه",
+            "fa_hawar": "madrese"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„قوتابخانە“ (qutabxane) bedeutet „Schule“.",
+            "en": "“قوتابخانە” (qutabxane) means “school”.",
+            "tr": "“قوتابخانە” (qutabxane) “okul” demektir.",
+            "fa": "«قوتابخانە» به معنی «مدرسه» است.",
+            "fa_hawar": "«qutabxane» be ma’nî-ye «madrese» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "قوتابخانە"
+            ],
+            "hawar": [
+              "qutabxane"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

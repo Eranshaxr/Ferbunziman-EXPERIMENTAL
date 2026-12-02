@@ -1,14 +1,11 @@
+import { useAppStore } from '../../store/useAppStore';
 import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { getTextDirection, selectKurdishText } from '../../engine/unicode';
+import { getTextDirection, selectKurdishText , getLocalizedText } from '../../engine/unicode';
 import { DialectId, PairMatchExercise, ScriptType, SourceLanguage } from '../../types/content';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../../theme/dialects';
+import { useAppTheme } from '../../theme/useTheme';
 
 interface Props {
   exercise: PairMatchExercise;
@@ -31,8 +28,10 @@ export const PairMatchView: React.FC<Props> = ({
   locked,
   onChangePairs,
 }) => {
+  const persianScript = useAppStore((s) => s.persianScript ?? 'arabic');
   const { t } = useTranslation();
-  const theme = DIALECT_THEMES[dialect];
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(dialect, tokens);
   const kurdishDir = getTextDirection(dialect, soraniScript);
 
   const [selectedLeftId, setSelectedLeftId] = useState<string | null>(null);
@@ -40,7 +39,9 @@ export const PairMatchView: React.FC<Props> = ({
 
   const rightColumn = useMemo(() => {
     return [...exercise.pairs].sort((a, b) =>
-      a.translation[sourceLanguage].localeCompare(b.translation[sourceLanguage])
+      getLocalizedText(a.translation, sourceLanguage, persianScript).localeCompare(
+        getLocalizedText(b.translation, sourceLanguage, persianScript)
+      )
     );
   }, [exercise, sourceLanguage]);
 
@@ -62,10 +63,10 @@ export const PairMatchView: React.FC<Props> = ({
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
-        {exercise.instruction[sourceLanguage]}
+      <Text style={[styles.instruction, { color: tokens.textPrimary, fontSize: 16 * fontScale }]}>
+        {getLocalizedText(exercise.instruction, sourceLanguage, persianScript)}
       </Text>
-      <Text style={[styles.hint, { fontSize: 13 * fontScale }]}>{t('lesson.pairsLeft')}</Text>
+      <Text style={[styles.hint, { color: tokens.textSecondary, fontSize: 13 * fontScale }]}>{t('lesson.pairsLeft')}</Text>
 
       <View style={styles.columns}>
         {/* Kurdish column */}
@@ -82,9 +83,13 @@ export const PairMatchView: React.FC<Props> = ({
                 onPress={() => setSelectedLeftId(pair.id)}
                 style={[
                   styles.card,
-                  selected && { borderColor: theme.primary, backgroundColor: theme.surfaceTint },
-                  matched && styles.cardMatched,
-                  wrongFlash && selected && { borderColor: UI_COLORS.error },
+                  {
+                  backgroundColor: matched ? tokens.greenContainer : selected ? tokens.greenContainer : tokens.surface,
+                  borderColor: wrongFlash && selected ? tokens.red : matched || selected ? tokens.green : tokens.border,
+                  opacity: matched ? 0.72 : 1,
+                },
+                  
+                  
                 ]}
               >
                 <Text
@@ -94,7 +99,7 @@ export const PairMatchView: React.FC<Props> = ({
                       fontFamily: getKurdishFontFamily(dialect, soraniScript, true),
                       fontSize: 17 * fontScale,
                       writingDirection: kurdishDir,
-                      color: matched ? UI_COLORS.success : UI_COLORS.text,
+                      color: matched ? tokens.green : tokens.textPrimary,
                     },
                   ]}
                 >
@@ -116,7 +121,7 @@ export const PairMatchView: React.FC<Props> = ({
                 onPress={() => handleRightTap(pair.id)}
                 style={[
                   styles.card,
-                  matched && styles.cardMatched,
+                  { backgroundColor: matched ? tokens.greenContainer : tokens.surface, borderColor: matched ? tokens.green : tokens.border, opacity: matched ? 0.72 : 1 },
                 ]}
               >
                 <Text
@@ -125,11 +130,11 @@ export const PairMatchView: React.FC<Props> = ({
                     {
                       fontFamily: getLatinFontFamily(true),
                       fontSize: 15 * fontScale,
-                      color: matched ? UI_COLORS.success : UI_COLORS.text,
+                      color: matched ? tokens.green : tokens.textPrimary,
                     },
                   ]}
                 >
-                  {pair.translation[sourceLanguage]}
+                  {getLocalizedText(pair.translation, sourceLanguage, persianScript)}
                 </Text>
               </Pressable>
             );
@@ -144,12 +149,10 @@ const styles = StyleSheet.create({
   container: { gap: 14 },
   instruction: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   hint: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
-  },
+      },
   columns: {
     flexDirection: 'row',
     gap: 12,
@@ -159,11 +162,9 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   card: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderBottomWidth: 4,
-    borderColor: UI_COLORS.border,
-    borderRadius: 14,
+        borderRadius: 14,
     paddingVertical: 14,
     paddingHorizontal: 12,
     alignItems: 'center',
@@ -171,9 +172,7 @@ const styles = StyleSheet.create({
     minHeight: 56,
   },
   cardMatched: {
-    backgroundColor: '#F0FDF4',
-    borderColor: UI_COLORS.success,
-    opacity: 0.72,
+            opacity: 0.72,
   },
   cardText: {
     textAlign: 'center',

@@ -1,0 +1,1770 @@
+{
+  "id": "s-u7",
+  "courseId": "sorani-a1",
+  "order": 7,
+  "title": {
+    "de": "Uhrzeit & Tagesablauf",
+    "en": "Time & Daily Routine",
+    "tr": "Saat ve Günlük Rutin",
+    "fa": "ساعت و برنامه روزانه",
+    "fa_hawar": "Sâ’at va barnâme-ye rûzâne"
+  },
+  "description": {
+    "de": "Nach der Uhrzeit fragen und alltägliche Handlungen im Präsens ausdrücken.",
+    "en": "Ask the time and express everyday actions in the present tense.",
+    "tr": "Saati sorma ve günlük eylemleri şimdiki zamanda ifade etme.",
+    "fa": "پرسیدن ساعت و بیان کارهای روزانه در زمان حال به سورانی.",
+    "fa_hawar": "Porsîdan-e sâ’at va bayân-e kâr-hâ-ye rûzâne dar zamân-e hâl be Sorânî."
+  },
+  "icon": "clock",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Gegenwart mit „دە-“ (de-)",
+      "en": "Grammar: Present Tense “de-”",
+      "tr": "Dilbilgisi: Şimdiki Zaman “de-”",
+      "fa": "نکته دستوری: زمان حال با «دە-»",
+      "fa_hawar": "Nokte-ye dastûrî: Zamân-e hâl bâ «de-»"
+    },
+    "summary": {
+      "de": "Im Sorani beginnt die Gegenwart meist mit dem Präfix „دە-“ (de-) + Verbstamm + Personalendung, z. B. „من دەچم“ (Min deçim = ich gehe).",
+      "en": "Present-tense verbs in Sorani usually take the prefix “دە-” (de-) + stem + ending, e.g. “من دەچم” (I go).",
+      "tr": "Sorani’de şimdiki zaman genellikle “دە-” (de-) öneki + gövde + kişi ekiyle kurulur: “من دەچم” (gidiyorum).",
+      "fa": "در سورانی فعل زمان حال معمولاً با پیشوند «دە-» ساخته می‌شود؛ مانند «من دەچم».",
+      "fa_hawar": "Dar Sorânî fe’l-e zamân-e hâl ma’mûlan bâ pîşvand-e «de-» + bon + şenâse sâxte mîşavad; mânand-e «Min deçim»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u7-l1",
+      "unitId": "s-u7",
+      "order": 1,
+      "title": {
+        "de": "Uhrzeit & Tageszeiten",
+        "en": "Clock & Parts of the Day",
+        "tr": "Saat ve Günün Bölümleri",
+        "fa": "ساعت و بخش‌های روز",
+        "fa_hawar": "Sâ’at va baxş-hâ-ye rûz"
+      },
+      "subtitle": {
+        "de": "کاتژمێر، ئێستا، نیوەڕۆ، ئێوارە",
+        "en": "Katjmêr, êsta, nîwero, êware",
+        "tr": "Katjmêr, êsta, nîwero, êware",
+        "fa": "کاتژمێر، ئێستا، نیوەڕۆ، ئێوارە",
+        "fa_hawar": "Katjmêr, êsta, nîwero, êware"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u07-l01-v1",
+        "s-u07-l01-v2",
+        "s-u07-l01-v3",
+        "s-u07-l01-v4",
+        "s-u07-l01-v5",
+        "s-u07-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u7-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u07-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "کاتژمێر",
+            "hawar": "katjmêr"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„کاتژمێر“ (katjmêr) bedeutet „Stunde / Uhr“.",
+            "en": "“کاتژمێر” (katjmêr) means “hour / o’clock”.",
+            "tr": "“کاتژمێر” (katjmêr) “saat” demektir.",
+            "fa": "«کاتژمێر» به معنی «ساعت» است.",
+            "fa_hawar": "«katjmêr» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Minute",
+                "en": "minute",
+                "tr": "dakika",
+                "fa": "دقیقه",
+                "fa_hawar": "daqîqe"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u7-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u07-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u07_l01_w02.mp3",
+            "ttsFallbackText": "xulek",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "خولەک",
+            "hawar": "xulek"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„خولەک“ (xulek) bedeutet „Minute“.",
+            "en": "“خولەک” (xulek) means “minute”.",
+            "tr": "“خولەک” (xulek) “dakika” demektir.",
+            "fa": "«خولەک» به معنی «دقیقه» است.",
+            "fa_hawar": "«xulek» be ma’nî-ye «daqîqe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "خولەک",
+                "hawar": "xulek"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "ئێستا",
+                "hawar": "êsta"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "نیوەڕۆ",
+                "hawar": "nîwero"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u7-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u07-l01-v1",
+            "s-u07-l01-v2",
+            "s-u07-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„کاتژمێر“ (katjmêr) bedeutet „Stunde / Uhr“.",
+            "en": "“کاتژمێر” (katjmêr) means “hour / o’clock”.",
+            "tr": "“کاتژمێر” (katjmêr) “saat” demektir.",
+            "fa": "«کاتژمێر» به معنی «ساعت» است.",
+            "fa_hawar": "«katjmêr» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "کاتژمێر",
+                "hawar": "katjmêr"
+              },
+              "translation": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "خولەک",
+                "hawar": "xulek"
+              },
+              "translation": {
+                "de": "Minute",
+                "en": "minute",
+                "tr": "dakika",
+                "fa": "دقیقه",
+                "fa_hawar": "daqîqe"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "ئێستا",
+                "hawar": "êsta"
+              },
+              "translation": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u7-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l01-v3"
+          ],
+          "promptText": {
+            "de": "jetzt",
+            "en": "now",
+            "tr": "şimdi",
+            "fa": "اکنون",
+            "fa_hawar": "aknûn"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ئێستا“ (êsta) bedeutet „jetzt“.",
+            "en": "“ئێستا” (êsta) means “now”.",
+            "tr": "“ئێستا” (êsta) “şimdi” demektir.",
+            "fa": "«ئێستا» به معنی «اکنون» است.",
+            "fa_hawar": "«êsta» be ma’nî-ye «aknûn» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "ئێستا"
+            ],
+            "hawar": [
+              "êsta"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u07-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "نیوەڕۆ",
+            "hawar": "nîwero"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„نیوەڕۆ“ (nîwero) bedeutet „Mittag“.",
+            "en": "“نیوەڕۆ” (nîwero) means “noon”.",
+            "tr": "“نیوەڕۆ” (nîwero) “öğle” demektir.",
+            "fa": "«نیوەڕۆ» به معنی «ظهر» است.",
+            "fa_hawar": "«nîwero» be ma’nî-ye «zohr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Abend",
+                "en": "evening",
+                "tr": "akşam",
+                "fa": "عصر",
+                "fa_hawar": "asr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Mittag",
+                "en": "noon",
+                "tr": "öğle",
+                "fa": "ظهر",
+                "fa_hawar": "zohr"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u7-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u07-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u07_l01_w05.mp3",
+            "ttsFallbackText": "êware",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "ئێوارە",
+            "hawar": "êware"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ئێوارە“ (êware) bedeutet „Abend“.",
+            "en": "“ئێوارە” (êware) means “evening”.",
+            "tr": "“ئێوارە” (êware) “akşam” demektir.",
+            "fa": "«ئێوارە» به معنی «عصر» است.",
+            "fa_hawar": "«êware» be ma’nî-ye «asr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "نیوەڕۆ",
+                "hawar": "nîwero"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زوو",
+                "hawar": "zû"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "ئێوارە",
+                "hawar": "êware"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u7-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u07-l01-v4",
+            "s-u07-l01-v5",
+            "s-u07-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ئێوارە“ (êware) bedeutet „Abend“.",
+            "en": "“ئێوارە” (êware) means “evening”.",
+            "tr": "“ئێوارە” (êware) “akşam” demektir.",
+            "fa": "«ئێوارە» به معنی «عصر» است.",
+            "fa_hawar": "«êware» be ma’nî-ye «asr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "نیوەڕۆ",
+                "hawar": "nîwero"
+              },
+              "translation": {
+                "de": "Mittag",
+                "en": "noon",
+                "tr": "öğle",
+                "fa": "ظهر",
+                "fa_hawar": "zohr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "ئێوارە",
+                "hawar": "êware"
+              },
+              "translation": {
+                "de": "Abend",
+                "en": "evening",
+                "tr": "akşam",
+                "fa": "عصر",
+                "fa_hawar": "asr"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "زوو",
+                "hawar": "zû"
+              },
+              "translation": {
+                "de": "früh",
+                "en": "early",
+                "tr": "erken",
+                "fa": "زود",
+                "fa_hawar": "zûd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u7-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u07-l01-v1"
+          ],
+          "promptText": {
+            "de": "Wie spät ist es jetzt?",
+            "en": "What time is it now?",
+            "tr": "Şimdi saat kaç?",
+            "fa": "الان ساعت چند است؟",
+            "fa_hawar": "Al’ân sâ’at çand ast?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئێستا کاتژمێر چەندە؟“ = Wie spät ist es jetzt?",
+            "en": "“ئێستا کاتژمێر چەندە؟” = What time is it now?",
+            "tr": "“ئێستا کاتژمێر چەندە؟” = Şimdi saat kaç?",
+            "fa": "«ئێستا کاتژمێر چەندە؟» یعنی الان ساعت چند است؟",
+            "fa_hawar": "«Êsta katjmêr çende?» ya’nî al’ân sâ’at çand ast?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئێستا",
+              "کاتژمێر",
+              "چەندە"
+            ],
+            "hawar": [
+              "Êsta",
+              "katjmêr",
+              "çende"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "سبەی",
+              "خولەک"
+            ],
+            "hawar": [
+              "sbey",
+              "xulek"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l01-v6"
+          ],
+          "promptText": {
+            "de": "früh",
+            "en": "early",
+            "tr": "erken",
+            "fa": "زود",
+            "fa_hawar": "zûd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زوو“ (zû) bedeutet „früh“.",
+            "en": "“زوو” (zû) means “early”.",
+            "tr": "“زوو” (zû) “erken” demektir.",
+            "fa": "«زوو» به معنی «زود» است.",
+            "fa_hawar": "«zû» be ma’nî-ye «zûd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زوو"
+            ],
+            "hawar": [
+              "zû"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l01-v2"
+          ],
+          "promptText": {
+            "de": "Minute",
+            "en": "minute",
+            "tr": "dakika",
+            "fa": "دقیقه",
+            "fa_hawar": "daqîqe"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„خولەک“ (xulek) bedeutet „Minute“.",
+            "en": "“خولەک” (xulek) means “minute”.",
+            "tr": "“خولەک” (xulek) “dakika” demektir.",
+            "fa": "«خولەک» به معنی «دقیقه» است.",
+            "fa_hawar": "«xulek» be ma’nî-ye «daqîqe» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "خولەک"
+            ],
+            "hawar": [
+              "xulek"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u7-l2",
+      "unitId": "s-u7",
+      "order": 2,
+      "title": {
+        "de": "Alltag & Verben",
+        "en": "Daily Actions",
+        "tr": "Günlük Fiiller",
+        "fa": "کارهای روزانه",
+        "fa_hawar": "Kâr-hâ-ye rûzâne"
+      },
+      "subtitle": {
+        "de": "هەڵدەستم، کار دەکەم، دەخەوم",
+        "en": "heldestim, kar dekem, dexewim",
+        "tr": "heldestim, kar dekem, dexewim",
+        "fa": "هەڵدەستم، کار دەکەم، دەخەوم",
+        "fa_hawar": "heldestim, kar dekem, dexewim"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u07-l02-v1",
+        "s-u07-l02-v2",
+        "s-u07-l02-v3",
+        "s-u07-l02-v4",
+        "s-u07-l02-v5",
+        "s-u07-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u7-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u07-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "کار دەکەم",
+            "hawar": "kar dekem"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„کار دەکەم“ (kar dekem) bedeutet „ich arbeite“.",
+            "en": "“کار دەکەم” (kar dekem) means “I work”.",
+            "tr": "“کار دەکەم” (kar dekem) “çalışıyorum” demektir.",
+            "fa": "«کار دەکەم» به معنی «کار می‌کنم» است.",
+            "fa_hawar": "«kar dekem» be ma’nî-ye «kâr mîkonam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "ich lerne",
+                "en": "I learn",
+                "tr": "öğreniyorum",
+                "fa": "یاد می‌گیرم",
+                "fa_hawar": "yâd mîgîram"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u7-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u07-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u07_l02_w02.mp3",
+            "ttsFallbackText": "fêr debim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "فێر دەبم",
+            "hawar": "fêr debim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„فێر دەبم“ (fêr debim) bedeutet „ich lerne“.",
+            "en": "“فێر دەبم” (fêr debim) means “I learn”.",
+            "tr": "“فێر دەبم” (fêr debim) “öğreniyorum” demektir.",
+            "fa": "«فێر دەبم» به معنی «یاد می‌گیرم» است.",
+            "fa_hawar": "«fêr debim» be ma’nî-ye «yâd mîgîram» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "فێر دەبم",
+                "hawar": "fêr debim"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دەچم",
+                "hawar": "deçim"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دێم",
+                "hawar": "dêm"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u7-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u07-l02-v1",
+            "s-u07-l02-v2",
+            "s-u07-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„کار دەکەم“ (kar dekem) bedeutet „ich arbeite“.",
+            "en": "“کار دەکەم” (kar dekem) means “I work”.",
+            "tr": "“کار دەکەم” (kar dekem) “çalışıyorum” demektir.",
+            "fa": "«کار دەکەم» به معنی «کار می‌کنم» است.",
+            "fa_hawar": "«kar dekem» be ma’nî-ye «kâr mîkonam» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "کار دەکەم",
+                "hawar": "kar dekem"
+              },
+              "translation": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "فێر دەبم",
+                "hawar": "fêr debim"
+              },
+              "translation": {
+                "de": "ich lerne",
+                "en": "I learn",
+                "tr": "öğreniyorum",
+                "fa": "یاد می‌گیرم",
+                "fa_hawar": "yâd mîgîram"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دەچم",
+                "hawar": "deçim"
+              },
+              "translation": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u7-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l02-v3"
+          ],
+          "promptText": {
+            "de": "ich gehe",
+            "en": "I go",
+            "tr": "gidiyorum",
+            "fa": "می‌روم",
+            "fa_hawar": "mîravam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دەچم“ (deçim) bedeutet „ich gehe“.",
+            "en": "“دەچم” (deçim) means “I go”.",
+            "tr": "“دەچم” (deçim) “gidiyorum” demektir.",
+            "fa": "«دەچم» به معنی «می‌روم» است.",
+            "fa_hawar": "«deçim» be ma’nî-ye «mîravam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دەچم"
+            ],
+            "hawar": [
+              "deçim"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u07-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "دێم",
+            "hawar": "dêm"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„دێم“ (dêm) bedeutet „ich komme“.",
+            "en": "“دێم” (dêm) means “I come”.",
+            "tr": "“دێم” (dêm) “geliyorum” demektir.",
+            "fa": "«دێم» به معنی «می‌آیم» است.",
+            "fa_hawar": "«dêm» be ma’nî-ye «mîâyam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich schlafe",
+                "en": "I sleep",
+                "tr": "uyuyorum",
+                "fa": "می‌خوابم",
+                "fa_hawar": "mîxâbam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "ich komme",
+                "en": "I come",
+                "tr": "geliyorum",
+                "fa": "می‌آیم",
+                "fa_hawar": "mîâyam"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u7-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u07-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u07_l02_w05.mp3",
+            "ttsFallbackText": "dexewim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دەخەوم",
+            "hawar": "dexewim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دەخەوم“ (dexewim) bedeutet „ich schlafe“.",
+            "en": "“دەخەوم” (dexewim) means “I sleep”.",
+            "tr": "“دەخەوم” (dexewim) “uyuyorum” demektir.",
+            "fa": "«دەخەوم» به معنی «می‌خوابم» است.",
+            "fa_hawar": "«dexewim» be ma’nî-ye «mîxâbam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دێم",
+                "hawar": "dêm"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "هەڵدەستم",
+                "hawar": "heldestim"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دەخەوم",
+                "hawar": "dexewim"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u7-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u07-l02-v4",
+            "s-u07-l02-v5",
+            "s-u07-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„دەخەوم“ (dexewim) bedeutet „ich schlafe“.",
+            "en": "“دەخەوم” (dexewim) means “I sleep”.",
+            "tr": "“دەخەوم” (dexewim) “uyuyorum” demektir.",
+            "fa": "«دەخەوم» به معنی «می‌خوابم» است.",
+            "fa_hawar": "«dexewim» be ma’nî-ye «mîxâbam» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "دێم",
+                "hawar": "dêm"
+              },
+              "translation": {
+                "de": "ich komme",
+                "en": "I come",
+                "tr": "geliyorum",
+                "fa": "می‌آیم",
+                "fa_hawar": "mîâyam"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دەخەوم",
+                "hawar": "dexewim"
+              },
+              "translation": {
+                "de": "ich schlafe",
+                "en": "I sleep",
+                "tr": "uyuyorum",
+                "fa": "می‌خوابم",
+                "fa_hawar": "mîxâbam"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "هەڵدەستم",
+                "hawar": "heldestim"
+              },
+              "translation": {
+                "de": "ich stehe auf",
+                "en": "I wake up",
+                "tr": "kalkıyorum",
+                "fa": "بیدار می‌شوم",
+                "fa_hawar": "bîdâr mîşavam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u7-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u07-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich lerne jetzt Sorani",
+            "en": "I am learning Sorani now",
+            "tr": "Şimdi Sorani öğreniyorum",
+            "fa": "اکنون سورانی یاد می‌گیرم",
+            "fa_hawar": "Aknûn Sorânî yâd mîgîram"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئێستا سۆرانی فێر دەبم“ = Ich lerne jetzt Sorani.",
+            "en": "“ئێستا سۆرانی فێر دەبم” = I am learning Sorani now.",
+            "tr": "“ئێستا سۆرانی فێر دەبم” = Şimdi Sorani öğreniyorum.",
+            "fa": "«ئێستا سۆرانی فێر دەبم» یعنی الان سورانی یاد می‌گیرم.",
+            "fa_hawar": "«Êsta Soranî fêr debim» ya’nî al’ân Sorânî yâd mîgîram."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئێستا",
+              "سۆرانی",
+              "فێر دەبم"
+            ],
+            "hawar": [
+              "Êsta",
+              "Soranî",
+              "fêr debim"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دەخەوم",
+              "دوێنێ"
+            ],
+            "hawar": [
+              "dexewim",
+              "dwênê"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l02-v6"
+          ],
+          "promptText": {
+            "de": "ich stehe auf",
+            "en": "I wake up",
+            "tr": "kalkıyorum",
+            "fa": "بیدار می‌شوم",
+            "fa_hawar": "bîdâr mîşavam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„هەڵدەستم“ (heldestim) bedeutet „ich stehe auf“.",
+            "en": "“هەڵدەستم” (heldestim) means “I wake up”.",
+            "tr": "“هەڵدەستم” (heldestim) “kalkıyorum” demektir.",
+            "fa": "«هەڵدەستم» به معنی «بیدار می‌شوم» است.",
+            "fa_hawar": "«heldestim» be ma’nî-ye «bîdâr mîşavam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "هەڵدەستم"
+            ],
+            "hawar": [
+              "heldestim"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l02-v2"
+          ],
+          "promptText": {
+            "de": "ich lerne",
+            "en": "I learn",
+            "tr": "öğreniyorum",
+            "fa": "یاد می‌گیرم",
+            "fa_hawar": "yâd mîgîram"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„فێر دەبم“ (fêr debim) bedeutet „ich lerne“.",
+            "en": "“فێر دەبم” (fêr debim) means “I learn”.",
+            "tr": "“فێر دەبم” (fêr debim) “öğreniyorum” demektir.",
+            "fa": "«فێر دەبم» به معنی «یاد می‌گیرم» است.",
+            "fa_hawar": "«fêr debim» be ma’nî-ye «yâd mîgîram» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "فێر دەبم"
+            ],
+            "hawar": [
+              "fêr debim"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u7-l3",
+      "unitId": "s-u7",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u07-l01-v1",
+        "s-u07-l01-v3",
+        "s-u07-l01-v6",
+        "s-u07-l02-v1",
+        "s-u07-l02-v3",
+        "s-u07-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u7-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u07-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "کاتژمێر",
+            "hawar": "katjmêr"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„کاتژمێر“ (katjmêr) bedeutet „Stunde / Uhr“.",
+            "en": "“کاتژمێر” (katjmêr) means “hour / o’clock”.",
+            "tr": "“کاتژمێر” (katjmêr) “saat” demektir.",
+            "fa": "«کاتژمێر» به معنی «ساعت» است.",
+            "fa_hawar": "«katjmêr» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "früh",
+                "en": "early",
+                "tr": "erken",
+                "fa": "زود",
+                "fa_hawar": "zûd"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u7-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u07-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u07_l01_w03.mp3",
+            "ttsFallbackText": "êsta",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "ئێستا",
+            "hawar": "êsta"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ئێستا“ (êsta) bedeutet „jetzt“.",
+            "en": "“ئێستا” (êsta) means “now”.",
+            "tr": "“ئێستا” (êsta) “şimdi” demektir.",
+            "fa": "«ئێستا» به معنی «اکنون» است.",
+            "fa_hawar": "«êsta» be ma’nî-ye «aknûn» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "ئێستا",
+                "hawar": "êsta"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زوو",
+                "hawar": "zû"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "کار دەکەم",
+                "hawar": "kar dekem"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u7-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u07-l01-v1",
+            "s-u07-l01-v3",
+            "s-u07-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„کاتژمێر“ (katjmêr) bedeutet „Stunde / Uhr“.",
+            "en": "“کاتژمێر” (katjmêr) means “hour / o’clock”.",
+            "tr": "“کاتژمێر” (katjmêr) “saat” demektir.",
+            "fa": "«کاتژمێر» به معنی «ساعت» است.",
+            "fa_hawar": "«katjmêr» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "کاتژمێر",
+                "hawar": "katjmêr"
+              },
+              "translation": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "ئێستا",
+                "hawar": "êsta"
+              },
+              "translation": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "زوو",
+                "hawar": "zû"
+              },
+              "translation": {
+                "de": "früh",
+                "en": "early",
+                "tr": "erken",
+                "fa": "زود",
+                "fa_hawar": "zûd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u7-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l01-v6"
+          ],
+          "promptText": {
+            "de": "früh",
+            "en": "early",
+            "tr": "erken",
+            "fa": "زود",
+            "fa_hawar": "zûd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زوو“ (zû) bedeutet „früh“.",
+            "en": "“زوو” (zû) means “early”.",
+            "tr": "“زوو” (zû) “erken” demektir.",
+            "fa": "«زوو» به معنی «زود» است.",
+            "fa_hawar": "«zû» be ma’nî-ye «zûd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زوو"
+            ],
+            "hawar": [
+              "zû"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u07-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "کار دەکەم",
+            "hawar": "kar dekem"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„کار دەکەم“ (kar dekem) bedeutet „ich arbeite“.",
+            "en": "“کار دەکەم” (kar dekem) means “I work”.",
+            "tr": "“کار دەکەم” (kar dekem) “çalışıyorum” demektir.",
+            "fa": "«کار دەکەم» به معنی «کار می‌کنم» است.",
+            "fa_hawar": "«kar dekem» be ma’nî-ye «kâr mîkonam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u7-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u07-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u07_l02_w03.mp3",
+            "ttsFallbackText": "deçim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دەچم",
+            "hawar": "deçim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دەچم“ (deçim) bedeutet „ich gehe“.",
+            "en": "“دەچم” (deçim) means “I go”.",
+            "tr": "“دەچم” (deçim) “gidiyorum” demektir.",
+            "fa": "«دەچم» به معنی «می‌روم» است.",
+            "fa_hawar": "«deçim» be ma’nî-ye «mîravam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "کار دەکەم",
+                "hawar": "kar dekem"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دەخەوم",
+                "hawar": "dexewim"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دەچم",
+                "hawar": "deçim"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u7-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u07-l02-v1",
+            "s-u07-l02-v3",
+            "s-u07-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„دەچم“ (deçim) bedeutet „ich gehe“.",
+            "en": "“دەچم” (deçim) means “I go”.",
+            "tr": "“دەچم” (deçim) “gidiyorum” demektir.",
+            "fa": "«دەچم» به معنی «می‌روم» است.",
+            "fa_hawar": "«deçim» be ma’nî-ye «mîravam» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "کار دەکەم",
+                "hawar": "kar dekem"
+              },
+              "translation": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دەچم",
+                "hawar": "deçim"
+              },
+              "translation": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دەخەوم",
+                "hawar": "dexewim"
+              },
+              "translation": {
+                "de": "ich schlafe",
+                "en": "I sleep",
+                "tr": "uyuyorum",
+                "fa": "می‌خوابم",
+                "fa_hawar": "mîxâbam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u7-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u07-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich lerne jetzt Sorani",
+            "en": "I am learning Sorani now",
+            "tr": "Şimdi Sorani öğreniyorum",
+            "fa": "اکنون سورانی یاد می‌گیرم",
+            "fa_hawar": "Aknûn Sorânî yâd mîgîram"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئێستا سۆرانی فێر دەبم“ = Ich lerne jetzt Sorani.",
+            "en": "“ئێستا سۆرانی فێر دەبم” = I am learning Sorani now.",
+            "tr": "“ئێستا سۆرانی فێر دەبم” = Şimdi Sorani öğreniyorum.",
+            "fa": "«ئێستا سۆرانی فێر دەبم» یعنی الان سورانی یاد می‌گیرم.",
+            "fa_hawar": "«Êsta Soranî fêr debim» ya’nî al’ân Sorânî yâd mîgîram."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئێستا",
+              "سۆرانی",
+              "فێر دەبم"
+            ],
+            "hawar": [
+              "Êsta",
+              "Soranî",
+              "fêr debim"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دەخەوم",
+              "دوێنێ"
+            ],
+            "hawar": [
+              "dexewim",
+              "dwênê"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l02-v5"
+          ],
+          "promptText": {
+            "de": "ich schlafe",
+            "en": "I sleep",
+            "tr": "uyuyorum",
+            "fa": "می‌خوابم",
+            "fa_hawar": "mîxâbam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دەخەوم“ (dexewim) bedeutet „ich schlafe“.",
+            "en": "“دەخەوم” (dexewim) means “I sleep”.",
+            "tr": "“دەخەوم” (dexewim) “uyuyorum” demektir.",
+            "fa": "«دەخەوم» به معنی «می‌خوابم» است.",
+            "fa_hawar": "«dexewim» be ma’nî-ye «mîxâbam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دەخەوم"
+            ],
+            "hawar": [
+              "dexewim"
+            ]
+          }
+        },
+        {
+          "id": "s-u7-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u07-l01-v3"
+          ],
+          "promptText": {
+            "de": "jetzt",
+            "en": "now",
+            "tr": "şimdi",
+            "fa": "اکنون",
+            "fa_hawar": "aknûn"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ئێستا“ (êsta) bedeutet „jetzt“.",
+            "en": "“ئێستا” (êsta) means “now”.",
+            "tr": "“ئێستا” (êsta) “şimdi” demektir.",
+            "fa": "«ئێستا» به معنی «اکنون» است.",
+            "fa_hawar": "«êsta» be ma’nî-ye «aknûn» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "ئێستا"
+            ],
+            "hawar": [
+              "êsta"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

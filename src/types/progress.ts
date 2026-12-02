@@ -29,7 +29,13 @@ export interface AppProgressState {
   hasCompletedOnboarding: boolean;
   sourceLanguage: SourceLanguage;
   activeDialect: DialectId;
-  soraniScript: ScriptType; // 'arabic' (RTL) | 'hawar' (LTR)
+  soraniScript: ScriptType;
+  persianScript?: ScriptType;
+  localAuthToken?: string | null;
+  localAuthEmail?: string | null;
+  localAuthSkipped?: boolean;
+  soundEffectsEnabled?: boolean;
+  themePreference?: 'system' | 'light' | 'dark'; // 'arabic' (RTL) | 'hawar' (LTR)
   dailyGoalMinutes: DailyGoalMinutes;
   fontScale: number; // 1.0 .. 1.3 for accessibility
   xp: number;

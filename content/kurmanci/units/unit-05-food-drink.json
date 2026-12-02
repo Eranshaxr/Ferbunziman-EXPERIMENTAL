@@ -2,7 +2,13 @@
   "id": "k-u5",
   "courseId": "kurmanci-a1",
   "order": 5,
-  "title": { "de": "Essen & Trinken", "en": "Food & Drink", "tr": "Yeme ve İçme" },
+  "title": {
+    "de": "Essen & Trinken",
+    "en": "Food & Drink",
+    "tr": "Yeme ve İçme",
+    "fa": "خوراک و نوشیدنی",
+    "fa_hawar": "Xorâk va nûşîdanî"
+  },
   "description": {
     "de": "Alltägliche Lebensmittel und Getränke erkennen, zuordnen und benennen.",
     "en": "Recognize, match, and name everyday foods and drinks.",
@@ -14,150 +20,498 @@
       "id": "k-u5-l1",
       "unitId": "k-u5",
       "order": 7,
-      "title": { "de": "Wasser, Brot & Tee", "en": "Water, Bread & Tea", "tr": "Su, Ekmek ve Çay" },
-      "subtitle": { "de": "av, nan, çay, qehwe, şîr, sêv", "en": "av, nan, çay, qehwe, şîr, sêv", "tr": "av, nan, çay, qehwe, şîr, sêv" },
+      "title": {
+        "de": "Wasser, Brot & Tee",
+        "en": "Water, Bread & Tea",
+        "tr": "Su, Ekmek ve Çay"
+      },
+      "subtitle": {
+        "de": "av, nan, çay, qehwe, şîr, sêv",
+        "en": "av, nan, çay, qehwe, şîr, sêv",
+        "tr": "av, nan, çay, qehwe, şîr, sêv"
+      },
       "xpReward": 30,
-      "vocabIds": ["k-av", "k-nan", "k-cay", "k-qehwe", "k-sir", "k-sev"],
+      "vocabIds": [
+        "k-av",
+        "k-nan",
+        "k-cay",
+        "k-qehwe",
+        "k-sir",
+        "k-sev"
+      ],
       "reviewStatus": "unverified",
       "exercises": [
         {
           "id": "k-u5-l1-e1",
           "type": "image_match",
-          "vocabIds": ["k-av"],
-          "promptText": { "hawar": "av" },
-          "instruction": { "de": "Welches Bild passt zu „av“?", "en": "Which image matches “av”?", "tr": "“av” kelimesine hangi resim uyuyor?" },
-          "explanation": { "de": "„av“ bedeutet „Wasser“.", "en": "“av” means “water”.", "tr": "“av” “su” demektir." },
+          "vocabIds": [
+            "k-av"
+          ],
+          "promptText": {
+            "hawar": "av"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu „av“?",
+            "en": "Which image matches “av”?",
+            "tr": "“av” kelimesine hangi resim uyuyor?"
+          },
+          "explanation": {
+            "de": "„av“ bedeutet „Wasser“.",
+            "en": "“av” means “water”.",
+            "tr": "“av” “su” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "water", "label": { "de": "Wasser", "en": "Water", "tr": "Su" } },
-            { "id": "c2", "illustrationKey": "bread", "label": { "de": "Brot", "en": "Bread", "tr": "Ekmek" } },
-            { "id": "c3", "illustrationKey": "tea", "label": { "de": "Tee", "en": "Tea", "tr": "Çay" } },
-            { "id": "c4", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } }
+            {
+              "id": "c1",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Wasser",
+                "en": "Water",
+                "tr": "Su"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "bread",
+              "label": {
+                "de": "Brot",
+                "en": "Bread",
+                "tr": "Ekmek"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Tee",
+                "en": "Tea",
+                "tr": "Çay"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "apple",
+              "label": {
+                "de": "Apfel",
+                "en": "Apple",
+                "tr": "Elma"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "k-u5-l1-e2",
           "type": "image_match",
-          "vocabIds": ["k-nan"],
-          "promptText": { "hawar": "nan" },
-          "instruction": { "de": "Welches Bild passt zu „nan“?", "en": "Which image matches “nan”?", "tr": "“nan” kelimesine hangi resim uyuyor?" },
-          "explanation": { "de": "„nan“ bedeutet „Brot“.", "en": "“nan” means “bread”.", "tr": "“nan” “ekmek” demektir." },
+          "vocabIds": [
+            "k-nan"
+          ],
+          "promptText": {
+            "hawar": "nan"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu „nan“?",
+            "en": "Which image matches “nan”?",
+            "tr": "“nan” kelimesine hangi resim uyuyor?"
+          },
+          "explanation": {
+            "de": "„nan“ bedeutet „Brot“.",
+            "en": "“nan” means “bread”.",
+            "tr": "“nan” “ekmek” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "milk", "label": { "de": "Milch", "en": "Milk", "tr": "Süt" } },
-            { "id": "c2", "illustrationKey": "bread", "label": { "de": "Brot", "en": "Bread", "tr": "Ekmek" } },
-            { "id": "c3", "illustrationKey": "coffee", "label": { "de": "Kaffee", "en": "Coffee", "tr": "Kahve" } },
-            { "id": "c4", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } }
+            {
+              "id": "c1",
+              "illustrationKey": "milk",
+              "label": {
+                "de": "Milch",
+                "en": "Milk",
+                "tr": "Süt"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "bread",
+              "label": {
+                "de": "Brot",
+                "en": "Bread",
+                "tr": "Ekmek"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "coffee",
+              "label": {
+                "de": "Kaffee",
+                "en": "Coffee",
+                "tr": "Kahve"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "apple",
+              "label": {
+                "de": "Apfel",
+                "en": "Apple",
+                "tr": "Elma"
+              }
+            }
           ],
           "correctChoiceId": "c2"
         },
         {
           "id": "k-u5-l1-e3",
           "type": "image_match",
-          "vocabIds": ["k-sev"],
-          "promptText": { "hawar": "sêv" },
-          "instruction": { "de": "Welches Bild passt zu „sêv“?", "en": "Which image matches “sêv”?", "tr": "“sêv” kelimesine hangi resim uyuyor?" },
-          "explanation": { "de": "„sêv“ bedeutet „Apfel“.", "en": "“sêv” means “apple”.", "tr": "“sêv” “elma” demektir." },
+          "vocabIds": [
+            "k-sev"
+          ],
+          "promptText": {
+            "hawar": "sêv"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu „sêv“?",
+            "en": "Which image matches “sêv”?",
+            "tr": "“sêv” kelimesine hangi resim uyuyor?"
+          },
+          "explanation": {
+            "de": "„sêv“ bedeutet „Apfel“.",
+            "en": "“sêv” means “apple”.",
+            "tr": "“sêv” “elma” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "tea", "label": { "de": "Tee", "en": "Tea", "tr": "Çay" } },
-            { "id": "c2", "illustrationKey": "water", "label": { "de": "Wasser", "en": "Water", "tr": "Su" } },
-            { "id": "c3", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } },
-            { "id": "c4", "illustrationKey": "bread", "label": { "de": "Brot", "en": "Bread", "tr": "Ekmek" } }
+            {
+              "id": "c1",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Tee",
+                "en": "Tea",
+                "tr": "Çay"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Wasser",
+                "en": "Water",
+                "tr": "Su"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "apple",
+              "label": {
+                "de": "Apfel",
+                "en": "Apple",
+                "tr": "Elma"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "bread",
+              "label": {
+                "de": "Brot",
+                "en": "Bread",
+                "tr": "Ekmek"
+              }
+            }
           ],
           "correctChoiceId": "c3"
         },
         {
           "id": "k-u5-l1-e4",
           "type": "pair_match",
-          "vocabIds": ["k-cay", "k-qehwe", "k-sir", "k-av"],
-          "instruction": { "de": "Verbinde die Getränke:", "en": "Match the drinks:", "tr": "İçecekleri eşleştir:" },
-          "explanation": { "de": "çay = Tee, qehwe = Kaffee, şîr = Milch, av = Wasser.", "en": "çay = tea, qehwe = coffee, şîr = milk, av = water.", "tr": "çay = çay, qehwe = kahve, şîr = süt, av = su." },
+          "vocabIds": [
+            "k-cay",
+            "k-qehwe",
+            "k-sir",
+            "k-av"
+          ],
+          "instruction": {
+            "de": "Verbinde die Getränke:",
+            "en": "Match the drinks:",
+            "tr": "İçecekleri eşleştir:"
+          },
+          "explanation": {
+            "de": "çay = Tee, qehwe = Kaffee, şîr = Milch, av = Wasser.",
+            "en": "çay = tea, qehwe = coffee, şîr = milk, av = water.",
+            "tr": "çay = çay, qehwe = kahve, şîr = süt, av = su."
+          },
           "reviewStatus": "unverified",
           "pairs": [
-            { "id": "p1", "kurdish": { "hawar": "çay" }, "translation": { "de": "Tee", "en": "tea", "tr": "çay" } },
-            { "id": "p2", "kurdish": { "hawar": "qehwe" }, "translation": { "de": "Kaffee", "en": "coffee", "tr": "kahve" } },
-            { "id": "p3", "kurdish": { "hawar": "şîr" }, "translation": { "de": "Milch", "en": "milk", "tr": "süt" } },
-            { "id": "p4", "kurdish": { "hawar": "av" }, "translation": { "de": "Wasser", "en": "water", "tr": "su" } }
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "çay"
+              },
+              "translation": {
+                "de": "Tee",
+                "en": "tea",
+                "tr": "çay",
+                "fa": "چای",
+                "fa_hawar": "çây"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "qehwe"
+              },
+              "translation": {
+                "de": "Kaffee",
+                "en": "coffee",
+                "tr": "kahve",
+                "fa": "قهوه",
+                "fa_hawar": "qahve"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "şîr"
+              },
+              "translation": {
+                "de": "Milch",
+                "en": "milk",
+                "tr": "süt",
+                "fa": "شیر",
+                "fa_hawar": "şîr"
+              }
+            },
+            {
+              "id": "p4",
+              "kurdish": {
+                "hawar": "av"
+              },
+              "translation": {
+                "de": "Wasser",
+                "en": "water",
+                "tr": "su",
+                "fa": "آب",
+                "fa_hawar": "âb"
+              }
+            }
           ]
         },
         {
           "id": "k-u5-l1-e5",
           "type": "listening",
-          "vocabIds": ["k-cay"],
-          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "çay", "ttsIsEmergencyFallback": true },
-          "transcript": { "hawar": "çay" },
-          "instruction": { "de": "Höre zu und wähle das Getränk:", "en": "Listen and choose the drink:", "tr": "Dinle ve içeceği seç:" },
-          "explanation": { "de": "„çay“ bedeutet „Tee“.", "en": "“çay” means “tea”.", "tr": "“çay” “çay” demektir." },
+          "vocabIds": [
+            "k-cay"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": null,
+            "ttsFallbackText": "çay",
+            "ttsIsEmergencyFallback": true
+          },
+          "transcript": {
+            "hawar": "çay"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das Getränk:",
+            "en": "Listen and choose the drink:",
+            "tr": "Dinle ve içeceği seç:"
+          },
+          "explanation": {
+            "de": "„çay“ bedeutet „Tee“.",
+            "en": "“çay” means “tea”.",
+            "tr": "“çay” “çay” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "text": { "hawar": "çay" } },
-            { "id": "c2", "text": { "hawar": "nan" } },
-            { "id": "c3", "text": { "hawar": "av" } }
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "çay"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "nan"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "av"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "k-u5-l1-e6",
           "type": "word_tiles",
-          "vocabIds": ["k-nan", "k-av"],
-          "promptText": { "de": "Brot und Wasser", "en": "Bread and water", "tr": "Ekmek ve su" },
+          "vocabIds": [
+            "k-nan",
+            "k-av"
+          ],
+          "promptText": {
+            "de": "Brot und Wasser",
+            "en": "Bread and water",
+            "tr": "Ekmek ve su"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Setze zusammen:", "en": "Assemble:", "tr": "Birleştir:" },
-          "explanation": { "de": "„nan û av“.", "en": "“nan û av”.", "tr": "“nan û av”." },
+          "instruction": {
+            "de": "Setze zusammen:",
+            "en": "Assemble:",
+            "tr": "Birleştir:",
+            "fa": "بسازید:",
+            "fa_hawar": "Besâzîd:"
+          },
+          "explanation": {
+            "de": "„nan û av“.",
+            "en": "“nan û av”.",
+            "tr": "“nan û av”."
+          },
           "reviewStatus": "unverified",
-          "correctTokens": { "hawar": ["nan", "û", "av"] },
-          "distractorTokens": { "hawar": ["çay", "sêv"] }
+          "correctTokens": {
+            "hawar": [
+              "nan",
+              "û",
+              "av"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "çay",
+              "sêv"
+            ]
+          }
         },
         {
           "id": "k-u5-l1-e7",
           "type": "free_text",
-          "vocabIds": ["k-av"],
-          "promptText": { "de": "Wasser", "en": "water", "tr": "su" },
+          "vocabIds": [
+            "k-av"
+          ],
+          "promptText": {
+            "de": "Wasser",
+            "en": "water",
+            "tr": "su",
+            "fa": "آب",
+            "fa_hawar": "âb"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Wasser“ auf Kurmanci:", "en": "Type “water” in Kurmanji:", "tr": "Kurmanci “su” yaz:" },
-          "explanation": { "de": "„av“.", "en": "“av”.", "tr": "“av”." },
+          "instruction": {
+            "de": "Schreibe „Wasser“ auf Kurmanci:",
+            "en": "Type “water” in Kurmanji:",
+            "tr": "Kurmanci “su” yaz:"
+          },
+          "explanation": {
+            "de": "„av“.",
+            "en": "“av”.",
+            "tr": "“av”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["av"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "av"
+            ]
+          }
         },
         {
           "id": "k-u5-l1-e8",
           "type": "free_text",
-          "vocabIds": ["k-nan"],
-          "promptText": { "de": "Brot", "en": "bread", "tr": "ekmek" },
+          "vocabIds": [
+            "k-nan"
+          ],
+          "promptText": {
+            "de": "Brot",
+            "en": "bread",
+            "tr": "ekmek",
+            "fa": "نان",
+            "fa_hawar": "nân"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Brot“ auf Kurmanci:", "en": "Type “bread” in Kurmanji:", "tr": "Kurmanci “ekmek” yaz:" },
-          "explanation": { "de": "„nan“.", "en": "“nan”.", "tr": "“nan”." },
+          "instruction": {
+            "de": "Schreibe „Brot“ auf Kurmanci:",
+            "en": "Type “bread” in Kurmanji:",
+            "tr": "Kurmanci “ekmek” yaz:"
+          },
+          "explanation": {
+            "de": "„nan“.",
+            "en": "“nan”.",
+            "tr": "“nan”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["nan"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "nan"
+            ]
+          }
         },
         {
           "id": "k-u5-l1-e9",
           "type": "free_text",
-          "vocabIds": ["k-sir"],
-          "promptText": { "de": "Milch", "en": "milk", "tr": "süt" },
+          "vocabIds": [
+            "k-sir"
+          ],
+          "promptText": {
+            "de": "Milch",
+            "en": "milk",
+            "tr": "süt",
+            "fa": "شیر",
+            "fa_hawar": "şîr"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Milch“ auf Kurmanci:", "en": "Type “milk” in Kurmanji:", "tr": "Kurmanci “süt” yaz:" },
-          "explanation": { "de": "Achte auf „ş“ und „î“ in „şîr“.", "en": "Watch “ş” and “î” in “şîr”.", "tr": "“şîr” içinde “ş” ve “î” harflerine dikkat et." },
+          "instruction": {
+            "de": "Schreibe „Milch“ auf Kurmanci:",
+            "en": "Type “milk” in Kurmanji:",
+            "tr": "Kurmanci “süt” yaz:"
+          },
+          "explanation": {
+            "de": "Achte auf „ş“ und „î“ in „şîr“.",
+            "en": "Watch “ş” and “î” in “şîr”.",
+            "tr": "“şîr” içinde “ş” ve “î” harflerine dikkat et."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["şîr"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "şîr"
+            ]
+          }
         },
         {
           "id": "k-u5-l1-e10",
           "type": "free_text",
-          "vocabIds": ["k-sev"],
-          "promptText": { "de": "Apfel", "en": "apple", "tr": "elma" },
+          "vocabIds": [
+            "k-sev"
+          ],
+          "promptText": {
+            "de": "Apfel",
+            "en": "apple",
+            "tr": "elma",
+            "fa": "سیب",
+            "fa_hawar": "sîb"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Apfel“ auf Kurmanci:", "en": "Type “apple” in Kurmanji:", "tr": "Kurmanci “elma” yaz:" },
-          "explanation": { "de": "Achte auf „ê“ in „sêv“.", "en": "Watch “ê” in “sêv”.", "tr": "“sêv” içindeki “ê” harfine dikkat et." },
+          "instruction": {
+            "de": "Schreibe „Apfel“ auf Kurmanci:",
+            "en": "Type “apple” in Kurmanji:",
+            "tr": "Kurmanci “elma” yaz:"
+          },
+          "explanation": {
+            "de": "Achte auf „ê“ in „sêv“.",
+            "en": "Watch “ê” in “sêv”.",
+            "tr": "“sêv” içindeki “ê” harfine dikkat et."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "hawar": ["sêv"] }
+          "acceptedAnswers": {
+            "hawar": [
+              "sêv"
+            ]
+          }
         }
       ]
     }

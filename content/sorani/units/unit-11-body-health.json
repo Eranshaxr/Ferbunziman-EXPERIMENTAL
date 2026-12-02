@@ -1,0 +1,1764 @@
+{
+  "id": "s-u11",
+  "courseId": "sorani-a1",
+  "order": 11,
+  "title": {
+    "de": "Körper & Gesundheit",
+    "en": "Body & Health",
+    "tr": "Vücut ve Sağlık",
+    "fa": "بدن و تندرستی",
+    "fa_hawar": "Badan va tandorostî"
+  },
+  "description": {
+    "de": "Körperteile benennen, Schmerzen beschreiben und beim Arzt sprechen.",
+    "en": "Name body parts, describe pain, and speak at the doctor.",
+    "tr": "Vücut bölümlerini adlandırma, ağrıyı ifade etme ve doktorda konuşma.",
+    "fa": "نام اعضای بدن، بیان درد و گفتگو نزد پزشک به سورانی.",
+    "fa_hawar": "Nâm-e a’zâ-ye badan, bayân-e dard va goftegû nazd-e pezeşk be Sorânî."
+  },
+  "icon": "heart",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Schmerzen ausdrücken",
+      "en": "Grammar: Expressing Pain",
+      "tr": "Dilbilgisi: Ağrı İfade Etme",
+      "fa": "نکته دستوری: بیان درد",
+      "fa_hawar": "Nokte-ye dastûrî: Bayân-e dard"
+    },
+    "summary": {
+      "de": "„سەرم دێشێ“ (Serim dêşê) heißt wörtlich „mein Kopf schmerzt“ (Körperteil + -im + دێشێ).",
+      "en": "“سەرم دێشێ” literally means “my head aches” (body part + “-im” = my + verb).",
+      "tr": "“سەرم دێشێ” kelimesi kelimesine “başım ağrıyor” demektir (isim + “-im” = benim + fiil).",
+      "fa": "«سەرم دێشێ» به معنی «سرم درد می‌کند» است؛ پسوند «-م» به معنی «مال من» است.",
+      "fa_hawar": "«Serim dêşê» be ma’nî-ye «saram dard mîkonad» ast; pasvand-e «-im» be ma’nî-ye «mâl-e man» ast."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u11-l1",
+      "unitId": "s-u11",
+      "order": 1,
+      "title": {
+        "de": "Körperteile",
+        "en": "Body parts",
+        "tr": "Vücut bölümleri",
+        "fa": "اعضای بدن",
+        "fa_hawar": "A’zâ-ye badan"
+      },
+      "subtitle": {
+        "de": "سەر، چاو، دەست، دڵ، ددان",
+        "en": "ser, çaw, dest, dil, didan",
+        "tr": "ser, çaw, dest, dil, didan",
+        "fa": "سەر، چاو، دەست، دڵ، ددان",
+        "fa_hawar": "ser, çaw, dest, dil, didan"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u11-l01-v1",
+        "s-u11-l01-v2",
+        "s-u11-l01-v3",
+        "s-u11-l01-v4",
+        "s-u11-l01-v5",
+        "s-u11-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u11-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u11-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "سەر",
+            "hawar": "ser"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„سەر“ (ser) bedeutet „Kopf“.",
+            "en": "“سەر” (ser) means “head”.",
+            "tr": "“سەر” (ser) “baş” demektir.",
+            "fa": "«سەر» به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Auge",
+                "en": "eye",
+                "tr": "göz",
+                "fa": "چشم",
+                "fa_hawar": "çaşm"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u11-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u11-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u11_l01_w02.mp3",
+            "ttsFallbackText": "çaw",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "چاو",
+            "hawar": "çaw"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„چاو“ (çaw) bedeutet „Auge“.",
+            "en": "“چاو” (çaw) means “eye”.",
+            "tr": "“چاو” (çaw) “göz” demektir.",
+            "fa": "«چاو» به معنی «چشم» است.",
+            "fa_hawar": "«çaw» be ma’nî-ye «çaşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "چاو",
+                "hawar": "çaw"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دەست",
+                "hawar": "dest"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دڵ",
+                "hawar": "dil"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u11-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u11-l01-v1",
+            "s-u11-l01-v2",
+            "s-u11-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„سەر“ (ser) bedeutet „Kopf“.",
+            "en": "“سەر” (ser) means “head”.",
+            "tr": "“سەر” (ser) “baş” demektir.",
+            "fa": "«سەر» به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "سەر",
+                "hawar": "ser"
+              },
+              "translation": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "چاو",
+                "hawar": "çaw"
+              },
+              "translation": {
+                "de": "Auge",
+                "en": "eye",
+                "tr": "göz",
+                "fa": "چشم",
+                "fa_hawar": "çaşm"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دەست",
+                "hawar": "dest"
+              },
+              "translation": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u11-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l01-v3"
+          ],
+          "promptText": {
+            "de": "Hand",
+            "en": "hand",
+            "tr": "el",
+            "fa": "دست",
+            "fa_hawar": "dast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دەست“ (dest) bedeutet „Hand“.",
+            "en": "“دەست” (dest) means “hand”.",
+            "tr": "“دەست” (dest) “el” demektir.",
+            "fa": "«دەست» به معنی «دست» است.",
+            "fa_hawar": "«dest» be ma’nî-ye «dast» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دەست"
+            ],
+            "hawar": [
+              "dest"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u11-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "دڵ",
+            "hawar": "dil"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„دڵ“ (dil) bedeutet „Herz“.",
+            "en": "“دڵ” (dil) means “heart”.",
+            "tr": "“دڵ” (dil) “kalp / gönül” demektir.",
+            "fa": "«دڵ» به معنی «دل» است.",
+            "fa_hawar": "«dil» be ma’nî-ye «del» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Zahn",
+                "en": "tooth",
+                "tr": "diş",
+                "fa": "دندان",
+                "fa_hawar": "dandân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Herz",
+                "en": "heart",
+                "tr": "kalp / gönül",
+                "fa": "دل",
+                "fa_hawar": "del"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u11-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u11-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u11_l01_w05.mp3",
+            "ttsFallbackText": "didan",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "ددان",
+            "hawar": "didan"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ددان“ (didan) bedeutet „Zahn“.",
+            "en": "“ددان” (didan) means “tooth”.",
+            "tr": "“ددان” (didan) “diş” demektir.",
+            "fa": "«ددان» به معنی «دندان» است.",
+            "fa_hawar": "«didan» be ma’nî-ye «dandân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دڵ",
+                "hawar": "dil"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زک",
+                "hawar": "zik"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "ددان",
+                "hawar": "didan"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u11-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u11-l01-v4",
+            "s-u11-l01-v5",
+            "s-u11-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ددان“ (didan) bedeutet „Zahn“.",
+            "en": "“ددان” (didan) means “tooth”.",
+            "tr": "“ددان” (didan) “diş” demektir.",
+            "fa": "«ددان» به معنی «دندان» است.",
+            "fa_hawar": "«didan» be ma’nî-ye «dandân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "دڵ",
+                "hawar": "dil"
+              },
+              "translation": {
+                "de": "Herz",
+                "en": "heart",
+                "tr": "kalp / gönül",
+                "fa": "دل",
+                "fa_hawar": "del"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "ددان",
+                "hawar": "didan"
+              },
+              "translation": {
+                "de": "Zahn",
+                "en": "tooth",
+                "tr": "diş",
+                "fa": "دندان",
+                "fa_hawar": "dandân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "زک",
+                "hawar": "zik"
+              },
+              "translation": {
+                "de": "Bauch",
+                "en": "stomach / belly",
+                "tr": "karın",
+                "fa": "شکم",
+                "fa_hawar": "şekam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u11-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u11-l01-v1"
+          ],
+          "promptText": {
+            "de": "Mein Kopf tut weh",
+            "en": "My head hurts",
+            "tr": "Başım ağrıyor",
+            "fa": "سرم درد می‌کند",
+            "fa_hawar": "Saram dard mîkonad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„سەرم دێشێ“ = Mein Kopf tut weh.",
+            "en": "“سەرم دێشێ” = My head hurts.",
+            "tr": "“سەرم دێشێ” = Başım ağrıyor.",
+            "fa": "«سەرم دێشێ» یعنی سرم درد می‌کند.",
+            "fa_hawar": "«Serim dêşê» ya’nî saram dard mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "سەرم",
+              "دێشێ"
+            ],
+            "hawar": [
+              "Serim",
+              "dêşê"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دەست",
+              "دڵ"
+            ],
+            "hawar": [
+              "dest",
+              "dil"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l01-v6"
+          ],
+          "promptText": {
+            "de": "Bauch",
+            "en": "stomach / belly",
+            "tr": "karın",
+            "fa": "شکم",
+            "fa_hawar": "şekam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زک“ (zik) bedeutet „Bauch“.",
+            "en": "“زک” (zik) means “stomach / belly”.",
+            "tr": "“زک” (zik) “karın” demektir.",
+            "fa": "«زک» به معنی «شکم» است.",
+            "fa_hawar": "«zik» be ma’nî-ye «şekam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زک"
+            ],
+            "hawar": [
+              "zik"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l01-v2"
+          ],
+          "promptText": {
+            "de": "Auge",
+            "en": "eye",
+            "tr": "göz",
+            "fa": "چشم",
+            "fa_hawar": "çaşm"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„چاو“ (çaw) bedeutet „Auge“.",
+            "en": "“چاو” (çaw) means “eye”.",
+            "tr": "“چاو” (çaw) “göz” demektir.",
+            "fa": "«چاو» به معنی «چشم» است.",
+            "fa_hawar": "«çaw» be ma’nî-ye «çaşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "چاو"
+            ],
+            "hawar": [
+              "çaw"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u11-l2",
+      "unitId": "s-u11",
+      "order": 2,
+      "title": {
+        "de": "Gesundheit & Arzt",
+        "en": "Health & Doctor",
+        "tr": "Sağlık ve Doktor",
+        "fa": "تندرستی و پزشک",
+        "fa_hawar": "Tandorostî va pezeşk"
+      },
+      "subtitle": {
+        "de": "نەخۆش، تەندروست، پزیشک، دەرمان",
+        "en": "nexweş, tendurist, pizişk, derman",
+        "tr": "nexweş, tendurist, pizişk, derman",
+        "fa": "نەخۆش، تەندروست، پزیشک، دەرمان",
+        "fa_hawar": "nexweş, tendurist, pizişk, derman"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u11-l02-v1",
+        "s-u11-l02-v2",
+        "s-u11-l02-v3",
+        "s-u11-l02-v4",
+        "s-u11-l02-v5",
+        "s-u11-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u11-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u11-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "نەخۆش",
+            "hawar": "nexweş"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„نەخۆش“ (nexweş) bedeutet „krank“.",
+            "en": "“نەخۆش” (nexweş) means “sick / ill”.",
+            "tr": "“نەخۆش” (nexweş) “hasta” demektir.",
+            "fa": "«نەخۆش» به معنی «بیمار» است.",
+            "fa_hawar": "«nexweş» be ma’nî-ye «bîmâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "gesund",
+                "en": "healthy",
+                "tr": "sağlıklı",
+                "fa": "تندرست",
+                "fa_hawar": "tandorost"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u11-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u11-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u11_l02_w02.mp3",
+            "ttsFallbackText": "tendurist",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "تەندروست",
+            "hawar": "tendurist"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„تەندروست“ (tendurist) bedeutet „gesund“.",
+            "en": "“تەندروست” (tendurist) means “healthy”.",
+            "tr": "“تەندروست” (tendurist) “sağlıklı” demektir.",
+            "fa": "«تەندروست» به معنی «تندرست» است.",
+            "fa_hawar": "«tendurist» be ma’nî-ye «tandorost» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "تەندروست",
+                "hawar": "tendurist"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "پزیشک",
+                "hawar": "pizişk"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دەرمان",
+                "hawar": "derman"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u11-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u11-l02-v1",
+            "s-u11-l02-v2",
+            "s-u11-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„نەخۆش“ (nexweş) bedeutet „krank“.",
+            "en": "“نەخۆش” (nexweş) means “sick / ill”.",
+            "tr": "“نەخۆش” (nexweş) “hasta” demektir.",
+            "fa": "«نەخۆش» به معنی «بیمار» است.",
+            "fa_hawar": "«nexweş» be ma’nî-ye «bîmâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "نەخۆش",
+                "hawar": "nexweş"
+              },
+              "translation": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "تەندروست",
+                "hawar": "tendurist"
+              },
+              "translation": {
+                "de": "gesund",
+                "en": "healthy",
+                "tr": "sağlıklı",
+                "fa": "تندرست",
+                "fa_hawar": "tandorost"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "پزیشک",
+                "hawar": "pizişk"
+              },
+              "translation": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u11-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l02-v3"
+          ],
+          "promptText": {
+            "de": "Arzt / Ärztin",
+            "en": "doctor",
+            "tr": "doktor",
+            "fa": "پزشک",
+            "fa_hawar": "pezeşk"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„پزیشک“ (pizişk) bedeutet „Arzt / Ärztin“.",
+            "en": "“پزیشک” (pizişk) means “doctor”.",
+            "tr": "“پزیشک” (pizişk) “doktor” demektir.",
+            "fa": "«پزیشک» به معنی «پزشک» است.",
+            "fa_hawar": "«pizişk» be ma’nî-ye «pezeşk» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "پزیشک"
+            ],
+            "hawar": [
+              "pizişk"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u11-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "دەرمان",
+            "hawar": "derman"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„دەرمان“ (derman) bedeutet „Medikament“.",
+            "en": "“دەرمان” (derman) means “medicine”.",
+            "tr": "“دەرمان” (derman) “ilaç” demektir.",
+            "fa": "«دەرمان» به معنی «دارو» است.",
+            "fa_hawar": "«derman» be ma’nî-ye «dârû» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Apotheke",
+                "en": "pharmacy",
+                "tr": "eczane",
+                "fa": "داروخانه",
+                "fa_hawar": "dârûxâne"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Medikament",
+                "en": "medicine",
+                "tr": "ilaç",
+                "fa": "دارو",
+                "fa_hawar": "dârû"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u11-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u11-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u11_l02_w05.mp3",
+            "ttsFallbackText": "dermanxane",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دەرمانخانە",
+            "hawar": "dermanxane"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دەرمانخانە“ (dermanxane) bedeutet „Apotheke“.",
+            "en": "“دەرمانخانە” (dermanxane) means “pharmacy”.",
+            "tr": "“دەرمانخانە” (dermanxane) “eczane” demektir.",
+            "fa": "«دەرمانخانە» به معنی «داروخانه» است.",
+            "fa_hawar": "«dermanxane» be ma’nî-ye «dârûxâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دەرمان",
+                "hawar": "derman"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "ئێش",
+                "hawar": "êş"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دەرمانخانە",
+                "hawar": "dermanxane"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u11-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u11-l02-v4",
+            "s-u11-l02-v5",
+            "s-u11-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„دەرمانخانە“ (dermanxane) bedeutet „Apotheke“.",
+            "en": "“دەرمانخانە” (dermanxane) means “pharmacy”.",
+            "tr": "“دەرمانخانە” (dermanxane) “eczane” demektir.",
+            "fa": "«دەرمانخانە» به معنی «داروخانه» است.",
+            "fa_hawar": "«dermanxane» be ma’nî-ye «dârûxâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "دەرمان",
+                "hawar": "derman"
+              },
+              "translation": {
+                "de": "Medikament",
+                "en": "medicine",
+                "tr": "ilaç",
+                "fa": "دارو",
+                "fa_hawar": "dârû"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دەرمانخانە",
+                "hawar": "dermanxane"
+              },
+              "translation": {
+                "de": "Apotheke",
+                "en": "pharmacy",
+                "tr": "eczane",
+                "fa": "داروخانه",
+                "fa_hawar": "dârûxâne"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "ئێش",
+                "hawar": "êş"
+              },
+              "translation": {
+                "de": "Schmerz",
+                "en": "pain",
+                "tr": "ağrı",
+                "fa": "درد",
+                "fa_hawar": "dard"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u11-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u11-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich bin krank",
+            "en": "I am sick",
+            "tr": "Hastayım",
+            "fa": "من بیمار هستم",
+            "fa_hawar": "Man bîmâr hastam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„من نەخۆشم“ = Ich bin krank.",
+            "en": "“من نەخۆشم” = I am sick.",
+            "tr": "“من نەخۆشم” = Hastayım.",
+            "fa": "«من نەخۆشم» یعنی من بیمار هستم.",
+            "fa_hawar": "«Min nexweşim» ya’nî man bîmâr hastam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "من",
+              "نەخۆشم"
+            ],
+            "hawar": [
+              "Min",
+              "nexweşim"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "تەندروست",
+              "دەرمان"
+            ],
+            "hawar": [
+              "tendurist",
+              "derman"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l02-v6"
+          ],
+          "promptText": {
+            "de": "Schmerz",
+            "en": "pain",
+            "tr": "ağrı",
+            "fa": "درد",
+            "fa_hawar": "dard"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ئێش“ (êş) bedeutet „Schmerz“.",
+            "en": "“ئێش” (êş) means “pain”.",
+            "tr": "“ئێش” (êş) “ağrı” demektir.",
+            "fa": "«ئێش» به معنی «درد» است.",
+            "fa_hawar": "«êş» be ma’nî-ye «dard» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "ئێش"
+            ],
+            "hawar": [
+              "êş"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l02-v2"
+          ],
+          "promptText": {
+            "de": "gesund",
+            "en": "healthy",
+            "tr": "sağlıklı",
+            "fa": "تندرست",
+            "fa_hawar": "tandorost"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„تەندروست“ (tendurist) bedeutet „gesund“.",
+            "en": "“تەندروست” (tendurist) means “healthy”.",
+            "tr": "“تەندروست” (tendurist) “sağlıklı” demektir.",
+            "fa": "«تەندروست» به معنی «تندرست» است.",
+            "fa_hawar": "«tendurist» be ma’nî-ye «tandorost» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "تەندروست"
+            ],
+            "hawar": [
+              "tendurist"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u11-l3",
+      "unitId": "s-u11",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u11-l01-v1",
+        "s-u11-l01-v3",
+        "s-u11-l01-v6",
+        "s-u11-l02-v1",
+        "s-u11-l02-v3",
+        "s-u11-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u11-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u11-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "سەر",
+            "hawar": "ser"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„سەر“ (ser) bedeutet „Kopf“.",
+            "en": "“سەر” (ser) means “head”.",
+            "tr": "“سەر” (ser) “baş” demektir.",
+            "fa": "«سەر» به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Bauch",
+                "en": "stomach / belly",
+                "tr": "karın",
+                "fa": "شکم",
+                "fa_hawar": "şekam"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u11-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u11-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u11_l01_w03.mp3",
+            "ttsFallbackText": "dest",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دەست",
+            "hawar": "dest"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دەست“ (dest) bedeutet „Hand“.",
+            "en": "“دەست” (dest) means “hand”.",
+            "tr": "“دەست” (dest) “el” demektir.",
+            "fa": "«دەست» به معنی «دست» است.",
+            "fa_hawar": "«dest» be ma’nî-ye «dast» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دەست",
+                "hawar": "dest"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زک",
+                "hawar": "zik"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "نەخۆش",
+                "hawar": "nexweş"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u11-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u11-l01-v1",
+            "s-u11-l01-v3",
+            "s-u11-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„سەر“ (ser) bedeutet „Kopf“.",
+            "en": "“سەر” (ser) means “head”.",
+            "tr": "“سەر” (ser) “baş” demektir.",
+            "fa": "«سەر» به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "سەر",
+                "hawar": "ser"
+              },
+              "translation": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دەست",
+                "hawar": "dest"
+              },
+              "translation": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "زک",
+                "hawar": "zik"
+              },
+              "translation": {
+                "de": "Bauch",
+                "en": "stomach / belly",
+                "tr": "karın",
+                "fa": "شکم",
+                "fa_hawar": "şekam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u11-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l01-v6"
+          ],
+          "promptText": {
+            "de": "Bauch",
+            "en": "stomach / belly",
+            "tr": "karın",
+            "fa": "شکم",
+            "fa_hawar": "şekam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زک“ (zik) bedeutet „Bauch“.",
+            "en": "“زک” (zik) means “stomach / belly”.",
+            "tr": "“زک” (zik) “karın” demektir.",
+            "fa": "«زک» به معنی «شکم» است.",
+            "fa_hawar": "«zik» be ma’nî-ye «şekam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زک"
+            ],
+            "hawar": [
+              "zik"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u11-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "نەخۆش",
+            "hawar": "nexweş"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„نەخۆش“ (nexweş) bedeutet „krank“.",
+            "en": "“نەخۆش” (nexweş) means “sick / ill”.",
+            "tr": "“نەخۆش” (nexweş) “hasta” demektir.",
+            "fa": "«نەخۆش» به معنی «بیمار» است.",
+            "fa_hawar": "«nexweş» be ma’nî-ye «bîmâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u11-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u11-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u11_l02_w03.mp3",
+            "ttsFallbackText": "pizişk",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "پزیشک",
+            "hawar": "pizişk"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„پزیشک“ (pizişk) bedeutet „Arzt / Ärztin“.",
+            "en": "“پزیشک” (pizişk) means “doctor”.",
+            "tr": "“پزیشک” (pizişk) “doktor” demektir.",
+            "fa": "«پزیشک» به معنی «پزشک» است.",
+            "fa_hawar": "«pizişk» be ma’nî-ye «pezeşk» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "نەخۆش",
+                "hawar": "nexweş"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دەرمانخانە",
+                "hawar": "dermanxane"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پزیشک",
+                "hawar": "pizişk"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u11-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u11-l02-v1",
+            "s-u11-l02-v3",
+            "s-u11-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„پزیشک“ (pizişk) bedeutet „Arzt / Ärztin“.",
+            "en": "“پزیشک” (pizişk) means “doctor”.",
+            "tr": "“پزیشک” (pizişk) “doktor” demektir.",
+            "fa": "«پزیشک» به معنی «پزشک» است.",
+            "fa_hawar": "«pizişk» be ma’nî-ye «pezeşk» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "نەخۆش",
+                "hawar": "nexweş"
+              },
+              "translation": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "پزیشک",
+                "hawar": "pizişk"
+              },
+              "translation": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دەرمانخانە",
+                "hawar": "dermanxane"
+              },
+              "translation": {
+                "de": "Apotheke",
+                "en": "pharmacy",
+                "tr": "eczane",
+                "fa": "داروخانه",
+                "fa_hawar": "dârûxâne"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u11-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u11-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich bin krank",
+            "en": "I am sick",
+            "tr": "Hastayım",
+            "fa": "من بیمار هستم",
+            "fa_hawar": "Man bîmâr hastam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„من نەخۆشم“ = Ich bin krank.",
+            "en": "“من نەخۆشم” = I am sick.",
+            "tr": "“من نەخۆشم” = Hastayım.",
+            "fa": "«من نەخۆشم» یعنی من بیمار هستم.",
+            "fa_hawar": "«Min nexweşim» ya’nî man bîmâr hastam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "من",
+              "نەخۆشم"
+            ],
+            "hawar": [
+              "Min",
+              "nexweşim"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "تەندروست",
+              "دەرمان"
+            ],
+            "hawar": [
+              "tendurist",
+              "derman"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l02-v5"
+          ],
+          "promptText": {
+            "de": "Apotheke",
+            "en": "pharmacy",
+            "tr": "eczane",
+            "fa": "داروخانه",
+            "fa_hawar": "dârûxâne"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دەرمانخانە“ (dermanxane) bedeutet „Apotheke“.",
+            "en": "“دەرمانخانە” (dermanxane) means “pharmacy”.",
+            "tr": "“دەرمانخانە” (dermanxane) “eczane” demektir.",
+            "fa": "«دەرمانخانە» به معنی «داروخانه» است.",
+            "fa_hawar": "«dermanxane» be ma’nî-ye «dârûxâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دەرمانخانە"
+            ],
+            "hawar": [
+              "dermanxane"
+            ]
+          }
+        },
+        {
+          "id": "s-u11-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u11-l01-v3"
+          ],
+          "promptText": {
+            "de": "Hand",
+            "en": "hand",
+            "tr": "el",
+            "fa": "دست",
+            "fa_hawar": "dast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دەست“ (dest) bedeutet „Hand“.",
+            "en": "“دەست” (dest) means “hand”.",
+            "tr": "“دەست” (dest) “el” demektir.",
+            "fa": "«دەست» به معنی «دست» است.",
+            "fa_hawar": "«dest» be ma’nî-ye «dast» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دەست"
+            ],
+            "hawar": [
+              "dest"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,11 +2,15 @@ import { describe, expect, it } from 'vitest';
 import {
   compareAnswerWithAccepted,
   getEffectiveScript,
+  getLocalizedText,
+  getSourceDirection,
   getTextDirection,
   isRtlScript,
+  isSourceRtl,
   joinWordTiles,
   normalizeAnswer,
   normalizeLatinText,
+  normalizePersianArabic,
   normalizeSoraniArabic,
   selectKurdishText,
 } from '../src/engine/unicode';
@@ -108,5 +112,16 @@ describe('Sorani Arabic-Persian Unicode normalization', () => {
     expect(normalizeAnswer(joined, { isKurdish: true, dialect: 'sorani', script: 'arabic' })).toBe(
       'سڵاو چۆنیت'
     );
+  });
+
+  it('normalizes Persian Arabic letters (ك/ي/ى -> ک/ی) and handles RTL/Hawar direction', () => {
+    expect(normalizePersianArabic('كتاب \u200c فارسی')).toBe('کتاب فارسی');
+    expect(isSourceRtl('fa', 'arabic')).toBe(true);
+    expect(getSourceDirection('fa', 'arabic')).toBe('rtl');
+    expect(isSourceRtl('fa', 'hawar')).toBe(false);
+    expect(getSourceDirection('fa', 'hawar')).toBe('ltr');
+    expect(
+      getLocalizedText({ de: 'Deutsch', en: 'English', tr: 'Türkçe', fa: 'فارسی' }, 'fa', 'hawar')
+    ).toBe('فارسی');
   });
 });

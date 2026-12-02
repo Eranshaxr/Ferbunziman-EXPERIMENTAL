@@ -23,6 +23,7 @@ export interface EvaluationContext {
   dialect: DialectId;
   soraniScript: ScriptType;
   sourceLanguage: SourceLanguage;
+  persianScript?: ScriptType;
 }
 
 export interface EvaluationResult {
@@ -98,7 +99,9 @@ export function evaluateExercise(
       return {
         isCorrect: submission.selectedChoiceId === exercise.correctChoiceId,
         almostMatchHint: 'none',
-        expectedAnswerDisplay: correctChoice ? correctChoice.label[ctx.sourceLanguage] : '',
+        expectedAnswerDisplay: correctChoice
+          ? (correctChoice.label[ctx.sourceLanguage] ?? correctChoice.label.en)
+          : '',
       };
     }
 
@@ -125,7 +128,12 @@ export function evaluateExercise(
       }
       const expectedTokens = exercise.answerIsKurdish
         ? getExpectedKurdishTokens(exercise.correctTokens, ctx.dialect, ctx.soraniScript)
-        : exercise.correctTokens.source?.[ctx.sourceLanguage] ?? [];
+        : ((ctx.sourceLanguage === 'fa' && ctx.persianScript === 'hawar'
+          ? (exercise.correctTokens.source as Record<string, string[]> | undefined)?.fa_hawar
+          : undefined) ??
+          exercise.correctTokens.source?.[ctx.sourceLanguage] ??
+          exercise.correctTokens.source?.en ??
+          []);
 
       const expectedJoined = joinWordTiles(expectedTokens);
       const userJoined = joinWordTiles(submission.tokens);
@@ -152,12 +160,19 @@ export function evaluateExercise(
       }
       const acceptedList = exercise.answerIsKurdish
         ? getExpectedKurdishStrings(exercise.acceptedAnswers, ctx.dialect, ctx.soraniScript)
-        : exercise.acceptedAnswers.source?.[ctx.sourceLanguage] ?? [];
+        : ((ctx.sourceLanguage === 'fa' && ctx.persianScript === 'hawar'
+          ? (exercise.acceptedAnswers.source as Record<string, string[]> | undefined)?.fa_hawar
+          : undefined) ??
+          exercise.acceptedAnswers.source?.[ctx.sourceLanguage] ??
+          exercise.acceptedAnswers.source?.en ??
+          []);
 
       const comparison = compareAnswerWithAccepted(submission.text, acceptedList, {
         isKurdish: exercise.answerIsKurdish,
         dialect: ctx.dialect,
         script: effectiveScript,
+        sourceLanguage: ctx.sourceLanguage,
+        persianScript: ctx.persianScript,
       });
 
       return {

@@ -1,0 +1,2376 @@
+{
+  "id": "k-u18",
+  "courseId": "kurmanci-a1",
+  "order": 18,
+  "chapter": "culture",
+  "title": {
+    "de": "Gastfreundschaft & Festessen",
+    "en": "Hospitality & Feast Food",
+    "tr": "Misafirperverlik ve Ziyafet",
+    "fa": "مهمان‌نوازی و خوراک جشن",
+    "fa_hawar": "Mehmânnavâzî va xorâk-e caşn"
+  },
+  "description": {
+    "de": "Gäste willkommen heißen, traditionelle Gerichte benennen und sich höflich bedanken.",
+    "en": "Welcome guests, name festive dishes, and thank your host politely.",
+    "tr": "Misafir ağırlama, geleneksel yemekler ve ev sahibine teşekkür ifadeleri.",
+    "fa": "خوشامدگویی به مهمان، خوراک‌های جشن و سپاسگزاری از میزبان به کرمانجی.",
+    "fa_hawar": "Xoşâmadgûyî be mehmân, xorâk-hâ-ye caşn va sepâs az mîzbân be Kormancî."
+  },
+  "icon": "tea",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Höfliche Dankesformeln",
+      "en": "Grammar: Courteous Host Phrases",
+      "tr": "Dilbilgisi: Nezaket İfadeleri",
+      "fa": "نکته دستوری: عبارات مهمان‌نوازی",
+      "fa_hawar": "Nokte-ye dastûrî: Ebârât-e mehmânnavâzî"
+    },
+    "summary": {
+      "de": "„Destê te xweş be“ (wörtlich: deine Hand möge wohl sein) dankt dem Koch/Gastgeber (Plural: „Destên we xweş bin“). „Noşî can be!“ wünscht „Guten Appetit!“",
+      "en": "“Destê te xweş be” thanks the cook/host; “Noşî can be!” means “Enjoy your meal!”",
+      "tr": "“Destê te xweş be” “Eline sağlık”, “Noşî can be” “Afiyet olsun” demektir.",
+      "fa": "برای قدردانی از میزبان و گفتن نوش جان در هنگام غذا کاربرد دارند.",
+      "fa_hawar": "«Destê te xweş be» ya’nî «dastat dard nakonad» va «Noşî can be» ya’nî «nûş-e cân»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "cultureCard": {
+    "title": {
+      "de": "Wusstest du? Tee & „Destê te xweş be“",
+      "en": "Did you know? Tea & Gratitude",
+      "tr": "Biliyor muydunuz? Çay ve İkram",
+      "fa": "آیا می‌دانستید؟ چای و مهمان‌نوازی",
+      "fa_hawar": "Âyâ mîdânestîd? Çây va mehmânnavâzî"
+    },
+    "body": {
+      "de": "Gastfreundschaft spielt in vielen kurdischen Gemeinschaften eine zentrale Rolle: Gästen wird oft zuerst frisch aufgebrühter Tee angeboten, und beim gemeinsamen Essen auf der „Sifre“ (Tafel) dankt man mit „Destê te xweş be“.",
+      "en": "Hospitality is warmly valued across many Kurdish communities: freshly brewed tea is often served first, and sharing dishes around the “sifre” ends with thanking the host (“Destê te xweş be”).",
+      "tr": "Birçok Kürt topluluğunda misafirperverlik çok değerlidir: misafire önce taze çay ikram edilir ve sofranın ardından “Destê te xweş be” denir.",
+      "fa": "مهمان‌نوازی در بسیاری از خانواده‌های کرد جایگاه ویژه‌ای دارد؛ معمولاً نخست چای تازه تعارف می‌شود و پس از صرف غذا روی سفره، از میزبان صمیمانه سپاسگزاری می‌کنند.",
+      "fa_hawar": "Mehmânnavâzî dar besyârî az xânevâde-hâ-ye kord câygâh-e vîje dârad; noxost çây ta’ârof mîşavad va pas az qazâ bâ «destê te xweş be» az mîzbân sepâs mîkonand."
+    },
+    "reviewStatus": "unverified",
+    "factCheckNote": "Quelle prüfen – allgemeine Gastfreundschaftsformeln"
+  },
+  "lessons": [
+    {
+      "id": "k-u18-l1",
+      "unitId": "k-u18",
+      "order": 1,
+      "title": {
+        "de": "Gastgeber & Empfang",
+        "en": "Host & Welcome",
+        "tr": "Ev Sahibi ve Karşılama",
+        "fa": "میزبان و پذیرایی",
+        "fa_hawar": "Mîzbân va pazîrâyî"
+      },
+      "subtitle": {
+        "de": "mêvan, mazûvan, sifre, bi xêr hatin",
+        "en": "mêvan, mazûvan, sifre, bi xêr hatin",
+        "tr": "mêvan, mazûvan, sifre, bi xêr hatin",
+        "fa": "مهمان، میزبان، سفره، خوش آمدید",
+        "fa_hawar": "mêvan, mazûvan, sifre, bi xêr hatin"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u18-l01-v1",
+        "k-u18-l01-v2",
+        "k-u18-l01-v3",
+        "k-u18-l01-v4",
+        "k-u18-l01-v5",
+        "k-u18-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u18-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "mêvan"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Gastgeber/in",
+                "en": "host",
+                "tr": "ev sahibi",
+                "fa": "میزبان",
+                "fa_hawar": "mîzbân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Esstisch / Tafel",
+                "en": "dining spread / table",
+                "tr": "sofra",
+                "fa": "سفره",
+                "fa_hawar": "sofre"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l1-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "mêvan"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "bread",
+              "label": {
+                "de": "Gastgeber/in",
+                "en": "host",
+                "tr": "ev sahibi",
+                "fa": "میزبان",
+                "fa_hawar": "mîzbân"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Esstisch / Tafel",
+                "en": "dining spread / table",
+                "tr": "sofra",
+                "fa": "سفره",
+                "fa_hawar": "sofre"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l1-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l01_w02.mp3",
+            "ttsFallbackText": "mazûvan",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Also xwediyê malê"
+          },
+          "transcript": {
+            "hawar": "mazûvan"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„mazûvan“ bedeutet „Gastgeber/in“.",
+            "en": "“mazûvan” means “host”.",
+            "tr": "“mazûvan” “ev sahibi” demektir.",
+            "fa": "این واژه به معنی «میزبان» است.",
+            "fa_hawar": "«mazûvan» be ma’nî-ye «mîzbân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "mazûvan"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "sifre"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "bi xêr hatin"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l1-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l01-v1",
+            "k-u18-l01-v2",
+            "k-u18-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mêvan"
+              },
+              "translation": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "mazûvan"
+              },
+              "translation": {
+                "de": "Gastgeber/in",
+                "en": "host",
+                "tr": "ev sahibi",
+                "fa": "میزبان",
+                "fa_hawar": "mîzbân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "sifre"
+              },
+              "translation": {
+                "de": "Esstisch / Tafel",
+                "en": "dining spread / table",
+                "tr": "sofra",
+                "fa": "سفره",
+                "fa_hawar": "sofre"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l1-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l01-v3"
+          ],
+          "promptText": {
+            "de": "Esstisch / Tafel",
+            "en": "dining spread / table",
+            "tr": "sofra",
+            "fa": "سفره",
+            "fa_hawar": "sofre"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sifre“ bedeutet „Esstisch / Tafel“.",
+            "en": "“sifre” means “dining spread / table”.",
+            "tr": "“sifre” “sofra” demektir.",
+            "fa": "این واژه به معنی «سفره» است.",
+            "fa_hawar": "«sifre» be ma’nî-ye «sofre» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sifre",
+              "sofre",
+              "xwan"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l1-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "bi xêr hatin"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„bi xêr hatin“ bedeutet „Herzlich willkommen (Plural)!“.",
+            "en": "“bi xêr hatin” means “Welcome (plural)!”.",
+            "tr": "“bi xêr hatin” “Hoş geldiniz!” demektir.",
+            "fa": "این واژه به معنی «خوش آمدید!» است.",
+            "fa_hawar": "«bi xêr hatin» be ma’nî-ye «Xoş âmadîd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Nehmt Platz! / Setzt euch!",
+                "en": "Please sit down!",
+                "tr": "Buyurun oturun!",
+                "fa": "بفرمایید بنشینید!",
+                "fa_hawar": "Befarmâyîd beneşînîd!"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Herzlich willkommen (Plural)!",
+                "en": "Welcome (plural)!",
+                "tr": "Hoş geldiniz!",
+                "fa": "خوش آمدید!",
+                "fa_hawar": "Xoş âmadîd!"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u18-l1-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l01_w05.mp3",
+            "ttsFallbackText": "kerem bikin rûnin",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "kerem bikin rûnin"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„kerem bikin rûnin“ bedeutet „Nehmt Platz! / Setzt euch!“.",
+            "en": "“kerem bikin rûnin” means “Please sit down!”.",
+            "tr": "“kerem bikin rûnin” “Buyurun oturun!” demektir.",
+            "fa": "این واژه به معنی «بفرمایید بنشینید!» است.",
+            "fa_hawar": "«kerem bikin rûnin» be ma’nî-ye «Befarmâyîd beneşînîd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "bi xêr hatin"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "vexwendin"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "kerem bikin rûnin"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u18-l1-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l01-v4",
+            "k-u18-l01-v5",
+            "k-u18-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„kerem bikin rûnin“ bedeutet „Nehmt Platz! / Setzt euch!“.",
+            "en": "“kerem bikin rûnin” means “Please sit down!”.",
+            "tr": "“kerem bikin rûnin” “Buyurun oturun!” demektir.",
+            "fa": "این واژه به معنی «بفرمایید بنشینید!» است.",
+            "fa_hawar": "«kerem bikin rûnin» be ma’nî-ye «Befarmâyîd beneşînîd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "bi xêr hatin"
+              },
+              "translation": {
+                "de": "Herzlich willkommen (Plural)!",
+                "en": "Welcome (plural)!",
+                "tr": "Hoş geldiniz!",
+                "fa": "خوش آمدید!",
+                "fa_hawar": "Xoş âmadîd!"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "kerem bikin rûnin"
+              },
+              "translation": {
+                "de": "Nehmt Platz! / Setzt euch!",
+                "en": "Please sit down!",
+                "tr": "Buyurun oturun!",
+                "fa": "بفرمایید بنشینید!",
+                "fa_hawar": "Befarmâyîd beneşînîd!"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "vexwendin"
+              },
+              "translation": {
+                "de": "Einladung",
+                "en": "invitation",
+                "tr": "davet",
+                "fa": "دعوت",
+                "fa_hawar": "da’vat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l1-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "de": "Herzlich willkommen, liebe Gäste!",
+            "en": "Welcome, dear guests!",
+            "tr": "Hoş geldiniz, misafirler!",
+            "fa": "مهمان‌ها خوش آمدید!",
+            "fa_hawar": "Mehmân-hâ xoş âmadîd!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Mêvan bi xêr hatin!“ = Willkommen, liebe Gäste!",
+            "en": "“Mêvan bi xêr hatin!” = Welcome, guests!",
+            "tr": "“Mêvan bi xêr hatin!” = Hoş geldiniz misafirler!",
+            "fa": "یعنی مهمان‌ها خوش آمدید!",
+            "fa_hawar": "«Mêvan bi xêr hatin!» ya’nî mehmân-hâ xoş âmadîd!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Mêvan",
+              "bi xêr",
+              "hatin"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "sifre",
+              "sibê"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l01-v6"
+          ],
+          "promptText": {
+            "de": "Einladung",
+            "en": "invitation",
+            "tr": "davet",
+            "fa": "دعوت",
+            "fa_hawar": "da’vat"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„vexwendin“ bedeutet „Einladung“.",
+            "en": "“vexwendin” means “invitation”.",
+            "tr": "“vexwendin” “davet” demektir.",
+            "fa": "این واژه به معنی «دعوت» است.",
+            "fa_hawar": "«vexwendin» be ma’nî-ye «da’vat» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "vexwendin",
+              "dawet"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u18-l2",
+      "unitId": "k-u18",
+      "order": 2,
+      "title": {
+        "de": "Festgerichte & Dank",
+        "en": "Feast Food & Thanks",
+        "tr": "Yemekler ve Teşekkür",
+        "fa": "خوراک‌ها و سپاس",
+        "fa_hawar": "Xorâk-hâ va sepâs"
+      },
+      "subtitle": {
+        "de": "birinc, dolme, şîrînî, destê te xweş be",
+        "en": "birinc, dolme, şîrînî, destê te xweş be",
+        "tr": "birinc, dolme, şîrînî, destê te xweş be",
+        "fa": "برنج، دلمه، شیرینی، دستت درد نکند",
+        "fa_hawar": "birinc, dolme, şîrînî, destê te xweş be"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u18-l02-v1",
+        "k-u18-l02-v2",
+        "k-u18-l02-v3",
+        "k-u18-l02-v4",
+        "k-u18-l02-v5",
+        "k-u18-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u18-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "birinc"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„birinc“ bedeutet „Reis“.",
+            "en": "“birinc” means “rice”.",
+            "tr": "“birinc” “pilav / pirinç” demektir.",
+            "fa": "این واژه به معنی «برنج» است.",
+            "fa_hawar": "«birinc» be ma’nî-ye «berenc» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Dolma (gefülltes Gemüse)",
+                "en": "dolma (stuffed vegetables)",
+                "tr": "dolma",
+                "fa": "دلمه",
+                "fa_hawar": "dolme"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Suppe",
+                "en": "soup",
+                "tr": "çorba",
+                "fa": "آش / سوپ",
+                "fa_hawar": "âş / sûp"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l2-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "birinc"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„birinc“ bedeutet „Reis“.",
+            "en": "“birinc” means “rice”.",
+            "tr": "“birinc” “pilav / pirinç” demektir.",
+            "fa": "این واژه به معنی «برنج» است.",
+            "fa_hawar": "«birinc» be ma’nî-ye «berenc» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "bread",
+              "label": {
+                "de": "Dolma (gefülltes Gemüse)",
+                "en": "dolma (stuffed vegetables)",
+                "tr": "dolma",
+                "fa": "دلمه",
+                "fa_hawar": "dolme"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Suppe",
+                "en": "soup",
+                "tr": "çorba",
+                "fa": "آش / سوپ",
+                "fa_hawar": "âş / sûp"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l2-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l02_w02.mp3",
+            "ttsFallbackText": "dolme",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Also aprax"
+          },
+          "transcript": {
+            "hawar": "dolme"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„dolme“ bedeutet „Dolma (gefülltes Gemüse)“.",
+            "en": "“dolme” means “dolma (stuffed vegetables)”.",
+            "tr": "“dolme” “dolma” demektir.",
+            "fa": "این واژه به معنی «دلمه» است.",
+            "fa_hawar": "«dolme» be ma’nî-ye «dolme» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dolme"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "şorbe"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "şîrînî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l2-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l02-v1",
+            "k-u18-l02-v2",
+            "k-u18-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„birinc“ bedeutet „Reis“.",
+            "en": "“birinc” means “rice”.",
+            "tr": "“birinc” “pilav / pirinç” demektir.",
+            "fa": "این واژه به معنی «برنج» است.",
+            "fa_hawar": "«birinc» be ma’nî-ye «berenc» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "birinc"
+              },
+              "translation": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "dolme"
+              },
+              "translation": {
+                "de": "Dolma (gefülltes Gemüse)",
+                "en": "dolma (stuffed vegetables)",
+                "tr": "dolma",
+                "fa": "دلمه",
+                "fa_hawar": "dolme"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "şorbe"
+              },
+              "translation": {
+                "de": "Suppe",
+                "en": "soup",
+                "tr": "çorba",
+                "fa": "آش / سوپ",
+                "fa_hawar": "âş / sûp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l2-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l02-v3"
+          ],
+          "promptText": {
+            "de": "Suppe",
+            "en": "soup",
+            "tr": "çorba",
+            "fa": "آش / سوپ",
+            "fa_hawar": "âş / sûp"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„şorbe“ bedeutet „Suppe“.",
+            "en": "“şorbe” means “soup”.",
+            "tr": "“şorbe” “çorba” demektir.",
+            "fa": "این واژه به معنی «آش / سوپ» است.",
+            "fa_hawar": "«şorbe» be ma’nî-ye «âş / sûp» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "şorbe"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l2-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "şîrînî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„şîrînî“ bedeutet „Süßigkeit / Gebäck“.",
+            "en": "“şîrînî” means “sweets / dessert”.",
+            "tr": "“şîrînî” “tatlı” demektir.",
+            "fa": "این واژه به معنی «شیرینی» است.",
+            "fa_hawar": "«şîrînî» be ma’nî-ye «şîrînî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Guten Appetit!",
+                "en": "Enjoy your meal!",
+                "tr": "Afiyet olsun!",
+                "fa": "نوش جان!",
+                "fa_hawar": "Nûş-e cân!"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Süßigkeit / Gebäck",
+                "en": "sweets / dessert",
+                "tr": "tatlı",
+                "fa": "شیرینی",
+                "fa_hawar": "şîrînî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u18-l2-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l02_w05.mp3",
+            "ttsFallbackText": "noşî can be",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "noşî can be"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„noşî can be“ bedeutet „Guten Appetit!“.",
+            "en": "“noşî can be” means “Enjoy your meal!”.",
+            "tr": "“noşî can be” “Afiyet olsun!” demektir.",
+            "fa": "این واژه به معنی «نوش جان!» است.",
+            "fa_hawar": "«noşî can be» be ma’nî-ye «Nûş-e cân!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "şîrînî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "destê te xweş be"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "noşî can be"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u18-l2-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l02-v4",
+            "k-u18-l02-v5",
+            "k-u18-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„noşî can be“ bedeutet „Guten Appetit!“.",
+            "en": "“noşî can be” means “Enjoy your meal!”.",
+            "tr": "“noşî can be” “Afiyet olsun!” demektir.",
+            "fa": "این واژه به معنی «نوش جان!» است.",
+            "fa_hawar": "«noşî can be» be ma’nî-ye «Nûş-e cân!» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "şîrînî"
+              },
+              "translation": {
+                "de": "Süßigkeit / Gebäck",
+                "en": "sweets / dessert",
+                "tr": "tatlı",
+                "fa": "شیرینی",
+                "fa_hawar": "şîrînî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "noşî can be"
+              },
+              "translation": {
+                "de": "Guten Appetit!",
+                "en": "Enjoy your meal!",
+                "tr": "Afiyet olsun!",
+                "fa": "نوش جان!",
+                "fa_hawar": "Nûş-e cân!"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "destê te xweş be"
+              },
+              "translation": {
+                "de": "Danke für das Essen / die Mühe!",
+                "en": "Thank you (bless your hands)!",
+                "tr": "Ellerine sağlık!",
+                "fa": "دستت درد نکند!",
+                "fa_hawar": "Dastat dard nakonad!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l2-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "de": "Danke für das gute Essen!",
+            "en": "Thank you for the meal!",
+            "tr": "Ellerine sağlık!",
+            "fa": "دستت درد نکند!",
+            "fa_hawar": "Dastat dard nakonad!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Destê te xweş be!“ = Vielen Dank für deine Mühe / das Essen!",
+            "en": "“Destê te xweş be!” = Thank you for your effort / the meal!",
+            "tr": "“Destê te xweş be!” = Ellerine sağlık!",
+            "fa": "یعنی دستت درد نکند!",
+            "fa_hawar": "«Destê te xweş be!» ya’nî dastat dard nakonad!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Destê",
+              "te",
+              "xweş be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "şorbe",
+              "kevn"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l02-v6"
+          ],
+          "promptText": {
+            "de": "Danke für das Essen / die Mühe!",
+            "en": "Thank you (bless your hands)!",
+            "tr": "Ellerine sağlık!",
+            "fa": "دستت درد نکند!",
+            "fa_hawar": "Dastat dard nakonad!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„destê te xweş be“ bedeutet „Danke für das Essen / die Mühe!“.",
+            "en": "“destê te xweş be” means “Thank you (bless your hands)!”.",
+            "tr": "“destê te xweş be” “Ellerine sağlık!” demektir.",
+            "fa": "این واژه به معنی «دستت درد نکند!» است.",
+            "fa_hawar": "«destê te xweş be» be ma’nî-ye «Dastat dard nakonad!» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "destê te xweş be",
+              "destê te xweş",
+              "destên we xweş bin"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u18-l3",
+      "unitId": "k-u18",
+      "order": 3,
+      "title": {
+        "de": "Kultur-Lektion: Zu Besuch",
+        "en": "Culture Reading: Visiting",
+        "tr": "Kültür Dersi: Misafirlik",
+        "fa": "درس فرهنگ: مهمانی",
+        "fa_hawar": "Dars-e farhang: Mehmânî"
+      },
+      "subtitle": {
+        "de": "Nivîsa kurt û pirs",
+        "en": "Short reading & questions",
+        "tr": "Kısa metin ve sorular",
+        "fa": "متن کوتاه و پرسش‌ها",
+        "fa_hawar": "Matn-e kûtâh va porseş-hâ"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u18-l01-v1",
+        "k-u18-l01-v2",
+        "k-u18-l01-v3",
+        "k-u18-l02-v1",
+        "k-u18-l02-v2",
+        "k-u18-l02-v3"
+      ],
+      "reviewStatus": "unverified",
+      "readingText": {
+        "title": {
+          "de": "Einladung zum Abendessen",
+          "en": "Dinner Invitation",
+          "tr": "Akşam Yemeği Daveti",
+          "fa": "مهمانی شام",
+          "fa_hawar": "Mehmânî-ye şâm"
+        },
+        "lines": [
+          {
+            "text": {
+              "hawar": "Êvarê mêvan tê mala me."
+            },
+            "translation": {
+              "de": "Am Abend kommt Besuch zu uns nach Hause.",
+              "en": "In the evening a guest visits our home.",
+              "tr": "Akşam evimize misafir geliyor.",
+              "fa": "عصر مهمان به خانه ما می‌آید.",
+              "fa_hawar": "Asr mehmân be xâne-ye mâ mîâyad."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Mazûvan dibêje: Bi xêr hatin, kerem bikin rûnin!"
+            },
+            "translation": {
+              "de": "Der Gastgeber sagt: Herzlich willkommen, nehmt Platz!",
+              "en": "The host says: Welcome, please have a seat!",
+              "tr": "Ev sahibi der: Hoş geldiniz, buyurun oturun!",
+              "fa": "میزبان می‌گوید: خوش آمدید، بفرمایید بنشینید!",
+              "fa_hawar": "Mîzbân mîgûyad: Xoş âmadîd, beneşînîd!"
+            }
+          },
+          {
+            "text": {
+              "hawar": "Çay, birinc û dolme li ser sifreyê ne."
+            },
+            "translation": {
+              "de": "Tee, Reis und Dolma stehen auf der Tafel.",
+              "en": "Tea, rice, and dolma are on the table.",
+              "tr": "Sofrada çay, pilav ve dolma vardır.",
+              "fa": "چای، برنج و دلمه روی سفره هستند.",
+              "fa_hawar": "Çây, berenc va dolme rû-ye sofre hastand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Mêvan dibêje: Destê te xweş be, gelek xweş bû."
+            },
+            "translation": {
+              "de": "Der Gast sagt: Vielen Dank, es war sehr lecker!",
+              "en": "The guest says: Thank you, it was delicious!",
+              "tr": "Misafir der: Ellerine sağlık, çok güzeldi!",
+              "fa": "مهمان می‌گوید: دستت درد نکند، بسیار خوشمزه بود.",
+              "fa_hawar": "Mehmân mîgûyad: Dastat dard nakonad, besyâr xoşmaze bûd."
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "k-u18-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "de": "Welche Gerichte stehen im Text auf der Tafel?",
+            "en": "Which dishes are on the spread in the text?",
+            "tr": "Metinde sofrada neler vardır?",
+            "fa": "در متن چه خوراک‌هایی روی سفره است؟",
+            "fa_hawar": "Dar matn çe xorâk-hâyî rû-ye sofre ast?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Im Text steht: „Çay, birinc û dolme li ser sifreyê ne“.",
+            "en": "The text says tea, rice, and dolma are served.",
+            "tr": "Metinde çay, pilav ve dolma olduğu belirtilir.",
+            "fa": "در متن آمده چای، برنج و دلمه روی سفره هستند.",
+            "fa_hawar": "Dar matn âmade çây, berenc va dolme rû-ye sofre hastand."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Tee, Reis und Dolma",
+                "en": "Tea, rice, and dolma",
+                "tr": "Çay, pilav ve dolma",
+                "fa": "چای، برنج و دلمه",
+                "fa_hawar": "Çây, berenc va dolme"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Nur kalte Milch",
+                "en": "Only cold milk",
+                "tr": "Sadece soğuk süt",
+                "fa": "فقط شیر سرد",
+                "fa_hawar": "Faqat şîr-e sard"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l3-e2",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wie bedankt sich der Gast am Ende?",
+            "en": "How does the guest say thank you at the end?",
+            "tr": "Misafir sonda nasıl teşekkür eder?",
+            "fa": "مهمان در پایان چگونه سپاسگزاری می‌کند؟",
+            "fa_hawar": "Mehmân dar pâyân çegûne sepâs mîkonad?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Der Gast sagt: „Destê te xweş be!“",
+            "en": "The guest says “Destê te xweş be!”",
+            "tr": "Misafir “Ellerine sağlık” der.",
+            "fa": "مهمان می‌گوید «دستت درد نکند».",
+            "fa_hawar": "Mehmân mîgûyad «Dastat dard nakonad»."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Auf Wiedersehen",
+                "en": "See you tomorrow",
+                "tr": "Yarın görüşürüz",
+                "fa": "تا فردا",
+                "fa_hawar": "Tâ fardâ"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Danke für die Mühe / das Essen!",
+                "en": "Thank you (Destê te xweş be)!",
+                "tr": "Ellerine sağlık!",
+                "fa": "دستت درد نکند!",
+                "fa_hawar": "Dastat dard nakonad!"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u18-l3-e3",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "de": "Herzlich willkommen, liebe Gäste!",
+            "en": "Welcome, dear guests!",
+            "tr": "Hoş geldiniz, misafirler!",
+            "fa": "مهمان‌ها خوش آمدید!",
+            "fa_hawar": "Mehmân-hâ xoş âmadîd!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Mêvan bi xêr hatin!“ = Willkommen, liebe Gäste!",
+            "en": "“Mêvan bi xêr hatin!” = Welcome, guests!",
+            "tr": "“Mêvan bi xêr hatin!” = Hoş geldiniz misafirler!",
+            "fa": "یعنی مهمان‌ها خوش آمدید!",
+            "fa_hawar": "«Mêvan bi xêr hatin!» ya’nî mehmân-hâ xoş âmadîd!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Mêvan",
+              "bi xêr",
+              "hatin"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "sifre",
+              "sibê"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l3-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l01-v1",
+            "k-u18-l01-v2",
+            "k-u18-l02-v1"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mêvan"
+              },
+              "translation": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "mazûvan"
+              },
+              "translation": {
+                "de": "Gastgeber/in",
+                "en": "host",
+                "tr": "ev sahibi",
+                "fa": "میزبان",
+                "fa_hawar": "mîzbân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "birinc"
+              },
+              "translation": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l3-e5",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l02_w02.mp3",
+            "ttsFallbackText": "dolme",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Also aprax"
+          },
+          "transcript": {
+            "hawar": "dolme"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„dolme“ bedeutet „Dolma (gefülltes Gemüse)“.",
+            "en": "“dolme” means “dolma (stuffed vegetables)”.",
+            "tr": "“dolme” “dolma” demektir.",
+            "fa": "این واژه به معنی «دلمه» است.",
+            "fa_hawar": "«dolme» be ma’nî-ye «dolme» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dolme"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "sifre"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "şorbe"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l3-e6",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l01-v2"
+          ],
+          "promptText": {
+            "de": "Gastgeber/in",
+            "en": "host",
+            "tr": "ev sahibi",
+            "fa": "میزبان",
+            "fa_hawar": "mîzbân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„mazûvan“ bedeutet „Gastgeber/in“.",
+            "en": "“mazûvan” means “host”.",
+            "tr": "“mazûvan” “ev sahibi” demektir.",
+            "fa": "این واژه به معنی «میزبان» است.",
+            "fa_hawar": "«mazûvan» be ma’nî-ye «mîzbân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "mazûvan",
+              "xwediyê malê"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l3-e7",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "de": "Guten Appetit!",
+            "en": "Enjoy your meal!",
+            "tr": "Afiyet olsun!",
+            "fa": "نوش جان!",
+            "fa_hawar": "Nûş-e cân!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Noşî can be!“ = Guten Appetit!",
+            "en": "“Noşî can be!” = Enjoy your meal!",
+            "tr": "“Noşî can be!” = Afiyet olsun!",
+            "fa": "یعنی نوش جان!",
+            "fa_hawar": "«Noşî can be!» ya’nî nûş-e cân!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Noşî",
+              "can",
+              "be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "berf",
+              "îro"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l3-e8",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l01-v3"
+          ],
+          "promptText": {
+            "hawar": "sifre"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„sifre“ bedeutet „Esstisch / Tafel“.",
+            "en": "“sifre” means “dining spread / table”.",
+            "tr": "“sifre” “sofra” demektir.",
+            "fa": "این واژه به معنی «سفره» است.",
+            "fa_hawar": "«sifre» be ma’nî-ye «sofre» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Suppe",
+                "en": "soup",
+                "tr": "çorba",
+                "fa": "آش / سوپ",
+                "fa_hawar": "âş / sûp"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Esstisch / Tafel",
+                "en": "dining spread / table",
+                "tr": "sofra",
+                "fa": "سفره",
+                "fa_hawar": "sofre"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u18-l3-e9",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l01-v3",
+            "k-u18-l02-v2",
+            "k-u18-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„şorbe“ bedeutet „Suppe“.",
+            "en": "“şorbe” means “soup”.",
+            "tr": "“şorbe” “çorba” demektir.",
+            "fa": "این واژه به معنی «آش / سوپ» است.",
+            "fa_hawar": "«şorbe» be ma’nî-ye «âş / sûp» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "sifre"
+              },
+              "translation": {
+                "de": "Esstisch / Tafel",
+                "en": "dining spread / table",
+                "tr": "sofra",
+                "fa": "سفره",
+                "fa_hawar": "sofre"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "dolme"
+              },
+              "translation": {
+                "de": "Dolma (gefülltes Gemüse)",
+                "en": "dolma (stuffed vegetables)",
+                "tr": "dolma",
+                "fa": "دلمه",
+                "fa_hawar": "dolme"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "şorbe"
+              },
+              "translation": {
+                "de": "Suppe",
+                "en": "soup",
+                "tr": "çorba",
+                "fa": "آش / سوپ",
+                "fa_hawar": "âş / sûp"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l02-v3"
+          ],
+          "promptText": {
+            "de": "Suppe",
+            "en": "soup",
+            "tr": "çorba",
+            "fa": "آش / سوپ",
+            "fa_hawar": "âş / sûp"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„şorbe“ bedeutet „Suppe“.",
+            "en": "“şorbe” means “soup”.",
+            "tr": "“şorbe” “çorba” demektir.",
+            "fa": "این واژه به معنی «آش / سوپ» است.",
+            "fa_hawar": "«şorbe» be ma’nî-ye «âş / sûp» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "şorbe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u18-l4",
+      "unitId": "k-u18",
+      "order": 4,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Kultur- & Wortschatzwiederholung",
+        "en": "Mixed culture & vocabulary review",
+        "tr": "Karma kültür ve kelime tekrarı",
+        "fa": "مرور ترکیبی فرهنگ و واژگان",
+        "fa_hawar": "Morûr-e tarkîbî-ye farhang va vâjegân"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u18-l01-v1",
+        "k-u18-l01-v4",
+        "k-u18-l01-v6",
+        "k-u18-l02-v1",
+        "k-u18-l02-v4",
+        "k-u18-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u18-l4-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "mêvan"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Herzlich willkommen (Plural)!",
+                "en": "Welcome (plural)!",
+                "tr": "Hoş geldiniz!",
+                "fa": "خوش آمدید!",
+                "fa_hawar": "Xoş âmadîd!"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Einladung",
+                "en": "invitation",
+                "tr": "davet",
+                "fa": "دعوت",
+                "fa_hawar": "da’vat"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l4-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u18-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "mêvan"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "bread",
+              "label": {
+                "de": "Herzlich willkommen (Plural)!",
+                "en": "Welcome (plural)!",
+                "tr": "Hoş geldiniz!",
+                "fa": "خوش آمدید!",
+                "fa_hawar": "Xoş âmadîd!"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Einladung",
+                "en": "invitation",
+                "tr": "davet",
+                "fa": "دعوت",
+                "fa_hawar": "da’vat"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l4-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l01-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l01_w04.mp3",
+            "ttsFallbackText": "bi xêr hatin",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "bi xêr hatin"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„bi xêr hatin“ bedeutet „Herzlich willkommen (Plural)!“.",
+            "en": "“bi xêr hatin” means “Welcome (plural)!”.",
+            "tr": "“bi xêr hatin” “Hoş geldiniz!” demektir.",
+            "fa": "این واژه به معنی «خوش آمدید!» است.",
+            "fa_hawar": "«bi xêr hatin» be ma’nî-ye «Xoş âmadîd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "bi xêr hatin"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "vexwendin"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "birinc"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u18-l4-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l01-v1",
+            "k-u18-l01-v4",
+            "k-u18-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„mêvan“ bedeutet „Gast“.",
+            "en": "“mêvan” means “guest”.",
+            "tr": "“mêvan” “misafir” demektir.",
+            "fa": "این واژه به معنی «مهمان» است.",
+            "fa_hawar": "«mêvan» be ma’nî-ye «mehmân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mêvan"
+              },
+              "translation": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "bi xêr hatin"
+              },
+              "translation": {
+                "de": "Herzlich willkommen (Plural)!",
+                "en": "Welcome (plural)!",
+                "tr": "Hoş geldiniz!",
+                "fa": "خوش آمدید!",
+                "fa_hawar": "Xoş âmadîd!"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "vexwendin"
+              },
+              "translation": {
+                "de": "Einladung",
+                "en": "invitation",
+                "tr": "davet",
+                "fa": "دعوت",
+                "fa_hawar": "da’vat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l4-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l01-v6"
+          ],
+          "promptText": {
+            "de": "Einladung",
+            "en": "invitation",
+            "tr": "davet",
+            "fa": "دعوت",
+            "fa_hawar": "da’vat"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„vexwendin“ bedeutet „Einladung“.",
+            "en": "“vexwendin” means “invitation”.",
+            "tr": "“vexwendin” “davet” demektir.",
+            "fa": "این واژه به معنی «دعوت» است.",
+            "fa_hawar": "«vexwendin» be ma’nî-ye «da’vat» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "vexwendin",
+              "dawet"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l4-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "birinc"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„birinc“ bedeutet „Reis“.",
+            "en": "“birinc” means “rice”.",
+            "tr": "“birinc” “pilav / pirinç” demektir.",
+            "fa": "این واژه به معنی «برنج» است.",
+            "fa_hawar": "«birinc» be ma’nî-ye «berenc» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Süßigkeit / Gebäck",
+                "en": "sweets / dessert",
+                "tr": "tatlı",
+                "fa": "شیرینی",
+                "fa_hawar": "şîrînî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Gast",
+                "en": "guest",
+                "tr": "misafir",
+                "fa": "مهمان",
+                "fa_hawar": "mehmân"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u18-l4-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u18-l02-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u18_l02_w04.mp3",
+            "ttsFallbackText": "şîrînî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "şîrînî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„şîrînî“ bedeutet „Süßigkeit / Gebäck“.",
+            "en": "“şîrînî” means “sweets / dessert”.",
+            "tr": "“şîrînî” “tatlı” demektir.",
+            "fa": "این واژه به معنی «شیرینی» است.",
+            "fa_hawar": "«şîrînî» be ma’nî-ye «şîrînî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "birinc"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "destê te xweş be"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "şîrînî"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u18-l4-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u18-l02-v1",
+            "k-u18-l02-v4",
+            "k-u18-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„şîrînî“ bedeutet „Süßigkeit / Gebäck“.",
+            "en": "“şîrînî” means “sweets / dessert”.",
+            "tr": "“şîrînî” “tatlı” demektir.",
+            "fa": "این واژه به معنی «شیرینی» است.",
+            "fa_hawar": "«şîrînî» be ma’nî-ye «şîrînî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "birinc"
+              },
+              "translation": {
+                "de": "Reis",
+                "en": "rice",
+                "tr": "pilav / pirinç",
+                "fa": "برنج",
+                "fa_hawar": "berenc"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "şîrînî"
+              },
+              "translation": {
+                "de": "Süßigkeit / Gebäck",
+                "en": "sweets / dessert",
+                "tr": "tatlı",
+                "fa": "شیرینی",
+                "fa_hawar": "şîrînî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "destê te xweş be"
+              },
+              "translation": {
+                "de": "Danke für das Essen / die Mühe!",
+                "en": "Thank you (bless your hands)!",
+                "tr": "Ellerine sağlık!",
+                "fa": "دستت درد نکند!",
+                "fa_hawar": "Dastat dard nakonad!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u18-l4-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u18-l02-v1"
+          ],
+          "promptText": {
+            "de": "Danke für das gute Essen!",
+            "en": "Thank you for the meal!",
+            "tr": "Ellerine sağlık!",
+            "fa": "دستت درد نکند!",
+            "fa_hawar": "Dastat dard nakonad!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Destê te xweş be!“ = Vielen Dank für deine Mühe / das Essen!",
+            "en": "“Destê te xweş be!” = Thank you for your effort / the meal!",
+            "tr": "“Destê te xweş be!” = Ellerine sağlık!",
+            "fa": "یعنی دستت درد نکند!",
+            "fa_hawar": "«Destê te xweş be!» ya’nî dastat dard nakonad!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Destê",
+              "te",
+              "xweş be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "şorbe",
+              "kevn"
+            ]
+          }
+        },
+        {
+          "id": "k-u18-l4-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u18-l02-v6"
+          ],
+          "promptText": {
+            "de": "Danke für das Essen / die Mühe!",
+            "en": "Thank you (bless your hands)!",
+            "tr": "Ellerine sağlık!",
+            "fa": "دستت درد نکند!",
+            "fa_hawar": "Dastat dard nakonad!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„destê te xweş be“ bedeutet „Danke für das Essen / die Mühe!“.",
+            "en": "“destê te xweş be” means “Thank you (bless your hands)!”.",
+            "tr": "“destê te xweş be” “Ellerine sağlık!” demektir.",
+            "fa": "این واژه به معنی «دستت درد نکند!» است.",
+            "fa_hawar": "«destê te xweş be» be ma’nî-ye «Dastat dard nakonad!» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "destê te xweş be",
+              "destê te xweş",
+              "destên we xweş bin"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

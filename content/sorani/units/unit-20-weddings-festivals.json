@@ -1,0 +1,2502 @@
+{
+  "id": "s-u20",
+  "courseId": "sorani-a1",
+  "order": 20,
+  "chapter": "culture",
+  "title": {
+    "de": "Hochzeit, Familie & Feste",
+    "en": "Weddings, Family & Festivals",
+    "tr": "Düğün, Aile ve Şenlikler",
+    "fa": "عروسی، خانواده و جشن‌ها",
+    "fa_hawar": "Arûsî, xânevâde va caşn-hâ"
+  },
+  "description": {
+    "de": "Hochzeitsbegriffe, Geschenke, gute Wünsche und eine kulturelle Gesamtwiederholung.",
+    "en": "Wedding vocabulary, gifts, blessings, and a full cultural review.",
+    "tr": "Düğün kelimeleri, hediyeler, iyi dilekler ve kapsamlı tekrar.",
+    "fa": "واژگان عروسی، هدیه، شادباش و مرور کامل فرهنگ به سورانی.",
+    "fa_hawar": "Vâjegân-e arûsî, hedye, şâdbâş va morûr-e kâmel be Sorânî."
+  },
+  "icon": "family",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Familienfeste & Plural „-ەکان“",
+      "en": "Grammar: Plural “-ekan” at Celebrations",
+      "tr": "Dilbilgisi: Çoğul “-ekan” Eki",
+      "fa": "نکته دستوری: جمع بستن با «-ەکان»",
+      "fa_hawar": "Nokte-ye dastûrî: Cam’ bâ «-ekan»"
+    },
+    "summary": {
+      "de": "Bestimmte Plurale enden im Sorani auf „-ەکان“ (-ekan): „مێوانەکان“ (die Gäste), „هاوڕێکان“ (die Freunde).",
+      "en": "Definite plurals in Sorani take “-ekan”: “مێوانەکان” (the guests), “هاوڕێکان” (the friends).",
+      "tr": "Belirli çoğul isimler “-ەکان” eki alır: “مێوانەکان” (misafirler).",
+      "fa": "نام‌های جمع معین در سورانی پسوند «-ەکان» می‌گیرند: «مێوانەکان» (مهمان‌ها).",
+      "fa_hawar": "Nâm-hâ-ye cam’ dar Sorânî pasvand-e «-ekan» mîgîrand: «mêwanekan» (mehmân-hâ)."
+    },
+    "reviewStatus": "unverified"
+  },
+  "cultureCard": {
+    "title": {
+      "de": "Wusstest du? Gemeinsame Feste",
+      "en": "Did you know? Community Weddings",
+      "tr": "Biliyor muydunuz? Toplu Düğünler",
+      "fa": "آیا می‌دانستید؟ جشن‌های خانوادگی",
+      "fa_hawar": "Âyâ mîdânestîd? Caşn-hâ-ye xânevâdegî"
+    },
+    "body": {
+      "de": "Hochzeiten („زەماوەند / شایی / زەواج“) dauern in manchen Regionen oft mehrere Tage und bringen Nachbarschaft, Familie und Freunde bei Musik, Festkleidung und guten Wünschen für Braut und Bräutigam zusammen.",
+      "en": "Weddings in many regions bring together extended family, neighbors, and friends with music, festive attire, and heartfelt blessings for the bride and groom.",
+      "tr": "Birçok bölgede düğünler akrabaları, komşuları ve arkadaşları müzik, geleneksel kıyafet ve iyi dileklerle bir araya getirir.",
+      "fa": "در بسیاری از مناطق، جشن عروسی پیوندی میان خانواده، همسایگان و دوستان است که با موسیقی، پوشاک شاد و آرزوی تندرستی و شادی برای عروس و داماد همراه می‌شود.",
+      "fa_hawar": "Dar besyârî az manâteq caşn-e arûsî peyvandî meyân-e xânevâde, hamsâyegân va dûstân ast ke bâ mûsîqî va pûşâk-e şâd hamrâh mîşavad."
+    },
+    "reviewStatus": "unverified",
+    "factCheckNote": "Quelle prüfen – allgemeine Darstellung von Hochzeiten"
+  },
+  "lessons": [
+    {
+      "id": "s-u20-l1",
+      "unitId": "s-u20",
+      "order": 1,
+      "title": {
+        "de": "Hochzeit & Familie",
+        "en": "Wedding & Family",
+        "tr": "Düğün ve Aile",
+        "fa": "عروسی و خانواده",
+        "fa_hawar": "Arûsî va xânevâde"
+      },
+      "subtitle": {
+        "de": "زەماوەند، بووک، زاوا، دیاری، ئەنگوستیلە",
+        "en": "zemawend, bûk, zawa, diyarî, engustîle",
+        "tr": "zemawend, bûk, zawa, diyarî, engustîle",
+        "fa": "عروسی، عروس، داماد، هدیه، انگشتر",
+        "fa_hawar": "zemawend, bûk, zawa, diyarî, engustîle"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u20-l01-v1",
+        "s-u20-l01-v2",
+        "s-u20-l01-v3",
+        "s-u20-l01-v4",
+        "s-u20-l01-v5",
+        "s-u20-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u20-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "بووک",
+            "hawar": "bûk"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) bedeutet „Braut“.",
+            "en": "“بووک” (bûk) means “bride”.",
+            "tr": "“بووک” (bûk) “gelin” demektir.",
+            "fa": "«بووک» به معنی «عروس» است.",
+            "fa_hawar": "«bûk» be ma’nî-ye «arûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Bräutigam",
+                "en": "groom",
+                "tr": "damat",
+                "fa": "داماد",
+                "fa_hawar": "dâmâd"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Hochzeitsfeier",
+                "en": "wedding celebration",
+                "tr": "düğün",
+                "fa": "جشن عروسی",
+                "fa_hawar": "caşn-e arûsî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l1-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "بووک",
+            "hawar": "bûk"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) bedeutet „Braut“.",
+            "en": "“بووک” (bûk) means “bride”.",
+            "tr": "“بووک” (bûk) “gelin” demektir.",
+            "fa": "«بووک» به معنی «عروس» است.",
+            "fa_hawar": "«bûk» be ma’nî-ye «arûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Bräutigam",
+                "en": "groom",
+                "tr": "damat",
+                "fa": "داماد",
+                "fa_hawar": "dâmâd"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Hochzeitsfeier",
+                "en": "wedding celebration",
+                "tr": "düğün",
+                "fa": "جشن عروسی",
+                "fa_hawar": "caşn-e arûsî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l1-e3",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l01_w02.mp3",
+            "ttsFallbackText": "zawa",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "زاوا",
+            "hawar": "zawa"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„زاوا“ (zawa) bedeutet „Bräutigam“.",
+            "en": "“زاوا” (zawa) means “groom”.",
+            "tr": "“زاوا” (zawa) “damat” demektir.",
+            "fa": "«زاوا» به معنی «داماد» است.",
+            "fa_hawar": "«zawa» be ma’nî-ye «dâmâd» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "زاوا",
+                "hawar": "zawa"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زەماوەند",
+                "hawar": "zemawend"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دیاری",
+                "hawar": "diyarî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l1-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l01-v1",
+            "s-u20-l01-v2",
+            "s-u20-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) bedeutet „Braut“.",
+            "en": "“بووک” (bûk) means “bride”.",
+            "tr": "“بووک” (bûk) “gelin” demektir.",
+            "fa": "«بووک» به معنی «عروس» است.",
+            "fa_hawar": "«bûk» be ma’nî-ye «arûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بووک",
+                "hawar": "bûk"
+              },
+              "translation": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "زاوا",
+                "hawar": "zawa"
+              },
+              "translation": {
+                "de": "Bräutigam",
+                "en": "groom",
+                "tr": "damat",
+                "fa": "داماد",
+                "fa_hawar": "dâmâd"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "زەماوەند",
+                "hawar": "zemawend"
+              },
+              "translation": {
+                "de": "Hochzeitsfeier",
+                "en": "wedding celebration",
+                "tr": "düğün",
+                "fa": "جشن عروسی",
+                "fa_hawar": "caşn-e arûsî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l1-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l01-v3"
+          ],
+          "promptText": {
+            "de": "Hochzeitsfeier",
+            "en": "wedding celebration",
+            "tr": "düğün",
+            "fa": "جشن عروسی",
+            "fa_hawar": "caşn-e arûsî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زەماوەند“ (zemawend) bedeutet „Hochzeitsfeier“.",
+            "en": "“زەماوەند” (zemawend) means “wedding celebration”.",
+            "tr": "“زەماوەند” (zemawend) “düğün” demektir.",
+            "fa": "«زەماوەند» به معنی «جشن عروسی» است.",
+            "fa_hawar": "«zemawend» be ma’nî-ye «caşn-e arûsî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زەماوەند",
+              "زەواج",
+              "ئاهەنگ"
+            ],
+            "hawar": [
+              "zemawend",
+              "zewac",
+              "aheng"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l1-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "دیاری",
+            "hawar": "diyarî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„دیاری“ (diyarî) bedeutet „Geschenk“.",
+            "en": "“دیاری” (diyarî) means “gift / present”.",
+            "tr": "“دیاری” (diyarî) “hediye” demektir.",
+            "fa": "«دیاری» به معنی «هدیه» است.",
+            "fa_hawar": "«diyarî» be ma’nî-ye «hedye» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Ring",
+                "en": "ring",
+                "tr": "yüzük",
+                "fa": "انگشتر",
+                "fa_hawar": "angoştar"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Geschenk",
+                "en": "gift / present",
+                "tr": "hediye",
+                "fa": "هدیه",
+                "fa_hawar": "hedye"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u20-l1-e7",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l01_w05.mp3",
+            "ttsFallbackText": "engustîle",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "ئەنگوستیلە",
+            "hawar": "engustîle"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ئەنگوستیلە“ (engustîle) bedeutet „Ring“.",
+            "en": "“ئەنگوستیلە” (engustîle) means “ring”.",
+            "tr": "“ئەنگوستیلە” (engustîle) “yüzük” demektir.",
+            "fa": "«ئەنگوستیلە» به معنی «انگشتر» است.",
+            "fa_hawar": "«engustîle» be ma’nî-ye «angoştar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دیاری",
+                "hawar": "diyarî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دراوسێ",
+                "hawar": "dirawsê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "ئەنگوستیلە",
+                "hawar": "engustîle"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u20-l1-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l01-v4",
+            "s-u20-l01-v5",
+            "s-u20-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ئەنگوستیلە“ (engustîle) bedeutet „Ring“.",
+            "en": "“ئەنگوستیلە” (engustîle) means “ring”.",
+            "tr": "“ئەنگوستیلە” (engustîle) “yüzük” demektir.",
+            "fa": "«ئەنگوستیلە» به معنی «انگشتر» است.",
+            "fa_hawar": "«engustîle» be ma’nî-ye «angoştar» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "دیاری",
+                "hawar": "diyarî"
+              },
+              "translation": {
+                "de": "Geschenk",
+                "en": "gift / present",
+                "tr": "hediye",
+                "fa": "هدیه",
+                "fa_hawar": "hedye"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "ئەنگوستیلە",
+                "hawar": "engustîle"
+              },
+              "translation": {
+                "de": "Ring",
+                "en": "ring",
+                "tr": "yüzük",
+                "fa": "انگشتر",
+                "fa_hawar": "angoştar"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دراوسێ",
+                "hawar": "dirawsê"
+              },
+              "translation": {
+                "de": "Nachbar/in",
+                "en": "neighbor",
+                "tr": "komşu",
+                "fa": "همسایه",
+                "fa_hawar": "hamsâye"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l1-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "de": "Braut und Bräutigam sind fröhlich",
+            "en": "Bride and groom are happy",
+            "tr": "Gelin ve damat mutludur",
+            "fa": "عروس و داماد شاد هستند",
+            "fa_hawar": "Arûs va dâmâd şâd hastand"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„بووک و زاوا دڵخۆشن“ = Braut und Bräutigam sind glücklich.",
+            "en": "“بووک و زاوا دڵخۆشن” = Bride and groom are happy.",
+            "tr": "“بووک و زاوا دڵخۆشن” = Gelin ve damat mutludur.",
+            "fa": "«بووک و زاوا دڵخۆشن» یعنی عروس و داماد خوشحال هستند.",
+            "fa_hawar": "«Bûk u zawa dilxoşin» ya’nî arûs va dâmâd xoşhâl hastand."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "بووک و زاوا",
+              "دڵخۆشن"
+            ],
+            "hawar": [
+              "Bûk u zawa",
+              "dilxoşin"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دیاری",
+              "زستان"
+            ],
+            "hawar": [
+              "diyarî",
+              "zistan"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l01-v6"
+          ],
+          "promptText": {
+            "de": "Nachbar/in",
+            "en": "neighbor",
+            "tr": "komşu",
+            "fa": "همسایه",
+            "fa_hawar": "hamsâye"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دراوسێ“ (dirawsê) bedeutet „Nachbar/in“.",
+            "en": "“دراوسێ” (dirawsê) means “neighbor”.",
+            "tr": "“دراوسێ” (dirawsê) “komşu” demektir.",
+            "fa": "«دراوسێ» به معنی «همسایه» است.",
+            "fa_hawar": "«dirawsê» be ma’nî-ye «hamsâye» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دراوسێ"
+            ],
+            "hawar": [
+              "dirawsê"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u20-l2",
+      "unitId": "s-u20",
+      "order": 2,
+      "title": {
+        "de": "Segenswünsche & Gemeinschaft",
+        "en": "Blessings & Community",
+        "tr": "İyi Dilekler ve Topluluk",
+        "fa": "شادباش و همبستگی",
+        "fa_hawar": "Şâdbâş va hambastegî"
+      },
+      "subtitle": {
+        "de": "پیرۆز بێت، تەمەن درێژ، دڵخۆش",
+        "en": "pîroz bêt, temen dirêj, dilxoş",
+        "tr": "pîroz bêt, temen dirêj, dilxoş",
+        "fa": "مبارک باد، عمر دراز، دل‌خوش",
+        "fa_hawar": "pîroz bêt, temen dirêj, dilxoş"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u20-l02-v1",
+        "s-u20-l02-v2",
+        "s-u20-l02-v3",
+        "s-u20-l02-v4",
+        "s-u20-l02-v5",
+        "s-u20-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u20-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "پیرۆز بێت",
+            "hawar": "pîroz bêt"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„پیرۆز بێت“ (pîroz bêt) bedeutet „Herzlichen Glückwunsch! / Gesegnet sei…“.",
+            "en": "“پیرۆز بێت” (pîroz bêt) means “Congratulations!”.",
+            "tr": "“پیرۆز بێت” (pîroz bêt) “Kutlu olsun! / Tebrikler!” demektir.",
+            "fa": "«پیرۆز بێت» به معنی «مبارک باد!» است.",
+            "fa_hawar": "«pîroz bêt» be ma’nî-ye «Mobârak bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "langes Leben (Wunsch)",
+                "en": "long life (blessing)",
+                "tr": "uzun ömürlü",
+                "fa": "عمر دراز",
+                "fa_hawar": "omr-e derâz"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "glücklich / froh",
+                "en": "happy / glad",
+                "tr": "mutlu",
+                "fa": "دل‌خوش / شاد",
+                "fa_hawar": "delxoş / şâd"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l2-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "پیرۆز بێت",
+            "hawar": "pîroz bêt"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„پیرۆز بێت“ (pîroz bêt) bedeutet „Herzlichen Glückwunsch! / Gesegnet sei…“.",
+            "en": "“پیرۆز بێت” (pîroz bêt) means “Congratulations!”.",
+            "tr": "“پیرۆز بێت” (pîroz bêt) “Kutlu olsun! / Tebrikler!” demektir.",
+            "fa": "«پیرۆز بێت» به معنی «مبارک باد!» است.",
+            "fa_hawar": "«pîroz bêt» be ma’nî-ye «Mobârak bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "langes Leben (Wunsch)",
+                "en": "long life (blessing)",
+                "tr": "uzun ömürlü",
+                "fa": "عمر دراز",
+                "fa_hawar": "omr-e derâz"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "glücklich / froh",
+                "en": "happy / glad",
+                "tr": "mutlu",
+                "fa": "دل‌خوش / شاد",
+                "fa_hawar": "delxoş / şâd"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l2-e3",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l02_w02.mp3",
+            "ttsFallbackText": "temen dirêj",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "تەمەن درێژ",
+            "hawar": "temen dirêj"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„تەمەن درێژ“ (temen dirêj) bedeutet „langes Leben (Wunsch)“.",
+            "en": "“تەمەن درێژ” (temen dirêj) means “long life (blessing)”.",
+            "tr": "“تەمەن درێژ” (temen dirêj) “uzun ömürlü” demektir.",
+            "fa": "«تەمەن درێژ» به معنی «عمر دراز» است.",
+            "fa_hawar": "«temen dirêj» be ma’nî-ye «omr-e derâz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "تەمەن درێژ",
+                "hawar": "temen dirêj"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دڵخۆش",
+                "hawar": "dilxoş"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "ئاهەنگ",
+                "hawar": "aheng"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l2-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l02-v1",
+            "s-u20-l02-v2",
+            "s-u20-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„پیرۆز بێت“ (pîroz bêt) bedeutet „Herzlichen Glückwunsch! / Gesegnet sei…“.",
+            "en": "“پیرۆز بێت” (pîroz bêt) means “Congratulations!”.",
+            "tr": "“پیرۆز بێت” (pîroz bêt) “Kutlu olsun! / Tebrikler!” demektir.",
+            "fa": "«پیرۆز بێت» به معنی «مبارک باد!» است.",
+            "fa_hawar": "«pîroz bêt» be ma’nî-ye «Mobârak bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "پیرۆز بێت",
+                "hawar": "pîroz bêt"
+              },
+              "translation": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "تەمەن درێژ",
+                "hawar": "temen dirêj"
+              },
+              "translation": {
+                "de": "langes Leben (Wunsch)",
+                "en": "long life (blessing)",
+                "tr": "uzun ömürlü",
+                "fa": "عمر دراز",
+                "fa_hawar": "omr-e derâz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دڵخۆش",
+                "hawar": "dilxoş"
+              },
+              "translation": {
+                "de": "glücklich / froh",
+                "en": "happy / glad",
+                "tr": "mutlu",
+                "fa": "دل‌خوش / شاد",
+                "fa_hawar": "delxoş / şâd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l2-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l02-v3"
+          ],
+          "promptText": {
+            "de": "glücklich / froh",
+            "en": "happy / glad",
+            "tr": "mutlu",
+            "fa": "دل‌خوش / شاد",
+            "fa_hawar": "delxoş / şâd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دڵخۆش“ (dilxoş) bedeutet „glücklich / froh“.",
+            "en": "“دڵخۆش” (dilxoş) means “happy / glad”.",
+            "tr": "“دڵخۆش” (dilxoş) “mutlu” demektir.",
+            "fa": "«دڵخۆش» به معنی «دل‌خوش / شاد» است.",
+            "fa_hawar": "«dilxoş» be ma’nî-ye «delxoş / şâd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دڵخۆش"
+            ],
+            "hawar": [
+              "dilxoş"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l2-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "ئاهەنگ",
+            "hawar": "aheng"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ئاهەنگ“ (aheng) bedeutet „Feier / Fest“.",
+            "en": "“ئاهەنگ” (aheng) means “celebration / party”.",
+            "tr": "“ئاهەنگ” (aheng) “kutlama / tören” demektir.",
+            "fa": "«ئاهەنگ» به معنی «جشن» است.",
+            "fa_hawar": "«aheng» be ma’nî-ye «caşn» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Liebe / Zuneigung",
+                "en": "love / affection",
+                "tr": "sevgi",
+                "fa": "دوستی / مهر",
+                "fa_hawar": "dûstî / mehr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Feier / Fest",
+                "en": "celebration / party",
+                "tr": "kutlama / tören",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u20-l2-e7",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l02_w05.mp3",
+            "ttsFallbackText": "xoşewîstî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "خۆشەویستی",
+            "hawar": "xoşewîstî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„خۆشەویستی“ (xoşewîstî) bedeutet „Liebe / Zuneigung“.",
+            "en": "“خۆشەویستی” (xoşewîstî) means “love / affection”.",
+            "tr": "“خۆشەویستی” (xoşewîstî) “sevgi” demektir.",
+            "fa": "«خۆشەویستی» به معنی «دوستی / مهر» است.",
+            "fa_hawar": "«xoşewîstî» be ma’nî-ye «dûstî / mehr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "ئاهەنگ",
+                "hawar": "aheng"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "هیوای بەختەوەری",
+                "hawar": "hîway bextewerî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "خۆشەویستی",
+                "hawar": "xoşewîstî"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u20-l2-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l02-v4",
+            "s-u20-l02-v5",
+            "s-u20-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„خۆشەویستی“ (xoşewîstî) bedeutet „Liebe / Zuneigung“.",
+            "en": "“خۆشەویستی” (xoşewîstî) means “love / affection”.",
+            "tr": "“خۆشەویستی” (xoşewîstî) “sevgi” demektir.",
+            "fa": "«خۆشەویستی» به معنی «دوستی / مهر» است.",
+            "fa_hawar": "«xoşewîstî» be ma’nî-ye «dûstî / mehr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "ئاهەنگ",
+                "hawar": "aheng"
+              },
+              "translation": {
+                "de": "Feier / Fest",
+                "en": "celebration / party",
+                "tr": "kutlama / tören",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "خۆشەویستی",
+                "hawar": "xoşewîstî"
+              },
+              "translation": {
+                "de": "Liebe / Zuneigung",
+                "en": "love / affection",
+                "tr": "sevgi",
+                "fa": "دوستی / مهر",
+                "fa_hawar": "dûstî / mehr"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "هیوای بەختەوەری",
+                "hawar": "hîway bextewerî"
+              },
+              "translation": {
+                "de": "Wünsche für Glück / Wohlergehen",
+                "en": "wishes of happiness",
+                "tr": "mutluluk dileği",
+                "fa": "آرزوی خوشبختی",
+                "fa_hawar": "ârezû-ye xoşbaxtî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l2-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "de": "Herzlichen Glückwunsch an Familie und Freunde!",
+            "en": "Congratulations to family and friends!",
+            "tr": "Aileye ve arkadaşlara tebrikler!",
+            "fa": "به خانواده و دوستان تبریک!",
+            "fa_hawar": "Be xânevâde va dûstân tabrîk!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„پیرۆز بێت لە خێزان و هاوڕێکان!“ = Glückwunsch an Familie und Freunde!",
+            "en": "“پیرۆز بێت لە خێزان و هاوڕێکان!” = Congratulations to family and friends!",
+            "tr": "“پیرۆز بێت لە خێزان و هاوڕێکان!” = Tebrikler!",
+            "fa": "«پیرۆز بێت لە خێزان و هاوڕێکان» یعنی مبارک باد بر خانواده و دوستان.",
+            "fa_hawar": "«Pîroz bêt le xêzan u hawrêkan» ya’nî mobârak bâd bar xânevâde va dûstân."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "پیرۆز بێت",
+              "لە",
+              "خێزان و هاوڕێکان"
+            ],
+            "hawar": [
+              "Pîroz bêt",
+              "le",
+              "xêzan u hawrêkan"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "ئەنگوستیلە",
+              "نان"
+            ],
+            "hawar": [
+              "engustîle",
+              "nan"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l02-v6"
+          ],
+          "promptText": {
+            "de": "Wünsche für Glück / Wohlergehen",
+            "en": "wishes of happiness",
+            "tr": "mutluluk dileği",
+            "fa": "آرزوی خوشبختی",
+            "fa_hawar": "ârezû-ye xoşbaxtî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„هیوای بەختەوەری“ (hîway bextewerî) bedeutet „Wünsche für Glück / Wohlergehen“.",
+            "en": "“هیوای بەختەوەری” (hîway bextewerî) means “wishes of happiness”.",
+            "tr": "“هیوای بەختەوەری” (hîway bextewerî) “mutluluk dileği” demektir.",
+            "fa": "«هیوای بەختەوەری» به معنی «آرزوی خوشبختی» است.",
+            "fa_hawar": "«hîway bextewerî» be ma’nî-ye «ârezû-ye xoşbaxtî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "هیوای بەختەوەری"
+            ],
+            "hawar": [
+              "hîway bextewerî"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u20-l3",
+      "unitId": "s-u20",
+      "order": 3,
+      "title": {
+        "de": "Kultur-Lektion: Familienfest",
+        "en": "Culture Reading: Wedding Day",
+        "tr": "Kültür Dersi: Düğün Günü",
+        "fa": "درس فرهنگ: جشن عروسی",
+        "fa_hawar": "Dars-e farhang: Caşn-e arûsî"
+      },
+      "subtitle": {
+        "de": "کورتە دەق و پرسیار",
+        "en": "Short reading & questions",
+        "tr": "Kısa metin ve sorular",
+        "fa": "متن کوتاه و پرسش‌ها",
+        "fa_hawar": "Matn-e kûtâh va porseş-hâ"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u20-l01-v1",
+        "s-u20-l01-v2",
+        "s-u20-l01-v3",
+        "s-u20-l02-v1",
+        "s-u20-l02-v2",
+        "s-u20-l02-v3"
+      ],
+      "reviewStatus": "unverified",
+      "readingText": {
+        "title": {
+          "de": "Fest im Viertel",
+          "en": "Celebration in the Neighborhood",
+          "tr": "Mahallede Şenlik",
+          "fa": "جشن در محله",
+          "fa_hawar": "Caşn dar mahalle"
+        },
+        "lines": [
+          {
+            "text": {
+              "arabic": "ئەمڕۆ زەماوەندە و دراوسێکان هاتوون.",
+              "hawar": "Emro zemawende u dirawsêkan hatûn."
+            },
+            "translation": {
+              "de": "Heute ist Hochzeitsfeier und die Nachbarn sind gekommen.",
+              "en": "Today is a wedding celebration and neighbors have arrived.",
+              "tr": "Bugün düğün var ve komşular gelmiş.",
+              "fa": "امروز جشن عروسی است و همسایه‌ها آمده‌اند.",
+              "fa_hawar": "Emrûz caşn-e arûsî ast va hamsâye-hâ âmade’and."
+            }
+          },
+          {
+            "text": {
+              "arabic": "بووک و زاوا جلی جوانیان لەبەر کردووە.",
+              "hawar": "Bûk u zawa cilî ciwaniyan leber kirduwe."
+            },
+            "translation": {
+              "de": "Braut und Bräutigam tragen schöne Festkleidung.",
+              "en": "Bride and groom are wearing beautiful festive attire.",
+              "tr": "Gelin ve damat güzel bayramlıklar giymiş.",
+              "fa": "عروس و داماد لباس زیبا پوشیده‌اند.",
+              "fa_hawar": "Arûs va dâmâd lebâs-e zîbâ pûşîde’and."
+            }
+          },
+          {
+            "text": {
+              "arabic": "هاوڕێکان دیاری دەهێنن و هەڵپەڕکێ دەکەن.",
+              "hawar": "Hawrêkan diyarî dehênin u helperrkê deken."
+            },
+            "translation": {
+              "de": "Freunde bringen Geschenke und tanzen im Kreis.",
+              "en": "Friends bring gifts and dance together.",
+              "tr": "Arkadaşlar hediye getirip halay çeker.",
+              "fa": "دوستان هدیه می‌آورند و با هم می‌رقصند.",
+              "fa_hawar": "Dûstân hedye mîâvarand va bâ ham mîraqsand."
+            }
+          },
+          {
+            "text": {
+              "arabic": "هەمووان دەڵێن: پیرۆز بێت و تەمەنتان درێژ بێت!",
+              "hawar": "Hemûwan delên: Pîroz bêt u tementan dirêj bêt!"
+            },
+            "translation": {
+              "de": "Alle sagen: Herzlichen Glückwunsch und ein langes Leben!",
+              "en": "Everyone says: Congratulations and a long life!",
+              "tr": "Herkes şöyle der: Kutlu olsun, ömrünüz uzun olsun!",
+              "fa": "همه می‌گویند: مبارک باد و عمرتان دراز باد!",
+              "fa_hawar": "Hame mîgûyand: Mobârak bâd va omretân derâz bâd!"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "s-u20-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "de": "Wer ist im Text zur Hochzeitsfeier gekommen?",
+            "en": "Who came to the wedding in the reading?",
+            "tr": "Metinde düğüne kimler gelmiştir?",
+            "fa": "در متن چه کسانی به جشن آمده‌اند؟",
+            "fa_hawar": "Dar matn çe kasânî be caşn âmade’and?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Im Text kommen „دراوسێکان“ (Nachbarn) und „هاوڕێکان“ (Freunde).",
+            "en": "Neighbors and friends attend the celebration.",
+            "tr": "Komşular ve arkadaşlar kutlamaya katılır.",
+            "fa": "همسایه‌ها و دوستان در جشن هستند.",
+            "fa_hawar": "Hamsâye-hâ va dûstân dar caşn hastand."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Nachbarn und Freunde",
+                "en": "Neighbors and friends",
+                "tr": "Komşular ve arkadaşlar",
+                "fa": "همسایه‌ها و دوستان",
+                "fa_hawar": "Hamsâye-hâ va dûstân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Niemand",
+                "en": "Nobody",
+                "tr": "Hiç kimse",
+                "fa": "هیچ‌کس",
+                "fa_hawar": "Hîçkas"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l3-e2",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "de": "Was bringen die Freunde im Text mit?",
+            "en": "What do friends bring in the text?",
+            "tr": "Metinde arkadaşlar ne getirir?",
+            "fa": "دوستان در متن چه می‌آورند؟",
+            "fa_hawar": "Dûstân dar matn çe mîâvarand?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Im Text steht: „هاوڕێکان دیاری دەهێنن“.",
+            "en": "The text says friends bring gifts.",
+            "tr": "Arkadaşlar hediye getirir.",
+            "fa": "در متن آمده دوستان هدیه می‌آورند.",
+            "fa_hawar": "Dar matn âmade dûstân hedye mîâvarand."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Regen",
+                "en": "Rain",
+                "tr": "Yağmur",
+                "fa": "باران",
+                "fa_hawar": "Bârân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Geschenke (دیاری)",
+                "en": "Gifts",
+                "tr": "Hediyeler",
+                "fa": "هدیه",
+                "fa_hawar": "Hedye"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u20-l3-e3",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "de": "Braut und Bräutigam sind fröhlich",
+            "en": "Bride and groom are happy",
+            "tr": "Gelin ve damat mutludur",
+            "fa": "عروس و داماد شاد هستند",
+            "fa_hawar": "Arûs va dâmâd şâd hastand"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„بووک و زاوا دڵخۆشن“ = Braut und Bräutigam sind glücklich.",
+            "en": "“بووک و زاوا دڵخۆشن” = Bride and groom are happy.",
+            "tr": "“بووک و زاوا دڵخۆشن” = Gelin ve damat mutludur.",
+            "fa": "«بووک و زاوا دڵخۆشن» یعنی عروس و داماد خوشحال هستند.",
+            "fa_hawar": "«Bûk u zawa dilxoşin» ya’nî arûs va dâmâd xoşhâl hastand."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "بووک و زاوا",
+              "دڵخۆشن"
+            ],
+            "hawar": [
+              "Bûk u zawa",
+              "dilxoşin"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "دیاری",
+              "زستان"
+            ],
+            "hawar": [
+              "diyarî",
+              "zistan"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l3-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l01-v1",
+            "s-u20-l01-v2",
+            "s-u20-l02-v1"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) = „Braut“.",
+            "en": "“بووک” (bûk) = “bride”.",
+            "tr": "“بووک” (bûk) = “gelin”.",
+            "fa": "«بووک» یعنی «عروس».",
+            "fa_hawar": "«bûk» ya’nî «arûs»."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بووک",
+                "hawar": "bûk"
+              },
+              "translation": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "زاوا",
+                "hawar": "zawa"
+              },
+              "translation": {
+                "de": "Bräutigam",
+                "en": "groom",
+                "tr": "damat",
+                "fa": "داماد",
+                "fa_hawar": "dâmâd"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "پیرۆز بێت",
+                "hawar": "pîroz bêt"
+              },
+              "translation": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l3-e5",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l02_w02.mp3",
+            "ttsFallbackText": "temen dirêj",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "تەمەن درێژ",
+            "hawar": "temen dirêj"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„تەمەن درێژ“ (temen dirêj) = „langes Leben (Wunsch)“.",
+            "en": "“تەمەن درێژ” (temen dirêj) = “long life (blessing)”.",
+            "tr": "“تەمەن درێژ” (temen dirêj) = “uzun ömürlü”.",
+            "fa": "«تەمەن درێژ» یعنی «عمر دراز».",
+            "fa_hawar": "«temen dirêj» ya’nî «omr-e derâz»."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "تەمەن درێژ",
+                "hawar": "temen dirêj"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زەماوەند",
+                "hawar": "zemawend"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دڵخۆش",
+                "hawar": "dilxoş"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l3-e6",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l01-v2"
+          ],
+          "promptText": {
+            "de": "Bräutigam",
+            "en": "groom",
+            "tr": "damat",
+            "fa": "داماد",
+            "fa_hawar": "dâmâd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زاوا“ (zawa) = „Bräutigam“.",
+            "en": "“زاوا” (zawa) = “groom”.",
+            "tr": "“زاوا” (zawa) = “damat”.",
+            "fa": "«زاوا» یعنی «داماد».",
+            "fa_hawar": "«zawa» ya’nî «dâmâd»."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زاوا"
+            ],
+            "hawar": [
+              "zawa"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l3-e7",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "de": "Geschenk und Ring",
+            "en": "Gift and ring",
+            "tr": "Hediye ve yüzük",
+            "fa": "هدیه و انگشتر",
+            "fa_hawar": "Hedye va angoştar"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„دیاری و ئەنگوستیلە“ = Geschenk und Ring.",
+            "en": "“دیاری و ئەنگوستیلە” = Gift and ring.",
+            "tr": "“دیاری و ئەنگوستیلە” = Hediye ve yüzük.",
+            "fa": "«دیاری و ئەنگوستیلە» یعنی هدیه و انگشتر.",
+            "fa_hawar": "«Diyarî u engustîle» ya’nî hedye va angoştar."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "دیاری",
+              "و",
+              "ئەنگوستیلە"
+            ],
+            "hawar": [
+              "Diyarî",
+              "u",
+              "engustîle"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "نەخۆش",
+              "کۆن"
+            ],
+            "hawar": [
+              "nexweş",
+              "kon"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l3-e8",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l01-v3"
+          ],
+          "promptText": {
+            "arabic": "زەماوەند",
+            "hawar": "zemawend"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„زەماوەند“ (zemawend) = „Hochzeitsfeier“.",
+            "en": "“زەماوەند” (zemawend) = “wedding celebration”.",
+            "tr": "“زەماوەند” (zemawend) = “düğün”.",
+            "fa": "«زەماوەند» یعنی «جشن عروسی».",
+            "fa_hawar": "«zemawend» ya’nî «caşn-e arûsî»."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "glücklich / froh",
+                "en": "happy / glad",
+                "tr": "mutlu",
+                "fa": "دل‌خوش / شاد",
+                "fa_hawar": "delxoş / şâd"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hochzeitsfeier",
+                "en": "wedding celebration",
+                "tr": "düğün",
+                "fa": "جشن عروسی",
+                "fa_hawar": "caşn-e arûsî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u20-l3-e9",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l01-v3",
+            "s-u20-l02-v2",
+            "s-u20-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„دڵخۆش“ (dilxoş) = „glücklich / froh“.",
+            "en": "“دڵخۆش” (dilxoş) = “happy / glad”.",
+            "tr": "“دڵخۆش” (dilxoş) = “mutlu”.",
+            "fa": "«دڵخۆش» یعنی «دل‌خوش / شاد».",
+            "fa_hawar": "«dilxoş» ya’nî «delxoş / şâd»."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "زەماوەند",
+                "hawar": "zemawend"
+              },
+              "translation": {
+                "de": "Hochzeitsfeier",
+                "en": "wedding celebration",
+                "tr": "düğün",
+                "fa": "جشن عروسی",
+                "fa_hawar": "caşn-e arûsî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "تەمەن درێژ",
+                "hawar": "temen dirêj"
+              },
+              "translation": {
+                "de": "langes Leben (Wunsch)",
+                "en": "long life (blessing)",
+                "tr": "uzun ömürlü",
+                "fa": "عمر دراز",
+                "fa_hawar": "omr-e derâz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دڵخۆش",
+                "hawar": "dilxoş"
+              },
+              "translation": {
+                "de": "glücklich / froh",
+                "en": "happy / glad",
+                "tr": "mutlu",
+                "fa": "دل‌خوش / شاد",
+                "fa_hawar": "delxoş / şâd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l02-v3"
+          ],
+          "promptText": {
+            "de": "glücklich / froh",
+            "en": "happy / glad",
+            "tr": "mutlu",
+            "fa": "دل‌خوش / شاد",
+            "fa_hawar": "delxoş / şâd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دڵخۆش“ (dilxoş) = „glücklich / froh“.",
+            "en": "“دڵخۆش” (dilxoş) = “happy / glad”.",
+            "tr": "“دڵخۆش” (dilxoş) = “mutlu”.",
+            "fa": "«دڵخۆش» یعنی «دل‌خوش / شاد».",
+            "fa_hawar": "«dilxoş» ya’nî «delxoş / şâd»."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دڵخۆش"
+            ],
+            "hawar": [
+              "dilxoş"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u20-l4",
+      "unitId": "s-u20",
+      "order": 4,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Kultur- & Wortschatzwiederholung",
+        "en": "Mixed culture & vocabulary review",
+        "tr": "Karma kültür ve kelime tekrarı",
+        "fa": "مرور ترکیبی فرهنگ و واژگان",
+        "fa_hawar": "Morûr-e tarkîbî-ye farhang va vâjegân"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u20-l01-v1",
+        "s-u20-l01-v4",
+        "s-u20-l01-v6",
+        "s-u20-l02-v1",
+        "s-u20-l02-v4",
+        "s-u20-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u20-l4-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "بووک",
+            "hawar": "bûk"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) bedeutet „Braut“.",
+            "en": "“بووک” (bûk) means “bride”.",
+            "tr": "“بووک” (bûk) “gelin” demektir.",
+            "fa": "«بووک» به معنی «عروس» است.",
+            "fa_hawar": "«bûk» be ma’nî-ye «arûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Geschenk",
+                "en": "gift / present",
+                "tr": "hediye",
+                "fa": "هدیه",
+                "fa_hawar": "hedye"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Nachbar/in",
+                "en": "neighbor",
+                "tr": "komşu",
+                "fa": "همسایه",
+                "fa_hawar": "hamsâye"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l4-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "s-u20-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "بووک",
+            "hawar": "bûk"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) bedeutet „Braut“.",
+            "en": "“بووک” (bûk) means “bride”.",
+            "tr": "“بووک” (bûk) “gelin” demektir.",
+            "fa": "«بووک» به معنی «عروس» است.",
+            "fa_hawar": "«bûk» be ma’nî-ye «arûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Geschenk",
+                "en": "gift / present",
+                "tr": "hediye",
+                "fa": "هدیه",
+                "fa_hawar": "hedye"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Nachbar/in",
+                "en": "neighbor",
+                "tr": "komşu",
+                "fa": "همسایه",
+                "fa_hawar": "hamsâye"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l4-e3",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l01-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l01_w04.mp3",
+            "ttsFallbackText": "diyarî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دیاری",
+            "hawar": "diyarî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دیاری“ (diyarî) bedeutet „Geschenk“.",
+            "en": "“دیاری” (diyarî) means “gift / present”.",
+            "tr": "“دیاری” (diyarî) “hediye” demektir.",
+            "fa": "«دیاری» به معنی «هدیه» است.",
+            "fa_hawar": "«diyarî» be ma’nî-ye «hedye» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دیاری",
+                "hawar": "diyarî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دراوسێ",
+                "hawar": "dirawsê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پیرۆز بێت",
+                "hawar": "pîroz bêt"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u20-l4-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l01-v1",
+            "s-u20-l01-v4",
+            "s-u20-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بووک“ (bûk) bedeutet „Braut“.",
+            "en": "“بووک” (bûk) means “bride”.",
+            "tr": "“بووک” (bûk) “gelin” demektir.",
+            "fa": "«بووک» به معنی «عروس» است.",
+            "fa_hawar": "«bûk» be ma’nî-ye «arûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بووک",
+                "hawar": "bûk"
+              },
+              "translation": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دیاری",
+                "hawar": "diyarî"
+              },
+              "translation": {
+                "de": "Geschenk",
+                "en": "gift / present",
+                "tr": "hediye",
+                "fa": "هدیه",
+                "fa_hawar": "hedye"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دراوسێ",
+                "hawar": "dirawsê"
+              },
+              "translation": {
+                "de": "Nachbar/in",
+                "en": "neighbor",
+                "tr": "komşu",
+                "fa": "همسایه",
+                "fa_hawar": "hamsâye"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l4-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l01-v6"
+          ],
+          "promptText": {
+            "de": "Nachbar/in",
+            "en": "neighbor",
+            "tr": "komşu",
+            "fa": "همسایه",
+            "fa_hawar": "hamsâye"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دراوسێ“ (dirawsê) bedeutet „Nachbar/in“.",
+            "en": "“دراوسێ” (dirawsê) means “neighbor”.",
+            "tr": "“دراوسێ” (dirawsê) “komşu” demektir.",
+            "fa": "«دراوسێ» به معنی «همسایه» است.",
+            "fa_hawar": "«dirawsê» be ma’nî-ye «hamsâye» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دراوسێ"
+            ],
+            "hawar": [
+              "dirawsê"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l4-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "پیرۆز بێت",
+            "hawar": "pîroz bêt"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„پیرۆز بێت“ (pîroz bêt) bedeutet „Herzlichen Glückwunsch! / Gesegnet sei…“.",
+            "en": "“پیرۆز بێت” (pîroz bêt) means “Congratulations!”.",
+            "tr": "“پیرۆز بێت” (pîroz bêt) “Kutlu olsun! / Tebrikler!” demektir.",
+            "fa": "«پیرۆز بێت» به معنی «مبارک باد!» است.",
+            "fa_hawar": "«pîroz bêt» be ma’nî-ye «Mobârak bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Feier / Fest",
+                "en": "celebration / party",
+                "tr": "kutlama / tören",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Braut",
+                "en": "bride",
+                "tr": "gelin",
+                "fa": "عروس",
+                "fa_hawar": "arûs"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u20-l4-e7",
+          "type": "listening",
+          "vocabIds": [
+            "s-u20-l02-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u20_l02_w04.mp3",
+            "ttsFallbackText": "aheng",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "ئاهەنگ",
+            "hawar": "aheng"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ئاهەنگ“ (aheng) bedeutet „Feier / Fest“.",
+            "en": "“ئاهەنگ” (aheng) means “celebration / party”.",
+            "tr": "“ئاهەنگ” (aheng) “kutlama / tören” demektir.",
+            "fa": "«ئاهەنگ» به معنی «جشن» است.",
+            "fa_hawar": "«aheng» be ma’nî-ye «caşn» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "پیرۆز بێت",
+                "hawar": "pîroz bêt"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "هیوای بەختەوەری",
+                "hawar": "hîway bextewerî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "ئاهەنگ",
+                "hawar": "aheng"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u20-l4-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u20-l02-v1",
+            "s-u20-l02-v4",
+            "s-u20-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ئاهەنگ“ (aheng) bedeutet „Feier / Fest“.",
+            "en": "“ئاهەنگ” (aheng) means “celebration / party”.",
+            "tr": "“ئاهەنگ” (aheng) “kutlama / tören” demektir.",
+            "fa": "«ئاهەنگ» به معنی «جشن» است.",
+            "fa_hawar": "«aheng» be ma’nî-ye «caşn» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "پیرۆز بێت",
+                "hawar": "pîroz bêt"
+              },
+              "translation": {
+                "de": "Herzlichen Glückwunsch! / Gesegnet sei…",
+                "en": "Congratulations!",
+                "tr": "Kutlu olsun! / Tebrikler!",
+                "fa": "مبارک باد!",
+                "fa_hawar": "Mobârak bâd!"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "ئاهەنگ",
+                "hawar": "aheng"
+              },
+              "translation": {
+                "de": "Feier / Fest",
+                "en": "celebration / party",
+                "tr": "kutlama / tören",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "هیوای بەختەوەری",
+                "hawar": "hîway bextewerî"
+              },
+              "translation": {
+                "de": "Wünsche für Glück / Wohlergehen",
+                "en": "wishes of happiness",
+                "tr": "mutluluk dileği",
+                "fa": "آرزوی خوشبختی",
+                "fa_hawar": "ârezû-ye xoşbaxtî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u20-l4-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u20-l02-v1"
+          ],
+          "promptText": {
+            "de": "Herzlichen Glückwunsch an Familie und Freunde!",
+            "en": "Congratulations to family and friends!",
+            "tr": "Aileye ve arkadaşlara tebrikler!",
+            "fa": "به خانواده و دوستان تبریک!",
+            "fa_hawar": "Be xânevâde va dûstân tabrîk!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„پیرۆز بێت لە خێزان و هاوڕێکان!“ = Glückwunsch an Familie und Freunde!",
+            "en": "“پیرۆز بێت لە خێزان و هاوڕێکان!” = Congratulations to family and friends!",
+            "tr": "“پیرۆز بێت لە خێزان و هاوڕێکان!” = Tebrikler!",
+            "fa": "«پیرۆز بێت لە خێزان و هاوڕێکان» یعنی مبارک باد بر خانواده و دوستان.",
+            "fa_hawar": "«Pîroz bêt le xêzan u hawrêkan» ya’nî mobârak bâd bar xânevâde va dûstân."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "پیرۆز بێت",
+              "لە",
+              "خێزان و هاوڕێکان"
+            ],
+            "hawar": [
+              "Pîroz bêt",
+              "le",
+              "xêzan u hawrêkan"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "ئەنگوستیلە",
+              "نان"
+            ],
+            "hawar": [
+              "engustîle",
+              "nan"
+            ]
+          }
+        },
+        {
+          "id": "s-u20-l4-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u20-l02-v6"
+          ],
+          "promptText": {
+            "de": "Wünsche für Glück / Wohlergehen",
+            "en": "wishes of happiness",
+            "tr": "mutluluk dileği",
+            "fa": "آرزوی خوشبختی",
+            "fa_hawar": "ârezû-ye xoşbaxtî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„هیوای بەختەوەری“ (hîway bextewerî) bedeutet „Wünsche für Glück / Wohlergehen“.",
+            "en": "“هیوای بەختەوەری” (hîway bextewerî) means “wishes of happiness”.",
+            "tr": "“هیوای بەختەوەری” (hîway bextewerî) “mutluluk dileği” demektir.",
+            "fa": "«هیوای بەختەوەری» به معنی «آرزوی خوشبختی» است.",
+            "fa_hawar": "«hîway bextewerî» be ma’nî-ye «ârezû-ye xoşbaxtî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "هیوای بەختەوەری"
+            ],
+            "hawar": [
+              "hîway bextewerî"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

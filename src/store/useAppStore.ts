@@ -5,6 +5,7 @@ import { DialectId, ScriptType, SourceLanguage } from '../types/content';
 import { AppProgressState, DailyGoalMinutes, UserProfile } from '../types/progress';
 import { scheduleSrsCorrect, scheduleSrsMistake } from '../engine/srs';
 import { setAppLanguage } from '../i18n';
+import { saveLocalProgress } from '../services/localAuthSync';
 
 function getTodayDateString(): string {
   return new Date().toISOString().slice(0, 10);
@@ -25,6 +26,12 @@ const INITIAL_PROGRESS_STATE: AppProgressState = {
   sourceLanguage: 'de',
   activeDialect: 'kurmanci',
   soraniScript: 'arabic',
+  persianScript: 'arabic',
+  localAuthToken: null,
+  localAuthEmail: null,
+  localAuthSkipped: false,
+  soundEffectsEnabled: true,
+  themePreference: 'system',
   dailyGoalMinutes: 10,
   fontScale: 1.0,
   xp: 0,
@@ -65,6 +72,11 @@ interface AppStore extends AppProgressState {
   setSourceLanguage: (lang: SourceLanguage) => void;
   setActiveDialect: (dialect: DialectId) => void;
   setSoraniScript: (script: ScriptType) => void;
+  setPersianScript: (script: ScriptType) => void;
+  setLocalAuth: (token: string, email: string, progress: Record<string, unknown> | null) => void;
+  skipLocalAuth: () => void;
+  setSoundEffectsEnabled: (enabled: boolean) => void;
+  setThemePreference: (pref: 'system' | 'light' | 'dark') => void;
   toggleSoraniScript: () => void;
   setDailyGoalMinutes: (minutes: DailyGoalMinutes) => void;
   setFontScale: (scale: number) => void;
@@ -101,13 +113,29 @@ export const useAppStore = create<AppStore>()(
       },
 
       setSourceLanguage: (lang) => {
-        setAppLanguage(lang);
+        setAppLanguage(lang, get().persianScript);
         set({ sourceLanguage: lang });
       },
 
       setActiveDialect: (dialect) => set({ activeDialect: dialect }),
 
       setSoraniScript: (script) => set({ soraniScript: script }),
+      setLocalAuth: (token, email, progress) => {
+        if (progress && typeof progress === 'object') {
+          set({ ...progress, localAuthToken: token, localAuthEmail: email, localAuthSkipped: false } as Partial<AppStore>);
+          const next = get();
+          setAppLanguage(next.sourceLanguage, next.persianScript);
+        } else {
+          set({ localAuthToken: token, localAuthEmail: email, localAuthSkipped: false });
+        }
+      },
+      skipLocalAuth: () => set({ localAuthSkipped: true }),
+      setSoundEffectsEnabled: (enabled) => set({ soundEffectsEnabled: enabled }),
+      setThemePreference: (pref) => set({ themePreference: pref }),
+      setPersianScript: (script) => {
+        setAppLanguage(get().sourceLanguage, script);
+        set({ persianScript: script });
+      },
 
       toggleSoraniScript: () =>
         set((state) => ({
@@ -207,9 +235,15 @@ export const useAppStore = create<AppStore>()(
       storage: createJSONStorage(() => AsyncStorage),
       onRehydrateStorage: () => (state) => {
         if (state?.sourceLanguage) {
-          setAppLanguage(state.sourceLanguage);
+          setAppLanguage(state.sourceLanguage, state.persianScript ?? "arabic");
         }
       },
     }
   )
 );
+
+useAppStore.subscribe((state) => {
+  if (state.localAuthToken) {
+    saveLocalProgress(state.localAuthToken, JSON.parse(JSON.stringify(state)));
+  }
+});

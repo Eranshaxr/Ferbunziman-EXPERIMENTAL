@@ -1,0 +1,2374 @@
+{
+  "id": "k-u19",
+  "courseId": "kurmanci-a1",
+  "order": 19,
+  "chapter": "culture",
+  "title": {
+    "de": "Musik, Tanz & Geschichten",
+    "en": "Music, Dance & Stories",
+    "tr": "Müzik, Dans ve Hikâyeler",
+    "fa": "موسیقی، رقص و داستان",
+    "fa_hawar": "Mûsîqî, raqs va dâstân"
+  },
+  "description": {
+    "de": "Traditionelle Instrumente, Kreistanz (Govend), Gesang und Dengbêj-Erzählkunst.",
+    "en": "Traditional instruments, circle dance (Govend), singing, and Dengbêj storytelling.",
+    "tr": "Geleneksel çalgılar, halay (Govend), şarkı ve Dengbêj sözlü anlatımı.",
+    "fa": "سازهای سنتی، رقص گروهی (گۆڤەند)، آواز و داستان‌سرایی به کرمانجی.",
+    "fa_hawar": "Sâz-hâ-ye sonnatî, raqs-e gorûhî, âvâz va dâstânsarâyî be Kormancî."
+  },
+  "icon": "drum",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: „Dengê te xweş be!“ (Lob für Gesang/Vortrag)",
+      "en": "Grammar: Praising Music & Singing",
+      "tr": "Dilbilgisi: Müzik ve Övgü",
+      "fa": "نکته دستوری: ستایش صدا و هنر",
+      "fa_hawar": "Nokte-ye dastûrî: Setâyeş-e sedâ"
+    },
+    "summary": {
+      "de": "„Dengê te xweş be!“ bedeutet wörtlich „deine Stimme möge angenehm sein“ und drückt Anerkennung für Gesang oder Dengbêj-Vortrag aus.",
+      "en": "“Dengê te xweş be!” literally means “may your voice be pleasant” and praises a singer or storyteller.",
+      "tr": "“Dengê te xweş be!” “Sesine / ağzına sağlık” anlamında övgüdür.",
+      "fa": "برای ستایش صدای خواننده و داستان‌گو به کار می‌رود.",
+      "fa_hawar": "«Dengê te xweş be» ya’nî «sedâyat xoş bâd» barâye setâyeş-e âvâz."
+    },
+    "reviewStatus": "unverified"
+  },
+  "cultureCard": {
+    "title": {
+      "de": "Wusstest du? Govend & Dengbêj",
+      "en": "Did you know? Govend & Dengbêj",
+      "tr": "Biliyor muydunuz? Govend ve Dengbêj",
+      "fa": "آیا می‌دانستید؟ رقص گروهی و قصه‌گویی",
+      "fa_hawar": "Âyâ mîdânestîd? Raqs va qessegûyî"
+    },
+    "body": {
+      "de": "Gemeinschaftliche Kreistänze (im Kurmanci „Govend“ oder „Dîlan“, im Sorani oft „Helperrkê“) und die mündliche Erzähl- und Gesangskunst der „Dengbêj“ bewahren Rhythmus und Geschichten über Generationen; Schritte und Melodien unterscheiden sich je nach Landschaft.",
+      "en": "Communal circle dances (“Govend” / “Dîlan” in Kurmanji, often “Helperrkê” in Sorani) and Dengbêj oral storytelling carry rhythm and memory, with steps and melodies varying across regions.",
+      "tr": "Toplu halk oyunları (Kurmanci’de “Govend”, Sorani’de sıkça “Helperrkê”) ve Dengbêj sözlü anlatım geleneği yöreye göre farklı ezgi ve adımlara sahiptir.",
+      "fa": "رقص گروهی و هنر شفاهی دنگبێژ در روایت داستان‌ها و آوازهای کهن از آیین‌های دیرینه هستند و آهنگ و گام‌های آن‌ها در هر منطقه تفاوت دارد.",
+      "fa_hawar": "Raqs-e gorûhî va honar-e şafâhî-ye dângbêj az âyîn-hâ-ye dîrîne hastand va âhang-hâ dar har mantaqe tafâvot dârand."
+    },
+    "reviewStatus": "unverified",
+    "factCheckNote": "Quelle prüfen – regionale Unterschiede bei Tanz & Dengbêj-Tradition"
+  },
+  "lessons": [
+    {
+      "id": "k-u19-l1",
+      "unitId": "k-u19",
+      "order": 1,
+      "title": {
+        "de": "Musik & Instrumente",
+        "en": "Music & Instruments",
+        "tr": "Müzik ve Çalgılar",
+        "fa": "موسیقی و سازها",
+        "fa_hawar": "Mûsîqî va sâz-hâ"
+      },
+      "subtitle": {
+        "de": "dahol, stran, def, bilûr, deng",
+        "en": "dahol, stran, def, bilûr, deng",
+        "tr": "dahol, stran, def, bilûr, deng",
+        "fa": "دهل، ترانه، دف، نی، صدا",
+        "fa_hawar": "dahol, stran, def, bilûr, deng"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u19-l01-v1",
+        "k-u19-l01-v2",
+        "k-u19-l01-v3",
+        "k-u19-l01-v4",
+        "k-u19-l01-v5",
+        "k-u19-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u19-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "dahol"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Lied / Gesang",
+                "en": "song / singing",
+                "tr": "şarkı",
+                "fa": "ترانه",
+                "fa_hawar": "tarâne"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Rahmentrommel (Daf)",
+                "en": "frame drum (daf)",
+                "tr": "def",
+                "fa": "دف",
+                "fa_hawar": "daf"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l1-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "dahol"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "drum",
+              "label": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Lied / Gesang",
+                "en": "song / singing",
+                "tr": "şarkı",
+                "fa": "ترانه",
+                "fa_hawar": "tarâne"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Rahmentrommel (Daf)",
+                "en": "frame drum (daf)",
+                "tr": "def",
+                "fa": "دف",
+                "fa_hawar": "daf"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l1-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l01_w02.mp3",
+            "ttsFallbackText": "stran",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "stran"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„stran“ bedeutet „Lied / Gesang“.",
+            "en": "“stran” means “song / singing”.",
+            "tr": "“stran” “şarkı” demektir.",
+            "fa": "این واژه به معنی «ترانه» است.",
+            "fa_hawar": "«stran» be ma’nî-ye «tarâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "stran"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "def"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "bilûr"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l1-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l01-v1",
+            "k-u19-l01-v2",
+            "k-u19-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "dahol"
+              },
+              "translation": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "stran"
+              },
+              "translation": {
+                "de": "Lied / Gesang",
+                "en": "song / singing",
+                "tr": "şarkı",
+                "fa": "ترانه",
+                "fa_hawar": "tarâne"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "def"
+              },
+              "translation": {
+                "de": "Rahmentrommel (Daf)",
+                "en": "frame drum (daf)",
+                "tr": "def",
+                "fa": "دف",
+                "fa_hawar": "daf"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l1-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l01-v3"
+          ],
+          "promptText": {
+            "de": "Rahmentrommel (Daf)",
+            "en": "frame drum (daf)",
+            "tr": "def",
+            "fa": "دف",
+            "fa_hawar": "daf"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„def“ bedeutet „Rahmentrommel (Daf)“.",
+            "en": "“def” means “frame drum (daf)”.",
+            "tr": "“def” “def” demektir.",
+            "fa": "این واژه به معنی «دف» است.",
+            "fa_hawar": "«def» be ma’nî-ye «daf» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "def",
+              "erbane"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l1-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "bilûr"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„bilûr“ bedeutet „Hirtenflöte“.",
+            "en": "“bilûr” means “shepherd flute”.",
+            "tr": "“bilûr” “kaval / flüt” demektir.",
+            "fa": "این واژه به معنی «نی سنتی» است.",
+            "fa_hawar": "«bilûr» be ma’nî-ye «ney-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stimme / Klang",
+                "en": "voice / sound",
+                "tr": "ses",
+                "fa": "صدا",
+                "fa_hawar": "sedâ"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hirtenflöte",
+                "en": "shepherd flute",
+                "tr": "kaval / flüt",
+                "fa": "نی سنتی",
+                "fa_hawar": "ney-e sonnatî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u19-l1-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l01_w05.mp3",
+            "ttsFallbackText": "deng",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "deng"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„deng“ bedeutet „Stimme / Klang“.",
+            "en": "“deng” means “voice / sound”.",
+            "tr": "“deng” “ses” demektir.",
+            "fa": "این واژه به معنی «صدا» است.",
+            "fa_hawar": "«deng» be ma’nî-ye «sedâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "bilûr"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "guhdarî kirin"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "deng"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u19-l1-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l01-v4",
+            "k-u19-l01-v5",
+            "k-u19-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„deng“ bedeutet „Stimme / Klang“.",
+            "en": "“deng” means “voice / sound”.",
+            "tr": "“deng” “ses” demektir.",
+            "fa": "این واژه به معنی «صدا» است.",
+            "fa_hawar": "«deng» be ma’nî-ye «sedâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "bilûr"
+              },
+              "translation": {
+                "de": "Hirtenflöte",
+                "en": "shepherd flute",
+                "tr": "kaval / flüt",
+                "fa": "نی سنتی",
+                "fa_hawar": "ney-e sonnatî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "deng"
+              },
+              "translation": {
+                "de": "Stimme / Klang",
+                "en": "voice / sound",
+                "tr": "ses",
+                "fa": "صدا",
+                "fa_hawar": "sedâ"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "guhdarî kirin"
+              },
+              "translation": {
+                "de": "zuhören",
+                "en": "to listen",
+                "tr": "dinlemek",
+                "fa": "گوش دادن",
+                "fa_hawar": "gûş dâdan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l1-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich höre Musik",
+            "en": "I listen to music",
+            "tr": "Müzik dinliyorum",
+            "fa": "به موسیقی گوش می‌دهم",
+            "fa_hawar": "Be mûsîqî gûş mîdeham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez guhdariya mûzîkê dikim“ = Ich höre Musik zu.",
+            "en": "“Ez guhdariya mûzîkê dikim” = I listen to music.",
+            "tr": "“Ez guhdariya mûzîkê dikim” = Müzik dinliyorum.",
+            "fa": "یعنی به موسیقی گوش می‌دهم.",
+            "fa_hawar": "«Ez guhdariya mûzîkê dikim» ya’nî be mûsîqî gûş mîdeham."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "guhdariya",
+              "mûzîkê dikim"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "razêm",
+              "pêlav"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l01-v6"
+          ],
+          "promptText": {
+            "de": "zuhören",
+            "en": "to listen",
+            "tr": "dinlemek",
+            "fa": "گوش دادن",
+            "fa_hawar": "gûş dâdan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„guhdarî kirin“ bedeutet „zuhören“.",
+            "en": "“guhdarî kirin” means “to listen”.",
+            "tr": "“guhdarî kirin” “dinlemek” demektir.",
+            "fa": "این واژه به معنی «گوش دادن» است.",
+            "fa_hawar": "«guhdarî kirin» be ma’nî-ye «gûş dâdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "guhdarî kirin",
+              "guh dan"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u19-l2",
+      "unitId": "k-u19",
+      "order": 2,
+      "title": {
+        "de": "Tanz & Geschichten",
+        "en": "Dance & Stories",
+        "tr": "Dans ve Hikâyeler",
+        "fa": "رقص و داستان‌ها",
+        "fa_hawar": "Raqs va dâstân-hâ"
+      },
+      "subtitle": {
+        "de": "govend, çîrok, dengbêj, dengê te xweş be",
+        "en": "govend, çîrok, dengbêj, dengê te xweş be",
+        "tr": "govend, çîrok, dengbêj, dengê te xweş be",
+        "fa": "رقص گروهی، داستان، دنگبێژ، صدایت خوش باد",
+        "fa_hawar": "govend, çîrok, dengbêj, dengê te xweş be"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u19-l02-v1",
+        "k-u19-l02-v2",
+        "k-u19-l02-v3",
+        "k-u19-l02-v4",
+        "k-u19-l02-v5",
+        "k-u19-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u19-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "govend"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„govend“ bedeutet „Kreistanz (Govend)“.",
+            "en": "“govend” means “circle dance”.",
+            "tr": "“govend” “halay” demektir.",
+            "fa": "این واژه به معنی «رقص گروهی» است.",
+            "fa_hawar": "«govend» be ma’nî-ye «raqs-e gorûhî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Geschichte / Erzählung",
+                "en": "story / tale",
+                "tr": "hikâye / masal",
+                "fa": "داستان",
+                "fa_hawar": "dâstân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Erzähler/in & Sänger/in",
+                "en": "oral storyteller & singer",
+                "tr": "dengbêj / anlatıcı",
+                "fa": "قصه‌گو و آوازخوان",
+                "fa_hawar": "qessegû va âvâzxân"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l2-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "govend"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„govend“ bedeutet „Kreistanz (Govend)“.",
+            "en": "“govend” means “circle dance”.",
+            "tr": "“govend” “halay” demektir.",
+            "fa": "این واژه به معنی «رقص گروهی» است.",
+            "fa_hawar": "«govend» be ma’nî-ye «raqs-e gorûhî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "drum",
+              "label": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Geschichte / Erzählung",
+                "en": "story / tale",
+                "tr": "hikâye / masal",
+                "fa": "داستان",
+                "fa_hawar": "dâstân"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Erzähler/in & Sänger/in",
+                "en": "oral storyteller & singer",
+                "tr": "dengbêj / anlatıcı",
+                "fa": "قصه‌گو و آوازخوان",
+                "fa_hawar": "qessegû va âvâzxân"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l2-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l02_w02.mp3",
+            "ttsFallbackText": "çîrok",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "çîrok"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„çîrok“ bedeutet „Geschichte / Erzählung“.",
+            "en": "“çîrok” means “story / tale”.",
+            "tr": "“çîrok” “hikâye / masal” demektir.",
+            "fa": "این واژه به معنی «داستان» است.",
+            "fa_hawar": "«çîrok» be ma’nî-ye «dâstân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "çîrok"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "dengbêj"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "dîlan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l2-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l02-v1",
+            "k-u19-l02-v2",
+            "k-u19-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„govend“ bedeutet „Kreistanz (Govend)“.",
+            "en": "“govend” means “circle dance”.",
+            "tr": "“govend” “halay” demektir.",
+            "fa": "این واژه به معنی «رقص گروهی» است.",
+            "fa_hawar": "«govend» be ma’nî-ye «raqs-e gorûhî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "govend"
+              },
+              "translation": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "çîrok"
+              },
+              "translation": {
+                "de": "Geschichte / Erzählung",
+                "en": "story / tale",
+                "tr": "hikâye / masal",
+                "fa": "داستان",
+                "fa_hawar": "dâstân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "dengbêj"
+              },
+              "translation": {
+                "de": "Erzähler/in & Sänger/in",
+                "en": "oral storyteller & singer",
+                "tr": "dengbêj / anlatıcı",
+                "fa": "قصه‌گو و آوازخوان",
+                "fa_hawar": "qessegû va âvâzxân"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l2-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l02-v3"
+          ],
+          "promptText": {
+            "de": "Erzähler/in & Sänger/in",
+            "en": "oral storyteller & singer",
+            "tr": "dengbêj / anlatıcı",
+            "fa": "قصه‌گو و آوازخوان",
+            "fa_hawar": "qessegû va âvâzxân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dengbêj“ bedeutet „Erzähler/in & Sänger/in“.",
+            "en": "“dengbêj” means “oral storyteller & singer”.",
+            "tr": "“dengbêj” “dengbêj / anlatıcı” demektir.",
+            "fa": "این واژه به معنی «قصه‌گو و آوازخوان» است.",
+            "fa_hawar": "«dengbêj» be ma’nî-ye «qessegû va âvâzxân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dengbêj",
+              "çîrokbêj"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l2-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "dîlan"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„dîlan“ bedeutet „Festtanz / Fröhlichkeit“.",
+            "en": "“dîlan” means “festivity / circle dance”.",
+            "tr": "“dîlan” “şenlik” demektir.",
+            "fa": "این واژه به معنی «جشن و پایکوبی» است.",
+            "fa_hawar": "«dîlan» be ma’nî-ye «caşn va pâykûbî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "angenehm / schön",
+                "en": "pleasant / lovely",
+                "tr": "güzel / hoş",
+                "fa": "دلنشین",
+                "fa_hawar": "delneşîn"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Festtanz / Fröhlichkeit",
+                "en": "festivity / circle dance",
+                "tr": "şenlik",
+                "fa": "جشن و پایکوبی",
+                "fa_hawar": "caşn va pâykûbî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u19-l2-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l02_w05.mp3",
+            "ttsFallbackText": "xweş",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "xweş"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„xweş“ bedeutet „angenehm / schön“.",
+            "en": "“xweş” means “pleasant / lovely”.",
+            "tr": "“xweş” “güzel / hoş” demektir.",
+            "fa": "این واژه به معنی «دلنشین» است.",
+            "fa_hawar": "«xweş» be ma’nî-ye «delneşîn» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dîlan"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "dengê te xweş be"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "xweş"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u19-l2-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l02-v4",
+            "k-u19-l02-v5",
+            "k-u19-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„xweş“ bedeutet „angenehm / schön“.",
+            "en": "“xweş” means “pleasant / lovely”.",
+            "tr": "“xweş” “güzel / hoş” demektir.",
+            "fa": "این واژه به معنی «دلنشین» است.",
+            "fa_hawar": "«xweş» be ma’nî-ye «delneşîn» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "dîlan"
+              },
+              "translation": {
+                "de": "Festtanz / Fröhlichkeit",
+                "en": "festivity / circle dance",
+                "tr": "şenlik",
+                "fa": "جشن و پایکوبی",
+                "fa_hawar": "caşn va pâykûbî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "xweş"
+              },
+              "translation": {
+                "de": "angenehm / schön",
+                "en": "pleasant / lovely",
+                "tr": "güzel / hoş",
+                "fa": "دلنشین",
+                "fa_hawar": "delneşîn"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "dengê te xweş be"
+              },
+              "translation": {
+                "de": "Schöne Stimme!",
+                "en": "Lovely voice!",
+                "tr": "Sesine sağlık!",
+                "fa": "صدایت خوش باد!",
+                "fa_hawar": "Sedâyat xoş bâd!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l2-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "de": "Deine Stimme ist schön!",
+            "en": "You have a lovely voice!",
+            "tr": "Sesine sağlık!",
+            "fa": "صدایت خوش باد!",
+            "fa_hawar": "Sedâyat xoş bâd!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Dengê te xweş be!“ = Kompliment für Gesang oder Vortrag.",
+            "en": "“Dengê te xweş be!” = Lovely voice!",
+            "tr": "“Dengê te xweş be!” = Sesine sağlık!",
+            "fa": "یعنی صدایت خوش باد!",
+            "fa_hawar": "«Dengê te xweş be!» ya’nî sedâyat xoş bâd!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Dengê",
+              "te",
+              "xweş be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "berf",
+              "sar"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l02-v6"
+          ],
+          "promptText": {
+            "de": "Schöne Stimme!",
+            "en": "Lovely voice!",
+            "tr": "Sesine sağlık!",
+            "fa": "صدایت خوش باد!",
+            "fa_hawar": "Sedâyat xoş bâd!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dengê te xweş be“ bedeutet „Schöne Stimme!“.",
+            "en": "“dengê te xweş be” means “Lovely voice!”.",
+            "tr": "“dengê te xweş be” “Sesine sağlık!” demektir.",
+            "fa": "این واژه به معنی «صدایت خوش باد!» است.",
+            "fa_hawar": "«dengê te xweş be» be ma’nî-ye «Sedâyat xoş bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dengê te xweş be",
+              "dengê te xweş"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u19-l3",
+      "unitId": "k-u19",
+      "order": 3,
+      "title": {
+        "de": "Kultur-Lektion: Musik & Tanz",
+        "en": "Culture Reading: Music & Dance",
+        "tr": "Kültür Dersi: Müzik ve Dans",
+        "fa": "درس فرهنگ: موسیقی و داستان",
+        "fa_hawar": "Dars-e farhang: Mûsîqî va dâstân"
+      },
+      "subtitle": {
+        "de": "Nivîsa kurt û pirs",
+        "en": "Short reading & questions",
+        "tr": "Kısa metin ve sorular",
+        "fa": "متن کوتاه و پرسش‌ها",
+        "fa_hawar": "Matn-e kûtâh va porseş-hâ"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u19-l01-v1",
+        "k-u19-l01-v2",
+        "k-u19-l01-v3",
+        "k-u19-l02-v1",
+        "k-u19-l02-v2",
+        "k-u19-l02-v3"
+      ],
+      "reviewStatus": "unverified",
+      "readingText": {
+        "title": {
+          "de": "Abend mit Musik und Geschichten",
+          "en": "Evening of Music and Stories",
+          "tr": "Müzik ve Hikâye Akşamı",
+          "fa": "شب موسیقی و داستان",
+          "fa_hawar": "Şab-e mûsîqî va dâstân"
+        },
+        "lines": [
+          {
+            "text": {
+              "hawar": "Di şahiyê de dahol û bilûr tên lêdan."
+            },
+            "translation": {
+              "de": "Bei der Feier spielen große Trommel und Flöte.",
+              "en": "At the celebration drum and flute are played.",
+              "tr": "Şenlikte davul ve kaval çalınır.",
+              "fa": "در جشن، دهل و نی نواخته می‌شود.",
+              "fa_hawar": "Dar caşn dohol va ney navâxte mîşavad."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Mirov destên hev digirin û bi hev re govendê digirin."
+            },
+            "translation": {
+              "de": "Die Menschen tanzen gemeinsam im Kreis.",
+              "en": "People hold hands and dance together in a circle.",
+              "tr": "İnsanlar el ele tutuşup birlikte halay çeker.",
+              "fa": "مردم با هم دست در دست می‌رقصند.",
+              "fa_hawar": "Mardom bâ ham dast dar dast mîraqsand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Paşê dengbêj çîrokeke kevn dibêje."
+            },
+            "translation": {
+              "de": "Danach erzählt ein Dengbêj eine alte Geschichte.",
+              "en": "Then a storyteller shares an old tale.",
+              "tr": "Ardından anlatıcı eski bir hikâye anlatır.",
+              "fa": "سپس قصه‌گو داستانی کهن را بازگو می‌کند.",
+              "fa_hawar": "Sepas qessegû dâstânî kohan râ bâzgû mîkonad."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Guhdar dibêjin: Dengê te xweş be!"
+            },
+            "translation": {
+              "de": "Die Zuhörer sagen: Was für eine schöne Stimme!",
+              "en": "Listeners say: Lovely voice!",
+              "tr": "Dinleyiciler der: Sesine sağlık!",
+              "fa": "شنوندگان می‌گویند: صدایت خوش باد!",
+              "fa_hawar": "Şenavandegân mîgûyand: Sedâyat xoş bâd!"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "k-u19-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "de": "Welche Instrumente erklingen im Text?",
+            "en": "Which instruments play in the reading?",
+            "tr": "Metinde hangi çalgılar çalınır?",
+            "fa": "در متن کدام سازها نواخته می‌شوند؟",
+            "fa_hawar": "Dar matn kodâm sâz-hâ navâxte mîşavand?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Im Text spielen „dahol û bilûr“.",
+            "en": "Drum and flute play at the celebration.",
+            "tr": "Davul ve kaval çalınır.",
+            "fa": "در متن دهل و نی نواخته می‌شوند.",
+            "fa_hawar": "Dar matn dohol va ney navâxte mîşavand."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Trommel (dahol) und Flöte (bilûr)",
+                "en": "Drum and flute",
+                "tr": "Davul ve kaval",
+                "fa": "دهل و نی",
+                "fa_hawar": "Dohol va ney"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Nur ein Zug",
+                "en": "Only a train",
+                "tr": "Sadece bir tren",
+                "fa": "فقط قطار",
+                "fa_hawar": "Faqat qatâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l3-e2",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "de": "Was macht der Erzähler (dengbêj)?",
+            "en": "What does the storyteller do?",
+            "tr": "Anlatıcı ne yapar?",
+            "fa": "قصه‌گو چه می‌کند؟",
+            "fa_hawar": "Qessegû çe mîkonad?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "„Dengbêj çîrokeke kevn dibêje“.",
+            "en": "He shares an old tale.",
+            "tr": "Eski bir hikâye anlatır.",
+            "fa": "قصه‌گو داستانی کهن روایت می‌کند.",
+            "fa_hawar": "Qessegû dâstânî kohan revâyat mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Er kauft ein Ticket",
+                "en": "He buys a ticket",
+                "tr": "Bilet alır",
+                "fa": "بلیت می‌خرد",
+                "fa_hawar": "Belît mîxarad"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Er erzählt eine alte Geschichte",
+                "en": "He tells an old story",
+                "tr": "Eski bir hikâye anlatır",
+                "fa": "داستانی کهن می‌گوید",
+                "fa_hawar": "Dâstânî kohan mîgûyad"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u19-l3-e3",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich höre Musik",
+            "en": "I listen to music",
+            "tr": "Müzik dinliyorum",
+            "fa": "به موسیقی گوش می‌دهم",
+            "fa_hawar": "Be mûsîqî gûş mîdeham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez guhdariya mûzîkê dikim“ = Ich höre Musik zu.",
+            "en": "“Ez guhdariya mûzîkê dikim” = I listen to music.",
+            "tr": "“Ez guhdariya mûzîkê dikim” = Müzik dinliyorum.",
+            "fa": "یعنی به موسیقی گوش می‌دهم.",
+            "fa_hawar": "«Ez guhdariya mûzîkê dikim» ya’nî be mûsîqî gûş mîdeham."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "guhdariya",
+              "mûzîkê dikim"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "razêm",
+              "pêlav"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l3-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l01-v1",
+            "k-u19-l01-v2",
+            "k-u19-l02-v1"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "dahol"
+              },
+              "translation": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "stran"
+              },
+              "translation": {
+                "de": "Lied / Gesang",
+                "en": "song / singing",
+                "tr": "şarkı",
+                "fa": "ترانه",
+                "fa_hawar": "tarâne"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "govend"
+              },
+              "translation": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l3-e5",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l02_w02.mp3",
+            "ttsFallbackText": "çîrok",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "çîrok"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„çîrok“ bedeutet „Geschichte / Erzählung“.",
+            "en": "“çîrok” means “story / tale”.",
+            "tr": "“çîrok” “hikâye / masal” demektir.",
+            "fa": "این واژه به معنی «داستان» است.",
+            "fa_hawar": "«çîrok» be ma’nî-ye «dâstân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "çîrok"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "def"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "dengbêj"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l3-e6",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l01-v2"
+          ],
+          "promptText": {
+            "de": "Lied / Gesang",
+            "en": "song / singing",
+            "tr": "şarkı",
+            "fa": "ترانه",
+            "fa_hawar": "tarâne"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„stran“ bedeutet „Lied / Gesang“.",
+            "en": "“stran” means “song / singing”.",
+            "tr": "“stran” “şarkı” demektir.",
+            "fa": "این واژه به معنی «ترانه» است.",
+            "fa_hawar": "«stran» be ma’nî-ye «tarâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "stran",
+              "kilam"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l3-e7",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "de": "Eine alte Geschichte",
+            "en": "An old story",
+            "tr": "Eski bir hikâye",
+            "fa": "یک داستان کهن",
+            "fa_hawar": "Yek dâstân-e kohan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Çîrokeke kevn“ = eine alte Geschichte.",
+            "en": "“Çîrokeke kevn” = an old story.",
+            "tr": "“Çîrokeke kevn” = eski bir hikâye.",
+            "fa": "یعنی داستانی کهن.",
+            "fa_hawar": "«Çîrokeke kevn» ya’nî dâstânî kohan."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Çîrokeke",
+              "kevn"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "nû",
+              "birinc"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l3-e8",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l01-v3"
+          ],
+          "promptText": {
+            "hawar": "def"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„def“ bedeutet „Rahmentrommel (Daf)“.",
+            "en": "“def” means “frame drum (daf)”.",
+            "tr": "“def” “def” demektir.",
+            "fa": "این واژه به معنی «دف» است.",
+            "fa_hawar": "«def» be ma’nî-ye «daf» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Erzähler/in & Sänger/in",
+                "en": "oral storyteller & singer",
+                "tr": "dengbêj / anlatıcı",
+                "fa": "قصه‌گو و آوازخوان",
+                "fa_hawar": "qessegû va âvâzxân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Rahmentrommel (Daf)",
+                "en": "frame drum (daf)",
+                "tr": "def",
+                "fa": "دف",
+                "fa_hawar": "daf"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u19-l3-e9",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l01-v3",
+            "k-u19-l02-v2",
+            "k-u19-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„dengbêj“ bedeutet „Erzähler/in & Sänger/in“.",
+            "en": "“dengbêj” means “oral storyteller & singer”.",
+            "tr": "“dengbêj” “dengbêj / anlatıcı” demektir.",
+            "fa": "این واژه به معنی «قصه‌گو و آوازخوان» است.",
+            "fa_hawar": "«dengbêj» be ma’nî-ye «qessegû va âvâzxân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "def"
+              },
+              "translation": {
+                "de": "Rahmentrommel (Daf)",
+                "en": "frame drum (daf)",
+                "tr": "def",
+                "fa": "دف",
+                "fa_hawar": "daf"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "çîrok"
+              },
+              "translation": {
+                "de": "Geschichte / Erzählung",
+                "en": "story / tale",
+                "tr": "hikâye / masal",
+                "fa": "داستان",
+                "fa_hawar": "dâstân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "dengbêj"
+              },
+              "translation": {
+                "de": "Erzähler/in & Sänger/in",
+                "en": "oral storyteller & singer",
+                "tr": "dengbêj / anlatıcı",
+                "fa": "قصه‌گو و آوازخوان",
+                "fa_hawar": "qessegû va âvâzxân"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l02-v3"
+          ],
+          "promptText": {
+            "de": "Erzähler/in & Sänger/in",
+            "en": "oral storyteller & singer",
+            "tr": "dengbêj / anlatıcı",
+            "fa": "قصه‌گو و آوازخوان",
+            "fa_hawar": "qessegû va âvâzxân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dengbêj“ bedeutet „Erzähler/in & Sänger/in“.",
+            "en": "“dengbêj” means “oral storyteller & singer”.",
+            "tr": "“dengbêj” “dengbêj / anlatıcı” demektir.",
+            "fa": "این واژه به معنی «قصه‌گو و آوازخوان» است.",
+            "fa_hawar": "«dengbêj» be ma’nî-ye «qessegû va âvâzxân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dengbêj",
+              "çîrokbêj"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u19-l4",
+      "unitId": "k-u19",
+      "order": 4,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Kultur- & Wortschatzwiederholung",
+        "en": "Mixed culture & vocabulary review",
+        "tr": "Karma kültür ve kelime tekrarı",
+        "fa": "مرور ترکیبی فرهنگ و واژگان",
+        "fa_hawar": "Morûr-e tarkîbî-ye farhang va vâjegân"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u19-l01-v1",
+        "k-u19-l01-v4",
+        "k-u19-l01-v6",
+        "k-u19-l02-v1",
+        "k-u19-l02-v4",
+        "k-u19-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u19-l4-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "dahol"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hirtenflöte",
+                "en": "shepherd flute",
+                "tr": "kaval / flüt",
+                "fa": "نی سنتی",
+                "fa_hawar": "ney-e sonnatî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "zuhören",
+                "en": "to listen",
+                "tr": "dinlemek",
+                "fa": "گوش دادن",
+                "fa_hawar": "gûş dâdan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l4-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u19-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "dahol"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "drum",
+              "label": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Hirtenflöte",
+                "en": "shepherd flute",
+                "tr": "kaval / flüt",
+                "fa": "نی سنتی",
+                "fa_hawar": "ney-e sonnatî"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "family",
+              "label": {
+                "de": "zuhören",
+                "en": "to listen",
+                "tr": "dinlemek",
+                "fa": "گوش دادن",
+                "fa_hawar": "gûş dâdan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l4-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l01-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l01_w04.mp3",
+            "ttsFallbackText": "bilûr",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "bilûr"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„bilûr“ bedeutet „Hirtenflöte“.",
+            "en": "“bilûr” means “shepherd flute”.",
+            "tr": "“bilûr” “kaval / flüt” demektir.",
+            "fa": "این واژه به معنی «نی سنتی» است.",
+            "fa_hawar": "«bilûr» be ma’nî-ye «ney-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "bilûr"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "guhdarî kirin"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "govend"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u19-l4-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l01-v1",
+            "k-u19-l01-v4",
+            "k-u19-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„dahol“ bedeutet „große Trommel“.",
+            "en": "“dahol” means “drum”.",
+            "tr": "“dahol” “davul” demektir.",
+            "fa": "این واژه به معنی «دهل» است.",
+            "fa_hawar": "«dahol» be ma’nî-ye «dohol» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "dahol"
+              },
+              "translation": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "bilûr"
+              },
+              "translation": {
+                "de": "Hirtenflöte",
+                "en": "shepherd flute",
+                "tr": "kaval / flüt",
+                "fa": "نی سنتی",
+                "fa_hawar": "ney-e sonnatî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "guhdarî kirin"
+              },
+              "translation": {
+                "de": "zuhören",
+                "en": "to listen",
+                "tr": "dinlemek",
+                "fa": "گوش دادن",
+                "fa_hawar": "gûş dâdan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l4-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l01-v6"
+          ],
+          "promptText": {
+            "de": "zuhören",
+            "en": "to listen",
+            "tr": "dinlemek",
+            "fa": "گوش دادن",
+            "fa_hawar": "gûş dâdan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„guhdarî kirin“ bedeutet „zuhören“.",
+            "en": "“guhdarî kirin” means “to listen”.",
+            "tr": "“guhdarî kirin” “dinlemek” demektir.",
+            "fa": "این واژه به معنی «گوش دادن» است.",
+            "fa_hawar": "«guhdarî kirin» be ma’nî-ye «gûş dâdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "guhdarî kirin",
+              "guh dan"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l4-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "govend"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„govend“ bedeutet „Kreistanz (Govend)“.",
+            "en": "“govend” means “circle dance”.",
+            "tr": "“govend” “halay” demektir.",
+            "fa": "این واژه به معنی «رقص گروهی» است.",
+            "fa_hawar": "«govend» be ma’nî-ye «raqs-e gorûhî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Festtanz / Fröhlichkeit",
+                "en": "festivity / circle dance",
+                "tr": "şenlik",
+                "fa": "جشن و پایکوبی",
+                "fa_hawar": "caşn va pâykûbî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "große Trommel",
+                "en": "drum",
+                "tr": "davul",
+                "fa": "دهل",
+                "fa_hawar": "dohol"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u19-l4-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u19-l02-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u19_l02_w04.mp3",
+            "ttsFallbackText": "dîlan",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "dîlan"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„dîlan“ bedeutet „Festtanz / Fröhlichkeit“.",
+            "en": "“dîlan” means “festivity / circle dance”.",
+            "tr": "“dîlan” “şenlik” demektir.",
+            "fa": "این واژه به معنی «جشن و پایکوبی» است.",
+            "fa_hawar": "«dîlan» be ma’nî-ye «caşn va pâykûbî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "govend"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "dengê te xweş be"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "dîlan"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u19-l4-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u19-l02-v1",
+            "k-u19-l02-v4",
+            "k-u19-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„dîlan“ bedeutet „Festtanz / Fröhlichkeit“.",
+            "en": "“dîlan” means “festivity / circle dance”.",
+            "tr": "“dîlan” “şenlik” demektir.",
+            "fa": "این واژه به معنی «جشن و پایکوبی» است.",
+            "fa_hawar": "«dîlan» be ma’nî-ye «caşn va pâykûbî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "govend"
+              },
+              "translation": {
+                "de": "Kreistanz (Govend)",
+                "en": "circle dance",
+                "tr": "halay",
+                "fa": "رقص گروهی",
+                "fa_hawar": "raqs-e gorûhî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "dîlan"
+              },
+              "translation": {
+                "de": "Festtanz / Fröhlichkeit",
+                "en": "festivity / circle dance",
+                "tr": "şenlik",
+                "fa": "جشن و پایکوبی",
+                "fa_hawar": "caşn va pâykûbî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "dengê te xweş be"
+              },
+              "translation": {
+                "de": "Schöne Stimme!",
+                "en": "Lovely voice!",
+                "tr": "Sesine sağlık!",
+                "fa": "صدایت خوش باد!",
+                "fa_hawar": "Sedâyat xoş bâd!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u19-l4-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u19-l02-v1"
+          ],
+          "promptText": {
+            "de": "Deine Stimme ist schön!",
+            "en": "You have a lovely voice!",
+            "tr": "Sesine sağlık!",
+            "fa": "صدایت خوش باد!",
+            "fa_hawar": "Sedâyat xoş bâd!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Dengê te xweş be!“ = Kompliment für Gesang oder Vortrag.",
+            "en": "“Dengê te xweş be!” = Lovely voice!",
+            "tr": "“Dengê te xweş be!” = Sesine sağlık!",
+            "fa": "یعنی صدایت خوش باد!",
+            "fa_hawar": "«Dengê te xweş be!» ya’nî sedâyat xoş bâd!"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Dengê",
+              "te",
+              "xweş be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "berf",
+              "sar"
+            ]
+          }
+        },
+        {
+          "id": "k-u19-l4-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u19-l02-v6"
+          ],
+          "promptText": {
+            "de": "Schöne Stimme!",
+            "en": "Lovely voice!",
+            "tr": "Sesine sağlık!",
+            "fa": "صدایت خوش باد!",
+            "fa_hawar": "Sedâyat xoş bâd!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dengê te xweş be“ bedeutet „Schöne Stimme!“.",
+            "en": "“dengê te xweş be” means “Lovely voice!”.",
+            "tr": "“dengê te xweş be” “Sesine sağlık!” demektir.",
+            "fa": "این واژه به معنی «صدایت خوش باد!» است.",
+            "fa_hawar": "«dengê te xweş be» be ma’nî-ye «Sedâyat xoş bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dengê te xweş be",
+              "dengê te xweş"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

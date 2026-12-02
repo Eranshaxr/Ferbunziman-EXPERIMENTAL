@@ -1,0 +1,1668 @@
+{
+  "id": "k-u11",
+  "courseId": "kurmanci-a1",
+  "order": 11,
+  "title": {
+    "de": "Körper & Gesundheit",
+    "en": "Body & Health",
+    "tr": "Vücut ve Sağlık",
+    "fa": "بدن و تندرستی",
+    "fa_hawar": "Badan va tandorostî"
+  },
+  "description": {
+    "de": "Körperteile benennen, Schmerzen beschreiben und beim Arzt sprechen.",
+    "en": "Name body parts, describe pain, and speak at the doctor.",
+    "tr": "Vücut bölümleri, ağrı ifade etme ve doktor.",
+    "fa": "نام اعضای بدن، بیان درد و گفتگو نزد پزشک به کرمانجی.",
+    "fa_hawar": "Nâm-e a’zâ-ye badan, bayân-e dard va goftegû nazd-e pezeşk be Kormancî."
+  },
+  "icon": "heart",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Schmerzen ausdrücken",
+      "en": "Grammar: Expressing Pain",
+      "tr": "Dilbilgisi: Ağrı İfade Etme",
+      "fa": "نکته دستوری: بیان درد",
+      "fa_hawar": "Nokte-ye dastûrî: Bayân-e dard"
+    },
+    "summary": {
+      "de": "„Serê min diêşe“ heißt „Mein Kopf tut weh“ (Körperteil + Ezafe + min + diêşe).",
+      "en": "“Serê min diêşe” means “My head hurts” (body part + izafe + min + verb).",
+      "tr": "“Serê min diêşe” “Başım ağrıyor” demektir.",
+      "fa": "برای بیان درد می‌گوییم «سرم درد می‌کند».",
+      "fa_hawar": "«Serê min diêşe» ya’nî «saram dard mîkonad»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "k-u11-l1",
+      "unitId": "k-u11",
+      "order": 1,
+      "title": {
+        "de": "Körperteile",
+        "en": "Body parts",
+        "tr": "Vücut bölümleri",
+        "fa": "اعضای بدن",
+        "fa_hawar": "A’zâ-ye badan"
+      },
+      "subtitle": {
+        "de": "ser, çav, dest, dil, diran, zik",
+        "en": "ser, çav, dest, dil, diran, zik",
+        "tr": "ser, çav, dest, dil, diran, zik",
+        "fa": "سر، چشم، دست، دل، دندان، شکم",
+        "fa_hawar": "ser, çav, dest, dil, diran, zik"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u11-l01-v1",
+        "k-u11-l01-v2",
+        "k-u11-l01-v3",
+        "k-u11-l01-v4",
+        "k-u11-l01-v5",
+        "k-u11-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u11-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u11-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "ser"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ser“ bedeutet „Kopf“.",
+            "en": "“ser” means “head”.",
+            "tr": "“ser” “baş” demektir.",
+            "fa": "این واژه به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Auge",
+                "en": "eye",
+                "tr": "göz",
+                "fa": "چشم",
+                "fa_hawar": "çaşm"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u11-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u11-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u11_l01_w02.mp3",
+            "ttsFallbackText": "çav",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "çav"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„çav“ bedeutet „Auge“.",
+            "en": "“çav” means “eye”.",
+            "tr": "“çav” “göz” demektir.",
+            "fa": "این واژه به معنی «چشم» است.",
+            "fa_hawar": "«çav» be ma’nî-ye «çaşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "çav"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "dest"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "dil"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u11-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u11-l01-v1",
+            "k-u11-l01-v2",
+            "k-u11-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ser“ bedeutet „Kopf“.",
+            "en": "“ser” means “head”.",
+            "tr": "“ser” “baş” demektir.",
+            "fa": "این واژه به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "ser"
+              },
+              "translation": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "çav"
+              },
+              "translation": {
+                "de": "Auge",
+                "en": "eye",
+                "tr": "göz",
+                "fa": "چشم",
+                "fa_hawar": "çaşm"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "dest"
+              },
+              "translation": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u11-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l01-v3"
+          ],
+          "promptText": {
+            "de": "Hand",
+            "en": "hand",
+            "tr": "el",
+            "fa": "دست",
+            "fa_hawar": "dast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dest“ bedeutet „Hand“.",
+            "en": "“dest” means “hand”.",
+            "tr": "“dest” “el” demektir.",
+            "fa": "این واژه به معنی «دست» است.",
+            "fa_hawar": "«dest» be ma’nî-ye «dast» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dest"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u11-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "dil"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„dil“ bedeutet „Herz“.",
+            "en": "“dil” means “heart”.",
+            "tr": "“dil” “kalp / gönül” demektir.",
+            "fa": "این واژه به معنی «دل» است.",
+            "fa_hawar": "«dil» be ma’nî-ye «del» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Zahn",
+                "en": "tooth",
+                "tr": "diş",
+                "fa": "دندان",
+                "fa_hawar": "dandân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Herz",
+                "en": "heart",
+                "tr": "kalp / gönül",
+                "fa": "دل",
+                "fa_hawar": "del"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u11-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u11-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u11_l01_w05.mp3",
+            "ttsFallbackText": "diran",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "diran"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„diran“ bedeutet „Zahn“.",
+            "en": "“diran” means “tooth”.",
+            "tr": "“diran” “diş” demektir.",
+            "fa": "این واژه به معنی «دندان» است.",
+            "fa_hawar": "«diran» be ma’nî-ye «dandân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dil"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "zik"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "diran"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u11-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u11-l01-v4",
+            "k-u11-l01-v5",
+            "k-u11-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„diran“ bedeutet „Zahn“.",
+            "en": "“diran” means “tooth”.",
+            "tr": "“diran” “diş” demektir.",
+            "fa": "این واژه به معنی «دندان» است.",
+            "fa_hawar": "«diran» be ma’nî-ye «dandân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "dil"
+              },
+              "translation": {
+                "de": "Herz",
+                "en": "heart",
+                "tr": "kalp / gönül",
+                "fa": "دل",
+                "fa_hawar": "del"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "diran"
+              },
+              "translation": {
+                "de": "Zahn",
+                "en": "tooth",
+                "tr": "diş",
+                "fa": "دندان",
+                "fa_hawar": "dandân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "zik"
+              },
+              "translation": {
+                "de": "Bauch",
+                "en": "stomach / belly",
+                "tr": "karın",
+                "fa": "شکم",
+                "fa_hawar": "şekam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u11-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u11-l01-v1"
+          ],
+          "promptText": {
+            "de": "Mein Kopf tut weh",
+            "en": "My head hurts",
+            "tr": "Başım ağrıyor",
+            "fa": "سرم درد می‌کند",
+            "fa_hawar": "Saram dard mîkonad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Serê min diêşe“ = Mein Kopf tut weh.",
+            "en": "“Serê min diêşe” = My head hurts.",
+            "tr": "“Serê min diêşe” = Başım ağrıyor.",
+            "fa": "این جمله یعنی «سرم درد می‌کند».",
+            "fa_hawar": "«Serê min diêşe» ya’nî saram dard mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Serê",
+              "min",
+              "diêşe"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "dest",
+              "dil"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l01-v6"
+          ],
+          "promptText": {
+            "de": "Bauch",
+            "en": "stomach / belly",
+            "tr": "karın",
+            "fa": "شکم",
+            "fa_hawar": "şekam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„zik“ bedeutet „Bauch“.",
+            "en": "“zik” means “stomach / belly”.",
+            "tr": "“zik” “karın” demektir.",
+            "fa": "این واژه به معنی «شکم» است.",
+            "fa_hawar": "«zik» be ma’nî-ye «şekam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "zik"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l01-v2"
+          ],
+          "promptText": {
+            "de": "Auge",
+            "en": "eye",
+            "tr": "göz",
+            "fa": "چشم",
+            "fa_hawar": "çaşm"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„çav“ bedeutet „Auge“.",
+            "en": "“çav” means “eye”.",
+            "tr": "“çav” “göz” demektir.",
+            "fa": "این واژه به معنی «چشم» است.",
+            "fa_hawar": "«çav» be ma’nî-ye «çaşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "çav"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u11-l2",
+      "unitId": "k-u11",
+      "order": 2,
+      "title": {
+        "de": "Gesundheit & Arzt",
+        "en": "Health & Doctor",
+        "tr": "Sağlık ve Doktor",
+        "fa": "تندرستی و پزشک",
+        "fa_hawar": "Tandorostî va pezeşk"
+      },
+      "subtitle": {
+        "de": "nexweş, sax, bijîşk, derman, êş",
+        "en": "nexweş, sax, bijîşk, derman, êş",
+        "tr": "nexweş, sax, bijîşk, derman, êş",
+        "fa": "بیمار، تندرست، پزشک، دارو",
+        "fa_hawar": "nexweş, sax, bijîşk, derman, êş"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u11-l02-v1",
+        "k-u11-l02-v2",
+        "k-u11-l02-v3",
+        "k-u11-l02-v4",
+        "k-u11-l02-v5",
+        "k-u11-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u11-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u11-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "nexweş"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„nexweş“ bedeutet „krank“.",
+            "en": "“nexweş” means “sick / ill”.",
+            "tr": "“nexweş” “hasta” demektir.",
+            "fa": "این واژه به معنی «بیمار» است.",
+            "fa_hawar": "«nexweş» be ma’nî-ye «bîmâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "gesund",
+                "en": "healthy",
+                "tr": "sağlıklı",
+                "fa": "تندرست",
+                "fa_hawar": "tandorost"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u11-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u11-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u11_l02_w02.mp3",
+            "ttsFallbackText": "sax",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "sax"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„sax“ bedeutet „gesund“.",
+            "en": "“sax” means “healthy”.",
+            "tr": "“sax” “sağlıklı” demektir.",
+            "fa": "این واژه به معنی «تندرست» است.",
+            "fa_hawar": "«sax» be ma’nî-ye «tandorost» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "sax"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "bijîşk"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "derman"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u11-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u11-l02-v1",
+            "k-u11-l02-v2",
+            "k-u11-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„nexweş“ bedeutet „krank“.",
+            "en": "“nexweş” means “sick / ill”.",
+            "tr": "“nexweş” “hasta” demektir.",
+            "fa": "این واژه به معنی «بیمار» است.",
+            "fa_hawar": "«nexweş» be ma’nî-ye «bîmâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "nexweş"
+              },
+              "translation": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "sax"
+              },
+              "translation": {
+                "de": "gesund",
+                "en": "healthy",
+                "tr": "sağlıklı",
+                "fa": "تندرست",
+                "fa_hawar": "tandorost"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "bijîşk"
+              },
+              "translation": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u11-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l02-v3"
+          ],
+          "promptText": {
+            "de": "Arzt / Ärztin",
+            "en": "doctor",
+            "tr": "doktor",
+            "fa": "پزشک",
+            "fa_hawar": "pezeşk"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„bijîşk“ bedeutet „Arzt / Ärztin“.",
+            "en": "“bijîşk” means “doctor”.",
+            "tr": "“bijîşk” “doktor” demektir.",
+            "fa": "این واژه به معنی «پزشک» است.",
+            "fa_hawar": "«bijîşk» be ma’nî-ye «pezeşk» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "bijîşk"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u11-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "derman"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„derman“ bedeutet „Medikament“.",
+            "en": "“derman” means “medicine”.",
+            "tr": "“derman” “ilaç” demektir.",
+            "fa": "این واژه به معنی «دارو» است.",
+            "fa_hawar": "«derman» be ma’nî-ye «dârû» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Apotheke",
+                "en": "pharmacy",
+                "tr": "eczane",
+                "fa": "داروخانه",
+                "fa_hawar": "dârûxâne"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Medikament",
+                "en": "medicine",
+                "tr": "ilaç",
+                "fa": "دارو",
+                "fa_hawar": "dârû"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u11-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u11-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u11_l02_w05.mp3",
+            "ttsFallbackText": "dermanxane",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "dermanxane"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„dermanxane“ bedeutet „Apotheke“.",
+            "en": "“dermanxane” means “pharmacy”.",
+            "tr": "“dermanxane” “eczane” demektir.",
+            "fa": "این واژه به معنی «داروخانه» است.",
+            "fa_hawar": "«dermanxane» be ma’nî-ye «dârûxâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "derman"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "êş"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "dermanxane"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u11-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u11-l02-v4",
+            "k-u11-l02-v5",
+            "k-u11-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„dermanxane“ bedeutet „Apotheke“.",
+            "en": "“dermanxane” means “pharmacy”.",
+            "tr": "“dermanxane” “eczane” demektir.",
+            "fa": "این واژه به معنی «داروخانه» است.",
+            "fa_hawar": "«dermanxane» be ma’nî-ye «dârûxâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "derman"
+              },
+              "translation": {
+                "de": "Medikament",
+                "en": "medicine",
+                "tr": "ilaç",
+                "fa": "دارو",
+                "fa_hawar": "dârû"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "dermanxane"
+              },
+              "translation": {
+                "de": "Apotheke",
+                "en": "pharmacy",
+                "tr": "eczane",
+                "fa": "داروخانه",
+                "fa_hawar": "dârûxâne"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "êş"
+              },
+              "translation": {
+                "de": "Schmerz",
+                "en": "pain",
+                "tr": "ağrı",
+                "fa": "درد",
+                "fa_hawar": "dard"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u11-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u11-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich bin krank",
+            "en": "I am sick",
+            "tr": "Hastayım",
+            "fa": "من بیمار هستم",
+            "fa_hawar": "Man bîmâr hastam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez nexweş im“ = Ich bin krank.",
+            "en": "“Ez nexweş im” = I am sick.",
+            "tr": "“Ez nexweş im” = Hastayım.",
+            "fa": "این جمله یعنی «من بیمار هستم».",
+            "fa_hawar": "«Ez nexweş im» ya’nî man bîmâr hastam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "nexweş",
+              "im"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "sax",
+              "derman"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l02-v6"
+          ],
+          "promptText": {
+            "de": "Schmerz",
+            "en": "pain",
+            "tr": "ağrı",
+            "fa": "درد",
+            "fa_hawar": "dard"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„êş“ bedeutet „Schmerz“.",
+            "en": "“êş” means “pain”.",
+            "tr": "“êş” “ağrı” demektir.",
+            "fa": "این واژه به معنی «درد» است.",
+            "fa_hawar": "«êş» be ma’nî-ye «dard» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "êş"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l02-v2"
+          ],
+          "promptText": {
+            "de": "gesund",
+            "en": "healthy",
+            "tr": "sağlıklı",
+            "fa": "تندرست",
+            "fa_hawar": "tandorost"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sax“ bedeutet „gesund“.",
+            "en": "“sax” means “healthy”.",
+            "tr": "“sax” “sağlıklı” demektir.",
+            "fa": "این واژه به معنی «تندرست» است.",
+            "fa_hawar": "«sax» be ma’nî-ye «tandorost» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sax"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u11-l3",
+      "unitId": "k-u11",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u11-l01-v1",
+        "k-u11-l01-v3",
+        "k-u11-l01-v6",
+        "k-u11-l02-v1",
+        "k-u11-l02-v3",
+        "k-u11-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u11-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u11-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "ser"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ser“ bedeutet „Kopf“.",
+            "en": "“ser” means “head”.",
+            "tr": "“ser” “baş” demektir.",
+            "fa": "این واژه به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Bauch",
+                "en": "stomach / belly",
+                "tr": "karın",
+                "fa": "شکم",
+                "fa_hawar": "şekam"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u11-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u11-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u11_l01_w03.mp3",
+            "ttsFallbackText": "dest",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "dest"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„dest“ bedeutet „Hand“.",
+            "en": "“dest” means “hand”.",
+            "tr": "“dest” “el” demektir.",
+            "fa": "این واژه به معنی «دست» است.",
+            "fa_hawar": "«dest» be ma’nî-ye «dast» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dest"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "zik"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "nexweş"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u11-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u11-l01-v1",
+            "k-u11-l01-v3",
+            "k-u11-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ser“ bedeutet „Kopf“.",
+            "en": "“ser” means “head”.",
+            "tr": "“ser” “baş” demektir.",
+            "fa": "این واژه به معنی «سر» است.",
+            "fa_hawar": "«ser» be ma’nî-ye «sar» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "ser"
+              },
+              "translation": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "dest"
+              },
+              "translation": {
+                "de": "Hand",
+                "en": "hand",
+                "tr": "el",
+                "fa": "دست",
+                "fa_hawar": "dast"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "zik"
+              },
+              "translation": {
+                "de": "Bauch",
+                "en": "stomach / belly",
+                "tr": "karın",
+                "fa": "شکم",
+                "fa_hawar": "şekam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u11-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l01-v6"
+          ],
+          "promptText": {
+            "de": "Bauch",
+            "en": "stomach / belly",
+            "tr": "karın",
+            "fa": "شکم",
+            "fa_hawar": "şekam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„zik“ bedeutet „Bauch“.",
+            "en": "“zik” means “stomach / belly”.",
+            "tr": "“zik” “karın” demektir.",
+            "fa": "این واژه به معنی «شکم» است.",
+            "fa_hawar": "«zik» be ma’nî-ye «şekam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "zik"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u11-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "nexweş"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„nexweş“ bedeutet „krank“.",
+            "en": "“nexweş” means “sick / ill”.",
+            "tr": "“nexweş” “hasta” demektir.",
+            "fa": "این واژه به معنی «بیمار» است.",
+            "fa_hawar": "«nexweş» be ma’nî-ye «bîmâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Kopf",
+                "en": "head",
+                "tr": "baş",
+                "fa": "سر",
+                "fa_hawar": "sar"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u11-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u11-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u11_l02_w03.mp3",
+            "ttsFallbackText": "bijîşk",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "bijîşk"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„bijîşk“ bedeutet „Arzt / Ärztin“.",
+            "en": "“bijîşk” means “doctor”.",
+            "tr": "“bijîşk” “doktor” demektir.",
+            "fa": "این واژه به معنی «پزشک» است.",
+            "fa_hawar": "«bijîşk» be ma’nî-ye «pezeşk» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "nexweş"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "dermanxane"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "bijîşk"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u11-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u11-l02-v1",
+            "k-u11-l02-v3",
+            "k-u11-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„bijîşk“ bedeutet „Arzt / Ärztin“.",
+            "en": "“bijîşk” means “doctor”.",
+            "tr": "“bijîşk” “doktor” demektir.",
+            "fa": "این واژه به معنی «پزشک» است.",
+            "fa_hawar": "«bijîşk» be ma’nî-ye «pezeşk» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "nexweş"
+              },
+              "translation": {
+                "de": "krank",
+                "en": "sick / ill",
+                "tr": "hasta",
+                "fa": "بیمار",
+                "fa_hawar": "bîmâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "bijîşk"
+              },
+              "translation": {
+                "de": "Arzt / Ärztin",
+                "en": "doctor",
+                "tr": "doktor",
+                "fa": "پزشک",
+                "fa_hawar": "pezeşk"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "dermanxane"
+              },
+              "translation": {
+                "de": "Apotheke",
+                "en": "pharmacy",
+                "tr": "eczane",
+                "fa": "داروخانه",
+                "fa_hawar": "dârûxâne"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u11-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u11-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich bin krank",
+            "en": "I am sick",
+            "tr": "Hastayım",
+            "fa": "من بیمار هستم",
+            "fa_hawar": "Man bîmâr hastam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez nexweş im“ = Ich bin krank.",
+            "en": "“Ez nexweş im” = I am sick.",
+            "tr": "“Ez nexweş im” = Hastayım.",
+            "fa": "این جمله یعنی «من بیمار هستم».",
+            "fa_hawar": "«Ez nexweş im» ya’nî man bîmâr hastam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "nexweş",
+              "im"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "sax",
+              "derman"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l02-v5"
+          ],
+          "promptText": {
+            "de": "Apotheke",
+            "en": "pharmacy",
+            "tr": "eczane",
+            "fa": "داروخانه",
+            "fa_hawar": "dârûxâne"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dermanxane“ bedeutet „Apotheke“.",
+            "en": "“dermanxane” means “pharmacy”.",
+            "tr": "“dermanxane” “eczane” demektir.",
+            "fa": "این واژه به معنی «داروخانه» است.",
+            "fa_hawar": "«dermanxane» be ma’nî-ye «dârûxâne» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dermanxane"
+            ]
+          }
+        },
+        {
+          "id": "k-u11-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u11-l01-v3"
+          ],
+          "promptText": {
+            "de": "Hand",
+            "en": "hand",
+            "tr": "el",
+            "fa": "دست",
+            "fa_hawar": "dast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dest“ bedeutet „Hand“.",
+            "en": "“dest” means “hand”.",
+            "tr": "“dest” “el” demektir.",
+            "fa": "این واژه به معنی «دست» است.",
+            "fa_hawar": "«dest» be ma’nî-ye «dast» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dest"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

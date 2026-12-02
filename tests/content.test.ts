@@ -2,10 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { getLanguagePack, getPrimaryCourse } from '../src/services/contentLoader';
 
 describe('Content integrity and dialect separation', () => {
-  it('loads 5 units for both Kurmanci and Sorani with >= 10 exercises per lesson', () => {
+  it('loads 20 units for both Kurmanci and Sorani with >= 10 exercises per lesson', () => {
     for (const dialect of ['kurmanci', 'sorani'] as const) {
       const course = getPrimaryCourse(dialect);
-      expect(course.units).toHaveLength(5);
+      expect(course.units).toHaveLength(20);
 
       for (const unit of course.units) {
         expect(unit.lessons.length).toBeGreaterThanOrEqual(1);
@@ -84,6 +84,45 @@ describe('Content integrity and dialect separation', () => {
             for (const c of ex.choices) {
               expect(c.text.arabic?.trim().length).toBeGreaterThan(0);
               expect(c.text.hawar.trim().length).toBeGreaterThan(0);
+            }
+          }
+        }
+      }
+    }
+  });
+
+  it('validates culture chapter units (16-20), culture cards, and reading passages in all languages', () => {
+    const langs = ['de', 'en', 'tr', 'fa', 'fa_hawar'] as const;
+    for (const dialect of ['kurmanci', 'sorani'] as const) {
+      const course = getPrimaryCourse(dialect);
+      const cultureUnits = course.units.filter((u) => u.order >= 16);
+      expect(cultureUnits).toHaveLength(5);
+
+      for (const unit of cultureUnits) {
+        expect(unit.chapter).toBe('culture');
+        expect(unit.lessons.length).toBeGreaterThanOrEqual(3);
+        expect(unit.cultureCard).toBeDefined();
+        for (const lang of langs) {
+          expect(unit.cultureCard!.title[lang]?.trim().length).toBeGreaterThan(0);
+          expect(unit.cultureCard!.body[lang]?.trim().length).toBeGreaterThan(0);
+        }
+
+        const readingLessons = unit.lessons.filter((l) => Boolean(l.readingText));
+        expect(readingLessons.length).toBeGreaterThanOrEqual(1);
+        for (const rLesson of readingLessons) {
+          const rt = rLesson.readingText!;
+          expect(rt.lines.length).toBeGreaterThanOrEqual(3);
+          expect(rt.title).toBeDefined();
+          for (const lang of langs) {
+            expect(rt.title![lang]?.trim().length).toBeGreaterThan(0);
+          }
+          for (const line of rt.lines) {
+            expect(line.text.hawar.trim().length).toBeGreaterThan(0);
+            if (dialect === 'sorani') {
+              expect(line.text.arabic?.trim().length).toBeGreaterThan(0);
+            }
+            for (const lang of langs) {
+              expect(line.translation[lang]?.trim().length).toBeGreaterThan(0);
             }
           }
         }

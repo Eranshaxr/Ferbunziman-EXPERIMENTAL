@@ -1,4 +1,4 @@
-import { DialectId, KurdishText, ScriptType } from '../types/content';
+import { DialectId, KurdishText, LocalizedText, ScriptType, SourceLanguage } from '../types/content';
 
 export type TextDirection = 'ltr' | 'rtl';
 
@@ -13,11 +13,18 @@ export type TextDirection = 'ltr' | 'rtl';
  * For Sorani Arabic script the SORANI_ARABIC_SPECIAL_CHARS bar is shown instead.
  */
 
-/** Row 1: all 26 standard Latin letters (lower-case; upper-case entered via
- *  the keyboard's own shift key or by the system keyboard). */
+/** Row 1–3: standard QWERTY layout for Hawar input (Kurmanci & Sorani Hawar). */
+export const QWERTY_ROWS = [
+  ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
+  ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l'],
+  ['z', 'x', 'c', 'v', 'b', 'n', 'm'],
+] as const;
+
+/** Kept for backwards compatibility if referenced elsewhere. */
 export const LATIN_BASE_CHARS = [
-  'a','b','c','d','e','f','g','h','i','j','k','l','m',
-  'n','o','p','q','r','s','t','u','v','w','x','y','z',
+  ...QWERTY_ROWS[0],
+  ...QWERTY_ROWS[1],
+  ...QWERTY_ROWS[2],
 ] as const;
 
 /** Row 2: Hawar diacritic letters that are NOT on standard Latin keyboards. */
@@ -56,6 +63,50 @@ export function isRtlScript(dialect: DialectId, script: ScriptType): boolean {
 
 export function getTextDirection(dialect: DialectId, script: ScriptType): TextDirection {
   return isRtlScript(dialect, script) ? 'rtl' : 'ltr';
+}
+
+const loggedMissingTranslations = new Set<string>();
+
+/**
+ * Resolves a LocalizedText for the active source language and Persian script.
+ * Fallback order: target -> 'fa' (if 'fa_hawar') -> 'en' -> 'de', logging missing keys once.
+ */
+export function getLocalizedText(
+  text: LocalizedText,
+  lang: SourceLanguage,
+  persianScript: ScriptType = 'arabic'
+): string {
+  if (lang === 'fa' && persianScript === 'hawar') {
+    if (text.fa_hawar) return text.fa_hawar;
+    if (typeof console !== 'undefined') {
+      const k = `fa_hawar:${text.en || text.de}`;
+      if (!loggedMissingTranslations.has(k)) {
+        loggedMissingTranslations.add(k);
+        console.warn(`[i18n] Missing fa_hawar translation for "${text.en || text.de}"`);
+      }
+    }
+    if (text.fa) return text.fa;
+  } else if (text[lang]) {
+    return text[lang] as string;
+  } else if (typeof console !== 'undefined') {
+    const k = `${lang}:${text.en || text.de}`;
+    if (!loggedMissingTranslations.has(k)) {
+      loggedMissingTranslations.add(k);
+      console.warn(`[i18n] Missing ${lang} translation for "${text.en || text.de}"`);
+    }
+  }
+  return text.en || text.de || '';
+}
+
+export function isSourceRtl(lang: SourceLanguage, persianScript: ScriptType = 'arabic'): boolean {
+  return lang === 'fa' && persianScript === 'arabic';
+}
+
+export function getSourceDirection(
+  lang: SourceLanguage,
+  persianScript: ScriptType = 'arabic'
+): TextDirection {
+  return isSourceRtl(lang, persianScript) ? 'rtl' : 'ltr';
 }
 
 /**
@@ -168,12 +219,30 @@ export function stripKurdishDiacriticsForHint(input: string, script: ScriptType)
     .normalize('NFC');
 }
 
+/**
+ * Normalizes Persian (Farsi) Arabic-script input so Arabic keyboard forms (ي, ى, ك)
+ * match standard Persian (ی, ک) and directional marks/harakat are stripped.
+ */
+export function normalizePersianArabic(input: string): string {
+  const cleaned = input
+    .normalize('NFC')
+    .replace(/[\u0640\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF]/g, '')
+    .replace(/\u0643/g, '\u06A9') // ك -> ک
+    .replace(/[\u064A\u0649]/g, '\u06CC') // ي, ى -> ی
+    .replace(/\u0629/g, '\u0647') // ة -> ه
+    .replace(/[\u064B-\u065F\u0670]/g, '');
+  return stripPunctuationAndCollapseSpaces(cleaned);
+}
+
 export function normalizeAnswer(
   input: string,
-  options: { isKurdish: boolean; dialect: DialectId; script: ScriptType }
+  options: { isKurdish: boolean; dialect: DialectId; script: ScriptType; sourceLanguage?: SourceLanguage; persianScript?: ScriptType }
 ): string {
   if (options.isKurdish && options.dialect === 'sorani' && options.script === 'arabic') {
     return normalizeSoraniArabic(input);
+  }
+  if (!options.isKurdish && options.sourceLanguage === 'fa' && (options.persianScript ?? 'arabic') === 'arabic') {
+    return normalizePersianArabic(input);
   }
   return normalizeLatinText(input);
 }
@@ -184,10 +253,28 @@ export interface AnswerComparisonResult {
   normalizedInput: string;
 }
 
+/**
+ * Loose normalization for Sorani in Hawar script:
+ * - Strips diacritics (ç/ê/î/ş/û -> c/e/i/s/u)
+ * - Treats w/u/û interchangeably (و = w or u, while ۆ = o remains distinct)
+ * - Ignores omitted or swapped short vowels i, e, a (e.g. "min" / "mn", "şew" / "şaw")
+ */
+export function normalizeSoraniHawarLoose(input: string): string {
+  return stripKurdishDiacriticsForHint(input, 'hawar')
+    .replace(/w/g, 'u')
+    .replace(/[iea]/g, '');
+}
+
 export function compareAnswerWithAccepted(
   userInput: string,
   acceptedList: string[],
-  options: { isKurdish: boolean; dialect: DialectId; script: ScriptType }
+  options: {
+    isKurdish: boolean;
+    dialect: DialectId;
+    script: ScriptType;
+    sourceLanguage?: SourceLanguage;
+    persianScript?: ScriptType;
+  }
 ): AnswerComparisonResult {
   const normalizedInput = normalizeAnswer(userInput, options);
 
@@ -208,7 +295,24 @@ export function compareAnswerWithAccepted(
   const strippedInput = stripKurdishDiacriticsForHint(userInput, hintScript);
   for (const candidate of acceptedList) {
     if (stripKurdishDiacriticsForHint(candidate, hintScript) === strippedInput) {
+      // For Sorani in Hawar script, diacritics (ç ê î ş û) are not strictly standardized,
+      // so missing or differing diacritics are accepted as correct.
+      if (options.isKurdish && options.dialect === 'sorani' && hintScript === 'hawar') {
+        return { isMatch: true, almostMatchHint: 'none', normalizedInput };
+      }
       return { isMatch: false, almostMatchHint: 'diacritics', normalizedInput };
+    }
+  }
+
+  // For Sorani in Hawar script, also accept omitted i/e/a (e.g. min/mn) and o/u/û (e.g. to/tû)
+  if (options.isKurdish && options.dialect === 'sorani' && hintScript === 'hawar') {
+    const looseInput = normalizeSoraniHawarLoose(userInput);
+    if (looseInput.length > 0) {
+      for (const candidate of acceptedList) {
+        if (normalizeSoraniHawarLoose(candidate) === looseInput) {
+          return { isMatch: true, almostMatchHint: 'none', normalizedInput };
+        }
+      }
     }
   }
 

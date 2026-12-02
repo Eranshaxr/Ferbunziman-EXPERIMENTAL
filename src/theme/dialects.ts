@@ -1,5 +1,6 @@
 import { DialectId, ScriptType } from '../types/content';
 import { getEffectiveScript } from '../engine/unicode';
+import { LIGHT_TOKENS, ThemeTokens } from './tokens';
 
 export interface DialectTheme {
   id: DialectId;
@@ -13,51 +14,44 @@ export interface DialectTheme {
 }
 
 /**
- * Distinct color worlds per dialect with >= 4.5:1 text contrast on white/tinted surfaces.
- * - Kurmanci: Emerald & Golden Amber
- * - Sorani: Deep Indigo & Terracotta Coral
+ * Ala-Rengin inspired dialect theme backed by central Light/Dark tokens.
  */
+export function getDialectTheme(dialect: DialectId, tokens: ThemeTokens): DialectTheme {
+  return {
+    id: dialect,
+    label: dialect === 'kurmanci' ? 'Kurmancî' : 'Soranî / سۆرانی',
+    primary: tokens.green,
+    primaryDark: tokens.greenPressed,
+    primaryLight: tokens.border,
+    accent: tokens.gold,
+    surfaceTint: tokens.greenContainer,
+    badgeText: tokens.green,
+  };
+}
+
 export const DIALECT_THEMES: Record<DialectId, DialectTheme> = {
-  kurmanci: {
-    id: 'kurmanci',
-    label: 'Kurmancî',
-    primary: '#0F766E', // Deep teal-emerald (contrast > 5.4:1 with white)
-    primaryDark: '#115E59',
-    primaryLight: '#CCFBF1',
-    accent: '#B45309', // Warm amber
-    surfaceTint: '#F0FDFA',
-    badgeText: '#0F766E',
-  },
-  sorani: {
-    id: 'sorani',
-    label: 'Soranî / سۆرانی',
-    primary: '#4338CA', // Deep indigo (contrast > 7.5:1 with white)
-    primaryDark: '#312E81',
-    primaryLight: '#E0E7FF',
-    accent: '#C2410C', // Warm terracotta
-    surfaceTint: '#EEF2FF',
-    badgeText: '#3730A3',
-  },
+  kurmanci: getDialectTheme('kurmanci', LIGHT_TOKENS),
+  sorani: getDialectTheme('sorani', LIGHT_TOKENS),
 };
 
 export const UI_COLORS = {
-  bg: '#F8FAFC',
-  card: '#FFFFFF',
-  border: '#E2E8F0',
-  borderStrong: '#CBD5E1',
-  text: '#0F172A',
-  textMuted: '#475569',
-  success: '#15803D',
-  successBg: '#DCFCE7',
-  error: '#B91C1C',
-  errorBg: '#FEE2E2',
-  warning: '#B45309',
-  warningBg: '#FEF3C7',
-  heart: '#DC2626',
-  streak: '#EA580C',
-  xp: '#CA8A04',
-  locked: '#94A3B8',
-  lockedBg: '#F1F5F9',
+  bg: LIGHT_TOKENS.background,
+  card: LIGHT_TOKENS.surface,
+  border: LIGHT_TOKENS.border,
+  borderStrong: LIGHT_TOKENS.border,
+  text: LIGHT_TOKENS.textPrimary,
+  textMuted: LIGHT_TOKENS.textSecondary,
+  success: LIGHT_TOKENS.green,
+  successBg: LIGHT_TOKENS.greenContainer,
+  error: LIGHT_TOKENS.redText,
+  errorBg: LIGHT_TOKENS.redContainer,
+  warning: LIGHT_TOKENS.gold,
+  warningBg: LIGHT_TOKENS.goldContainer,
+  heart: LIGHT_TOKENS.red,
+  streak: LIGHT_TOKENS.gold,
+  xp: LIGHT_TOKENS.gold,
+  locked: LIGHT_TOKENS.textDisabled,
+  lockedBg: LIGHT_TOKENS.surfaceElevated,
 };
 
 export function getKurdishFontFamily(

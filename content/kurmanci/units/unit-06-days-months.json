@@ -1,0 +1,1668 @@
+{
+  "id": "k-u6",
+  "courseId": "kurmanci-a1",
+  "order": 6,
+  "title": {
+    "de": "Wochentage & Monate",
+    "en": "Days & Months",
+    "tr": "Günler ve Aylar",
+    "fa": "روزهای هفته و ماه‌ها",
+    "fa_hawar": "Rûz-hâ-ye hafte va mâh-hâ"
+  },
+  "description": {
+    "de": "Wochentage, Zeitbegriffe (heute, morgen, gestern) und erste Zeitsätze auf Kurmanci.",
+    "en": "Weekdays, time expressions (today, tomorrow, yesterday), and simple time phrases in Kurmanji.",
+    "tr": "Kurmanci’de haftanın günleri, zaman ifadeleri ve basit cümleler.",
+    "fa": "روزهای هفته، قیدهای زمان (امروز، فردا، دیروز) و جمله‌های ساده به کرمانجی.",
+    "fa_hawar": "Rûz-hâ-ye hafte, qeyd-hâ-ye zamân (emrûz, fardâ, dîrûz) va comle-hâ-ye sâde be Kormancî."
+  },
+  "icon": "calendar",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Wochentage & Kopula „ye“",
+      "en": "Grammar: Weekdays & Copula “ye”",
+      "tr": "Dilbilgisi: Günler ve Ek-Fiil “ye”",
+      "fa": "نکته دستوری: روزهای هفته و فعل «است»",
+      "fa_hawar": "Nokte-ye dastûrî: Rûz-hâ va fe’l-e «ye»"
+    },
+    "summary": {
+      "de": "Im Kurmanci endet die Kopula nach einem Konsonanten auf „e“, nach einem Vokal auf „ye“: „Îro duşem e“ (Heute ist Montag).",
+      "en": "In Kurmanji, “is” is “e” after a consonant and “ye” after a vowel: “Îro duşem e” (Today is Monday).",
+      "tr": "Kurmanci’de “-dir” ünsüzden sonra “e”, ünlüden sonra “ye” olur: “Îro duşem e” (Bugün Pazartesi).",
+      "fa": "در کرمانجی پس از هم‌خوان «e» و پس از واکه «ye» به معنی «است» می‌آید.",
+      "fa_hawar": "Dar Kormancî pas az hamxân «e» va pas az vâke «ye» be ma’nî-ye «ast» mîâyad: «Îro duşem e»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "k-u6-l1",
+      "unitId": "k-u6",
+      "order": 1,
+      "title": {
+        "de": "Die Wochentage",
+        "en": "Days of the week",
+        "tr": "Haftanın günleri",
+        "fa": "روزهای هفته",
+        "fa_hawar": "Rûz-hâ-ye hafte"
+      },
+      "subtitle": {
+        "de": "Şemî, Yekşem, Duşem, Sêşem...",
+        "en": "Şemî, Yekşem, Duşem, Sêşem...",
+        "tr": "Şemî, Yekşem, Duşem, Sêşem...",
+        "fa": "شنبه، یکشنبه، دوشنبه...",
+        "fa_hawar": "Şemî, Yekşem, Duşem, Sêşem..."
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u06-l01-v1",
+        "k-u06-l01-v2",
+        "k-u06-l01-v3",
+        "k-u06-l01-v4",
+        "k-u06-l01-v5",
+        "k-u06-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u6-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u06-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "Şemî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„Şemî“ bedeutet „Samstag“.",
+            "en": "“Şemî” means “Saturday”.",
+            "tr": "“Şemî” “Cumartesi” demektir.",
+            "fa": "این واژه به معنی «شنبه» است.",
+            "fa_hawar": "«Şemî» be ma’nî-ye «Şanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Samstag",
+                "en": "Saturday",
+                "tr": "Cumartesi",
+                "fa": "شنبه",
+                "fa_hawar": "Şanbe"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Sonntag",
+                "en": "Sunday",
+                "tr": "Pazar",
+                "fa": "یکشنبه",
+                "fa_hawar": "Yekşanbe"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Montag",
+                "en": "Monday",
+                "tr": "Pazartesi",
+                "fa": "دوشنبه",
+                "fa_hawar": "Doşanbe"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u6-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u06-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u06_l01_w02.mp3",
+            "ttsFallbackText": "Yekşem",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "Yekşem"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„Yekşem“ bedeutet „Sonntag“.",
+            "en": "“Yekşem” means “Sunday”.",
+            "tr": "“Yekşem” “Pazar” demektir.",
+            "fa": "این واژه به معنی «یکشنبه» است.",
+            "fa_hawar": "«Yekşem» be ma’nî-ye «Yekşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "Yekşem"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "Duşem"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "Sêşem"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u6-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u06-l01-v1",
+            "k-u06-l01-v2",
+            "k-u06-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„Şemî“ bedeutet „Samstag“.",
+            "en": "“Şemî” means “Saturday”.",
+            "tr": "“Şemî” “Cumartesi” demektir.",
+            "fa": "این واژه به معنی «شنبه» است.",
+            "fa_hawar": "«Şemî» be ma’nî-ye «Şanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "Şemî"
+              },
+              "translation": {
+                "de": "Samstag",
+                "en": "Saturday",
+                "tr": "Cumartesi",
+                "fa": "شنبه",
+                "fa_hawar": "Şanbe"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "Yekşem"
+              },
+              "translation": {
+                "de": "Sonntag",
+                "en": "Sunday",
+                "tr": "Pazar",
+                "fa": "یکشنبه",
+                "fa_hawar": "Yekşanbe"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "Duşem"
+              },
+              "translation": {
+                "de": "Montag",
+                "en": "Monday",
+                "tr": "Pazartesi",
+                "fa": "دوشنبه",
+                "fa_hawar": "Doşanbe"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u6-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l01-v3"
+          ],
+          "promptText": {
+            "de": "Montag",
+            "en": "Monday",
+            "tr": "Pazartesi",
+            "fa": "دوشنبه",
+            "fa_hawar": "Doşanbe"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„Duşem“ bedeutet „Montag“.",
+            "en": "“Duşem” means “Monday”.",
+            "tr": "“Duşem” “Pazartesi” demektir.",
+            "fa": "این واژه به معنی «دوشنبه» است.",
+            "fa_hawar": "«Duşem» be ma’nî-ye «Doşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "Duşem"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u06-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "Sêşem"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„Sêşem“ bedeutet „Dienstag“.",
+            "en": "“Sêşem” means “Tuesday”.",
+            "tr": "“Sêşem” “Salı” demektir.",
+            "fa": "این واژه به معنی «سه‌شنبه» است.",
+            "fa_hawar": "«Sêşem» be ma’nî-ye «Seşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Mittwoch",
+                "en": "Wednesday",
+                "tr": "Çarşamba",
+                "fa": "چهارشنبه",
+                "fa_hawar": "Çahârşanbe"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Dienstag",
+                "en": "Tuesday",
+                "tr": "Salı",
+                "fa": "سه‌شنبه",
+                "fa_hawar": "Seşanbe"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Samstag",
+                "en": "Saturday",
+                "tr": "Cumartesi",
+                "fa": "شنبه",
+                "fa_hawar": "Şanbe"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u6-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u06-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u06_l01_w05.mp3",
+            "ttsFallbackText": "Çarşem",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "Çarşem"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„Çarşem“ bedeutet „Mittwoch“.",
+            "en": "“Çarşem” means “Wednesday”.",
+            "tr": "“Çarşem” “Çarşamba” demektir.",
+            "fa": "این واژه به معنی «چهارشنبه» است.",
+            "fa_hawar": "«Çarşem» be ma’nî-ye «Çahârşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "Sêşem"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "Înî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "Çarşem"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u6-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u06-l01-v4",
+            "k-u06-l01-v5",
+            "k-u06-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„Çarşem“ bedeutet „Mittwoch“.",
+            "en": "“Çarşem” means “Wednesday”.",
+            "tr": "“Çarşem” “Çarşamba” demektir.",
+            "fa": "این واژه به معنی «چهارشنبه» است.",
+            "fa_hawar": "«Çarşem» be ma’nî-ye «Çahârşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "Sêşem"
+              },
+              "translation": {
+                "de": "Dienstag",
+                "en": "Tuesday",
+                "tr": "Salı",
+                "fa": "سه‌شنبه",
+                "fa_hawar": "Seşanbe"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "Çarşem"
+              },
+              "translation": {
+                "de": "Mittwoch",
+                "en": "Wednesday",
+                "tr": "Çarşamba",
+                "fa": "چهارشنبه",
+                "fa_hawar": "Çahârşanbe"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "Înî"
+              },
+              "translation": {
+                "de": "Freitag",
+                "en": "Friday",
+                "tr": "Cuma",
+                "fa": "جمعه",
+                "fa_hawar": "Com’e"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u6-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u06-l01-v1"
+          ],
+          "promptText": {
+            "de": "Heute ist Montag",
+            "en": "Today is Monday",
+            "tr": "Bugün Pazartesi",
+            "fa": "امروز دوشنبه است",
+            "fa_hawar": "Emrûz doşanbe ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Îro duşem e“ = Heute ist Montag.",
+            "en": "“Îro duşem e” = Today is Monday.",
+            "tr": "“Îro duşem e” = Bugün Pazartesi.",
+            "fa": "این جمله یعنی «امروز دوشنبه است».",
+            "fa_hawar": "«Îro duşem e» ya’nî emrûz doşanbe ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Îro",
+              "duşem",
+              "e"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "sibê",
+              "meh"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l01-v6"
+          ],
+          "promptText": {
+            "de": "Freitag",
+            "en": "Friday",
+            "tr": "Cuma",
+            "fa": "جمعه",
+            "fa_hawar": "Com’e"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„Înî“ bedeutet „Freitag“.",
+            "en": "“Înî” means “Friday”.",
+            "tr": "“Înî” “Cuma” demektir.",
+            "fa": "این واژه به معنی «جمعه» است.",
+            "fa_hawar": "«Înî» be ma’nî-ye «Com’e» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "Înî"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l01-v2"
+          ],
+          "promptText": {
+            "de": "Sonntag",
+            "en": "Sunday",
+            "tr": "Pazar",
+            "fa": "یکشنبه",
+            "fa_hawar": "Yekşanbe"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„Yekşem“ bedeutet „Sonntag“.",
+            "en": "“Yekşem” means “Sunday”.",
+            "tr": "“Yekşem” “Pazar” demektir.",
+            "fa": "این واژه به معنی «یکشنبه» است.",
+            "fa_hawar": "«Yekşem» be ma’nî-ye «Yekşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "Yekşem"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u6-l2",
+      "unitId": "k-u6",
+      "order": 2,
+      "title": {
+        "de": "Heute, Morgen & Monate",
+        "en": "Today, Tomorrow & Months",
+        "tr": "Bugün, Yarın ve Aylar",
+        "fa": "امروز، فردا و ماه‌ها",
+        "fa_hawar": "Emrûz, fardâ va mâh-hâ"
+      },
+      "subtitle": {
+        "de": "îro, sibê, duh, hefte, meh, sal",
+        "en": "îro, sibê, duh, hefte, meh, sal",
+        "tr": "îro, sibê, duh, hefte, meh, sal",
+        "fa": "امروز، فردا، دیروز، هفته، ماه",
+        "fa_hawar": "îro, sibê, duh, hefte, meh, sal"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u06-l02-v1",
+        "k-u06-l02-v2",
+        "k-u06-l02-v3",
+        "k-u06-l02-v4",
+        "k-u06-l02-v5",
+        "k-u06-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u6-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u06-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "îro"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„îro“ bedeutet „heute“.",
+            "en": "“îro” means “today”.",
+            "tr": "“îro” “bugün” demektir.",
+            "fa": "این واژه به معنی «امروز» است.",
+            "fa_hawar": "«îro» be ma’nî-ye «emrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "heute",
+                "en": "today",
+                "tr": "bugün",
+                "fa": "امروز",
+                "fa_hawar": "emrûz"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "morgen",
+                "en": "tomorrow",
+                "tr": "yarın",
+                "fa": "فردا",
+                "fa_hawar": "fardâ"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "gestern",
+                "en": "yesterday",
+                "tr": "dün",
+                "fa": "دیروز",
+                "fa_hawar": "dîrûz"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u6-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u06-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u06_l02_w02.mp3",
+            "ttsFallbackText": "sibê",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "sibê"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„sibê“ bedeutet „morgen“.",
+            "en": "“sibê” means “tomorrow”.",
+            "tr": "“sibê” “yarın” demektir.",
+            "fa": "این واژه به معنی «فردا» است.",
+            "fa_hawar": "«sibê» be ma’nî-ye «fardâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "sibê"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "duh"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "hefte"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u6-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u06-l02-v1",
+            "k-u06-l02-v2",
+            "k-u06-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„îro“ bedeutet „heute“.",
+            "en": "“îro” means “today”.",
+            "tr": "“îro” “bugün” demektir.",
+            "fa": "این واژه به معنی «امروز» است.",
+            "fa_hawar": "«îro» be ma’nî-ye «emrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "îro"
+              },
+              "translation": {
+                "de": "heute",
+                "en": "today",
+                "tr": "bugün",
+                "fa": "امروز",
+                "fa_hawar": "emrûz"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "sibê"
+              },
+              "translation": {
+                "de": "morgen",
+                "en": "tomorrow",
+                "tr": "yarın",
+                "fa": "فردا",
+                "fa_hawar": "fardâ"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "duh"
+              },
+              "translation": {
+                "de": "gestern",
+                "en": "yesterday",
+                "tr": "dün",
+                "fa": "دیروز",
+                "fa_hawar": "dîrûz"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u6-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l02-v3"
+          ],
+          "promptText": {
+            "de": "gestern",
+            "en": "yesterday",
+            "tr": "dün",
+            "fa": "دیروز",
+            "fa_hawar": "dîrûz"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„duh“ bedeutet „gestern“.",
+            "en": "“duh” means “yesterday”.",
+            "tr": "“duh” “dün” demektir.",
+            "fa": "این واژه به معنی «دیروز» است.",
+            "fa_hawar": "«duh» be ma’nî-ye «dîrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "duh"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u06-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "hefte"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„hefte“ bedeutet „Woche“.",
+            "en": "“hefte” means “week”.",
+            "tr": "“hefte” “hafta” demektir.",
+            "fa": "این واژه به معنی «هفته» است.",
+            "fa_hawar": "«hefte» be ma’nî-ye «hafte» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Monat",
+                "en": "month",
+                "tr": "ay",
+                "fa": "ماه",
+                "fa_hawar": "mâh"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Woche",
+                "en": "week",
+                "tr": "hafta",
+                "fa": "هفته",
+                "fa_hawar": "hafte"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "heute",
+                "en": "today",
+                "tr": "bugün",
+                "fa": "امروز",
+                "fa_hawar": "emrûz"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u6-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u06-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u06_l02_w05.mp3",
+            "ttsFallbackText": "meh",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "meh"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„meh“ bedeutet „Monat“.",
+            "en": "“meh” means “month”.",
+            "tr": "“meh” “ay” demektir.",
+            "fa": "این واژه به معنی «ماه» است.",
+            "fa_hawar": "«meh» be ma’nî-ye «mâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "hefte"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "sal"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "meh"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u6-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u06-l02-v4",
+            "k-u06-l02-v5",
+            "k-u06-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„meh“ bedeutet „Monat“.",
+            "en": "“meh” means “month”.",
+            "tr": "“meh” “ay” demektir.",
+            "fa": "این واژه به معنی «ماه» است.",
+            "fa_hawar": "«meh» be ma’nî-ye «mâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "hefte"
+              },
+              "translation": {
+                "de": "Woche",
+                "en": "week",
+                "tr": "hafta",
+                "fa": "هفته",
+                "fa_hawar": "hafte"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "meh"
+              },
+              "translation": {
+                "de": "Monat",
+                "en": "month",
+                "tr": "ay",
+                "fa": "ماه",
+                "fa_hawar": "mâh"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "sal"
+              },
+              "translation": {
+                "de": "Jahr",
+                "en": "year",
+                "tr": "yıl",
+                "fa": "سال",
+                "fa_hawar": "sâl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u6-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u06-l02-v1"
+          ],
+          "promptText": {
+            "de": "Morgen ist Freitag",
+            "en": "Tomorrow is Friday",
+            "tr": "Yarın Cuma",
+            "fa": "فردا جمعه است",
+            "fa_hawar": "Fardâ com’e ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Sibê înî ye“ = Morgen ist Freitag.",
+            "en": "“Sibê înî ye” = Tomorrow is Friday.",
+            "tr": "“Sibê înî ye” = Yarın Cuma.",
+            "fa": "این جمله یعنی «فردا جمعه است».",
+            "fa_hawar": "«Sibê înî ye» ya’nî fardâ com’e ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Sibê",
+              "înî",
+              "ye"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "duh",
+              "sal"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l02-v6"
+          ],
+          "promptText": {
+            "de": "Jahr",
+            "en": "year",
+            "tr": "yıl",
+            "fa": "سال",
+            "fa_hawar": "sâl"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sal“ bedeutet „Jahr“.",
+            "en": "“sal” means “year”.",
+            "tr": "“sal” “yıl” demektir.",
+            "fa": "این واژه به معنی «سال» است.",
+            "fa_hawar": "«sal» be ma’nî-ye «sâl» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sal"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l02-v2"
+          ],
+          "promptText": {
+            "de": "morgen",
+            "en": "tomorrow",
+            "tr": "yarın",
+            "fa": "فردا",
+            "fa_hawar": "fardâ"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sibê“ bedeutet „morgen“.",
+            "en": "“sibê” means “tomorrow”.",
+            "tr": "“sibê” “yarın” demektir.",
+            "fa": "این واژه به معنی «فردا» است.",
+            "fa_hawar": "«sibê» be ma’nî-ye «fardâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sibê"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u6-l3",
+      "unitId": "k-u6",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u06-l01-v1",
+        "k-u06-l01-v3",
+        "k-u06-l01-v6",
+        "k-u06-l02-v1",
+        "k-u06-l02-v3",
+        "k-u06-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u6-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u06-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "Şemî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„Şemî“ bedeutet „Samstag“.",
+            "en": "“Şemî” means “Saturday”.",
+            "tr": "“Şemî” “Cumartesi” demektir.",
+            "fa": "این واژه به معنی «شنبه» است.",
+            "fa_hawar": "«Şemî» be ma’nî-ye «Şanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Samstag",
+                "en": "Saturday",
+                "tr": "Cumartesi",
+                "fa": "شنبه",
+                "fa_hawar": "Şanbe"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Montag",
+                "en": "Monday",
+                "tr": "Pazartesi",
+                "fa": "دوشنبه",
+                "fa_hawar": "Doşanbe"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Freitag",
+                "en": "Friday",
+                "tr": "Cuma",
+                "fa": "جمعه",
+                "fa_hawar": "Com’e"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u6-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u06-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u06_l01_w03.mp3",
+            "ttsFallbackText": "Duşem",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "Duşem"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„Duşem“ bedeutet „Montag“.",
+            "en": "“Duşem” means “Monday”.",
+            "tr": "“Duşem” “Pazartesi” demektir.",
+            "fa": "این واژه به معنی «دوشنبه» است.",
+            "fa_hawar": "«Duşem» be ma’nî-ye «Doşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "Duşem"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "Înî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "îro"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u6-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u06-l01-v1",
+            "k-u06-l01-v3",
+            "k-u06-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„Şemî“ bedeutet „Samstag“.",
+            "en": "“Şemî” means “Saturday”.",
+            "tr": "“Şemî” “Cumartesi” demektir.",
+            "fa": "این واژه به معنی «شنبه» است.",
+            "fa_hawar": "«Şemî» be ma’nî-ye «Şanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "Şemî"
+              },
+              "translation": {
+                "de": "Samstag",
+                "en": "Saturday",
+                "tr": "Cumartesi",
+                "fa": "شنبه",
+                "fa_hawar": "Şanbe"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "Duşem"
+              },
+              "translation": {
+                "de": "Montag",
+                "en": "Monday",
+                "tr": "Pazartesi",
+                "fa": "دوشنبه",
+                "fa_hawar": "Doşanbe"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "Înî"
+              },
+              "translation": {
+                "de": "Freitag",
+                "en": "Friday",
+                "tr": "Cuma",
+                "fa": "جمعه",
+                "fa_hawar": "Com’e"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u6-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l01-v6"
+          ],
+          "promptText": {
+            "de": "Freitag",
+            "en": "Friday",
+            "tr": "Cuma",
+            "fa": "جمعه",
+            "fa_hawar": "Com’e"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„Înî“ bedeutet „Freitag“.",
+            "en": "“Înî” means “Friday”.",
+            "tr": "“Înî” “Cuma” demektir.",
+            "fa": "این واژه به معنی «جمعه» است.",
+            "fa_hawar": "«Înî» be ma’nî-ye «Com’e» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "Înî"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u06-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "îro"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„îro“ bedeutet „heute“.",
+            "en": "“îro” means “today”.",
+            "tr": "“îro” “bugün” demektir.",
+            "fa": "این واژه به معنی «امروز» است.",
+            "fa_hawar": "«îro» be ma’nî-ye «emrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "gestern",
+                "en": "yesterday",
+                "tr": "dün",
+                "fa": "دیروز",
+                "fa_hawar": "dîrûz"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "heute",
+                "en": "today",
+                "tr": "bugün",
+                "fa": "امروز",
+                "fa_hawar": "emrûz"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Samstag",
+                "en": "Saturday",
+                "tr": "Cumartesi",
+                "fa": "شنبه",
+                "fa_hawar": "Şanbe"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u6-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u06-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u06_l02_w03.mp3",
+            "ttsFallbackText": "duh",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "duh"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„duh“ bedeutet „gestern“.",
+            "en": "“duh” means “yesterday”.",
+            "tr": "“duh” “dün” demektir.",
+            "fa": "این واژه به معنی «دیروز» است.",
+            "fa_hawar": "«duh» be ma’nî-ye «dîrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "îro"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "meh"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "duh"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u6-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u06-l02-v1",
+            "k-u06-l02-v3",
+            "k-u06-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„duh“ bedeutet „gestern“.",
+            "en": "“duh” means “yesterday”.",
+            "tr": "“duh” “dün” demektir.",
+            "fa": "این واژه به معنی «دیروز» است.",
+            "fa_hawar": "«duh» be ma’nî-ye «dîrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "îro"
+              },
+              "translation": {
+                "de": "heute",
+                "en": "today",
+                "tr": "bugün",
+                "fa": "امروز",
+                "fa_hawar": "emrûz"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "duh"
+              },
+              "translation": {
+                "de": "gestern",
+                "en": "yesterday",
+                "tr": "dün",
+                "fa": "دیروز",
+                "fa_hawar": "dîrûz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "meh"
+              },
+              "translation": {
+                "de": "Monat",
+                "en": "month",
+                "tr": "ay",
+                "fa": "ماه",
+                "fa_hawar": "mâh"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u6-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u06-l02-v1"
+          ],
+          "promptText": {
+            "de": "Morgen ist Freitag",
+            "en": "Tomorrow is Friday",
+            "tr": "Yarın Cuma",
+            "fa": "فردا جمعه است",
+            "fa_hawar": "Fardâ com’e ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Sibê înî ye“ = Morgen ist Freitag.",
+            "en": "“Sibê înî ye” = Tomorrow is Friday.",
+            "tr": "“Sibê înî ye” = Yarın Cuma.",
+            "fa": "این جمله یعنی «فردا جمعه است».",
+            "fa_hawar": "«Sibê înî ye» ya’nî fardâ com’e ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Sibê",
+              "înî",
+              "ye"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "duh",
+              "sal"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l02-v5"
+          ],
+          "promptText": {
+            "de": "Monat",
+            "en": "month",
+            "tr": "ay",
+            "fa": "ماه",
+            "fa_hawar": "mâh"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„meh“ bedeutet „Monat“.",
+            "en": "“meh” means “month”.",
+            "tr": "“meh” “ay” demektir.",
+            "fa": "این واژه به معنی «ماه» است.",
+            "fa_hawar": "«meh» be ma’nî-ye «mâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "meh"
+            ]
+          }
+        },
+        {
+          "id": "k-u6-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u06-l01-v3"
+          ],
+          "promptText": {
+            "de": "Montag",
+            "en": "Monday",
+            "tr": "Pazartesi",
+            "fa": "دوشنبه",
+            "fa_hawar": "Doşanbe"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„Duşem“ bedeutet „Montag“.",
+            "en": "“Duşem” means “Monday”.",
+            "tr": "“Duşem” “Pazartesi” demektir.",
+            "fa": "این واژه به معنی «دوشنبه» است.",
+            "fa_hawar": "«Duşem» be ma’nî-ye «Doşanbe» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "Duşem"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { useAppStore } from '../../store/useAppStore';
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
@@ -8,8 +9,7 @@ import {
   getEffectiveScript,
   getTextDirection,
   isRtlScript,
-  selectKurdishText,
-} from '../../engine/unicode';
+  selectKurdishText, getLocalizedText } from '../../engine/unicode';
 import {
   DialectId,
   FreeTextExercise,
@@ -18,12 +18,8 @@ import {
   ScriptType,
   SourceLanguage,
 } from '../../types/content';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../../theme/dialects';
+import { useAppTheme } from '../../theme/useTheme';
 
 interface Props {
   exercise: FreeTextExercise;
@@ -46,15 +42,18 @@ export const FreeTextView: React.FC<Props> = ({
   locked,
   onChangeText,
 }) => {
+  const persianScript = useAppStore((s) => s.persianScript ?? 'arabic');
   const { t } = useTranslation();
-  const theme = DIALECT_THEMES[dialect];
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(dialect, tokens);
+  const [focused, setFocused] = React.useState(false);
   const effectiveScript = getEffectiveScript(dialect, soraniScript);
   const promptDir = getTextDirection(dialect, soraniScript);
   const inputIsRtl = exercise.answerIsKurdish && isRtlScript(dialect, effectiveScript);
 
   const promptDisplay = exercise.promptIsKurdish
     ? selectKurdishText(exercise.promptText as KurdishText, dialect, soraniScript)
-    : (exercise.promptText as LocalizedText)[sourceLanguage];
+    : getLocalizedText(exercise.promptText as LocalizedText, sourceLanguage, persianScript);
 
   const specialChars = exercise.answerIsKurdish
     ? inputIsRtl
@@ -68,11 +67,11 @@ export const FreeTextView: React.FC<Props> = ({
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
-        {exercise.instruction[sourceLanguage]}
+      <Text style={[styles.instruction, { color: tokens.textPrimary, fontSize: 16 * fontScale }]}>
+        {getLocalizedText(exercise.instruction, sourceLanguage, persianScript)}
       </Text>
 
-      <View style={[styles.promptCard, { borderColor: theme.primaryLight, backgroundColor: theme.surfaceTint }]}>
+      <View style={[styles.promptCard, { borderColor: tokens.border, backgroundColor: tokens.surface }]}>
         <Text
           style={[
             styles.promptText,
@@ -83,6 +82,7 @@ export const FreeTextView: React.FC<Props> = ({
                 : getLatinFontFamily(true),
               writingDirection: exercise.promptIsKurdish ? promptDir : 'ltr',
               textAlign: 'center',
+              color: tokens.textPrimary,
             },
           ]}
         >
@@ -95,7 +95,9 @@ export const FreeTextView: React.FC<Props> = ({
         value={value}
         onChangeText={onChangeText}
         placeholder={t('lesson.typePlaceholder')}
-        placeholderTextColor={UI_COLORS.textMuted}
+        placeholderTextColor={tokens.textDisabled}
+        onFocus={() => setFocused(true)}
+        onBlur={() => setFocused(false)}
         autoCapitalize="none"
         autoCorrect={false}
         style={[
@@ -107,7 +109,9 @@ export const FreeTextView: React.FC<Props> = ({
               : getLatinFontFamily(false),
             writingDirection: inputIsRtl ? 'rtl' : 'ltr',
             textAlign: inputIsRtl ? 'right' : 'left',
-            borderColor: value.trim() ? theme.primary : UI_COLORS.borderStrong,
+            backgroundColor: tokens.surface,
+            color: tokens.textPrimary,
+            borderColor: focused || value.trim() ? tokens.green : tokens.border,
           },
         ]}
       />
@@ -122,10 +126,10 @@ export const FreeTextView: React.FC<Props> = ({
                 key={ch}
                 disabled={locked}
                 onPress={() => onChangeText(`${value}${ch}`)}
-                style={[styles.charButton, styles.charButtonSmall]}
+                style={[styles.charButton, styles.charButtonSmall, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
                 accessibilityLabel={`Insert ${ch}`}
               >
-                <Text style={[styles.charButtonText, { fontSize: 15 * fontScale }]}>{ch}</Text>
+                <Text style={[styles.charButtonText, { color: tokens.textPrimary, fontSize: 15 * fontScale }]}>{ch}</Text>
               </Pressable>
             ))}
           </View>
@@ -136,29 +140,29 @@ export const FreeTextView: React.FC<Props> = ({
                 key={ch}
                 disabled={locked}
                 onPress={() => onChangeText(`${value}${ch}`)}
-                style={[styles.charButton, styles.charButtonSmall]}
+                style={[styles.charButton, styles.charButtonSmall, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
                 accessibilityLabel={`Insert ${ch}`}
               >
-                <Text style={[styles.charButtonText, { fontSize: 15 * fontScale }]}>{ch}</Text>
+                <Text style={[styles.charButtonText, { color: tokens.textPrimary, fontSize: 15 * fontScale }]}>{ch}</Text>
               </Pressable>
             ))}
             {/* Space key */}
             <Pressable
               disabled={locked}
               onPress={() => onChangeText(`${value} `)}
-              style={[styles.charButton, styles.spaceKey]}
+              style={[styles.charButton, styles.spaceKey, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
               accessibilityLabel="Insert space"
             >
-              <Text style={[styles.charButtonText, { fontSize: 13 * fontScale }]}>␣</Text>
+              <Text style={[styles.charButtonText, { color: tokens.textPrimary, fontSize: 13 * fontScale }]}>␣</Text>
             </Pressable>
             {/* Backspace key */}
             <Pressable
               disabled={locked}
               onPress={() => onChangeText(value.slice(0, -1))}
-              style={[styles.charButton, styles.charButtonSmall]}
+              style={[styles.charButton, styles.charButtonSmall, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
               accessibilityLabel="Backspace"
             >
-              <Text style={[styles.charButtonText, { fontSize: 15 * fontScale }]}>⌫</Text>
+              <Text style={[styles.charButtonText, { color: tokens.textPrimary, fontSize: 15 * fontScale }]}>⌫</Text>
             </Pressable>
           </View>
         </View>
@@ -177,7 +181,7 @@ export const FreeTextView: React.FC<Props> = ({
               key={ch}
               disabled={locked}
               onPress={() => onChangeText(`${value}${ch}`)}
-              style={styles.charButton}
+              style={[styles.charButton, { backgroundColor: tokens.surface, borderColor: tokens.border }]}
               accessibilityLabel={`Insert ${ch}`}
             >
               <Text
@@ -185,6 +189,7 @@ export const FreeTextView: React.FC<Props> = ({
                   styles.charButtonText,
                   {
                     fontFamily: getKurdishFontFamily(dialect, soraniScript, true),
+                    color: tokens.textPrimary,
                     fontSize: 17 * fontScale,
                   },
                 ]}
@@ -202,9 +207,7 @@ export const FreeTextView: React.FC<Props> = ({
 const styles = StyleSheet.create({
   container: { gap: 16 },
   instruction: {
-    fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-  },
+    fontFamily: getLatinFontFamily(true),  },
   promptCard: {
     borderWidth: 2,
     borderRadius: 18,
@@ -212,16 +215,13 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
   },
   promptText: {
-    color: UI_COLORS.text,
-  },
+      },
   input: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderRadius: 16,
     paddingHorizontal: 16,
     paddingVertical: 14,
-    color: UI_COLORS.text,
-    minHeight: 58,
+        minHeight: 58,
   },
   specialBar: {
     flexWrap: 'wrap',
@@ -236,11 +236,9 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   charButton: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 1.5,
+        borderWidth: 1.5,
     borderBottomWidth: 3,
-    borderColor: UI_COLORS.borderStrong,
-    borderRadius: 10,
+        borderRadius: 10,
     minWidth: 40,
     height: 40,
     alignItems: 'center',
@@ -260,6 +258,5 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   charButtonText: {
-    color: UI_COLORS.text,
-  },
+      },
 });

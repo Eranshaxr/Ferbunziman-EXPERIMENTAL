@@ -1,13 +1,10 @@
+import { useAppStore } from '../../store/useAppStore';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { getTextDirection, selectKurdishText } from '../../engine/unicode';
+import { getTextDirection, selectKurdishText , getLocalizedText } from '../../engine/unicode';
 import { DialectId, ImageMatchExercise, ScriptType, SourceLanguage } from '../../types/content';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../../theme/dialects';
+import { useAppTheme } from '../../theme/useTheme';
 import { VocabIllustration } from '../ui/VocabIllustration';
 
 interface Props {
@@ -31,17 +28,19 @@ export const ImageMatchView: React.FC<Props> = ({
   locked,
   onSelect,
 }) => {
-  const theme = DIALECT_THEMES[dialect];
+  const persianScript = useAppStore((s) => s.persianScript ?? 'arabic');
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(dialect, tokens);
   const dir = getTextDirection(dialect, soraniScript);
   const promptWord = selectKurdishText(exercise.promptText, dialect, soraniScript);
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
-        {exercise.instruction[sourceLanguage]}
+      <Text style={[styles.instruction, { color: tokens.textPrimary, fontSize: 16 * fontScale }]}>
+        {getLocalizedText(exercise.instruction, sourceLanguage, persianScript)}
       </Text>
 
-      <View style={[styles.promptCard, { borderColor: theme.primaryLight, backgroundColor: theme.surfaceTint }]}>
+      <View style={[styles.promptCard, { borderColor: tokens.border, backgroundColor: tokens.surface }]}>
         <Text
           style={[
             styles.promptText,
@@ -50,6 +49,7 @@ export const ImageMatchView: React.FC<Props> = ({
               fontFamily: getKurdishFontFamily(dialect, soraniScript, true),
               writingDirection: dir,
               textAlign: 'center',
+              color: tokens.textPrimary,
             },
           ]}
         >
@@ -67,9 +67,9 @@ export const ImageMatchView: React.FC<Props> = ({
               onPress={() => onSelect(choice.id)}
               style={[
                 styles.tile,
-                isSelected && {
-                  borderColor: theme.primary,
-                  backgroundColor: theme.surfaceTint,
+                {
+                  backgroundColor: isSelected ? tokens.greenContainer : tokens.surface,
+                  borderColor: isSelected ? tokens.green : tokens.border,
                 },
               ]}
             >
@@ -79,11 +79,11 @@ export const ImageMatchView: React.FC<Props> = ({
                   styles.tileLabel,
                   {
                     fontSize: 14 * fontScale,
-                    color: isSelected ? theme.primaryDark : UI_COLORS.text,
+                    color: isSelected ? tokens.green : tokens.textPrimary,
                   },
                 ]}
               >
-                {choice.label[sourceLanguage]}
+                {getLocalizedText(choice.label, sourceLanguage, persianScript)}
               </Text>
             </Pressable>
           );
@@ -97,7 +97,6 @@ const styles = StyleSheet.create({
   container: { gap: 16 },
   instruction: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   promptCard: {
     borderWidth: 2,
@@ -106,8 +105,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
   },
   promptText: {
-    color: UI_COLORS.text,
-  },
+      },
   grid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -116,11 +114,9 @@ const styles = StyleSheet.create({
   },
   tile: {
     width: '48%',
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderBottomWidth: 4,
-    borderColor: UI_COLORS.border,
-    borderRadius: 18,
+        borderRadius: 18,
     paddingVertical: 18,
     paddingHorizontal: 12,
     alignItems: 'center',

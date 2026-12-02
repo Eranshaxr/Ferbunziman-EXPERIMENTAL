@@ -1,0 +1,1668 @@
+{
+  "id": "k-u8",
+  "courseId": "kurmanci-a1",
+  "order": 8,
+  "title": {
+    "de": "Zahlen 11–100 & Preise",
+    "en": "Numbers 11–100 & Prices",
+    "tr": "Sayılar 11–100 ve Fiyatlar",
+    "fa": "اعداد ۱۱ تا ۱۰۰ و قیمت‌ها",
+    "fa_hawar": "A’dâd-e 11 tâ 100 va qeymat-hâ"
+  },
+  "description": {
+    "de": "Zahlen bis 100, Geld und nach dem Preis fragen.",
+    "en": "Numbers up to 100, money, and asking prices.",
+    "tr": "100’e kadar sayılar, para ve fiyat sorma.",
+    "fa": "اعداد تا ۱۰۰، پول و پرسیدن قیمت به کرمانجی.",
+    "fa_hawar": "A’dâd tâ 100, pûl va porsîdan-e qeymat be Kormancî."
+  },
+  "icon": "number",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Zehner & „Bi çendî ye?“",
+      "en": "Grammar: Tens & Asking Price",
+      "tr": "Dilbilgisi: Onluklar ve Fiyat",
+      "fa": "نکته دستوری: دهگان و پرسیدن قیمت",
+      "fa_hawar": "Nokte-ye dastûrî: Dahgân va qeymat"
+    },
+    "summary": {
+      "de": "Zehner und Einer verbindet man im Kurmanci mit „û“ (und): „bîst û pênc“ (25). Nach dem Preis fragt man: „Ev bi çendî ye?“",
+      "en": "Link tens + “û” + units, e.g. “bîst û pênc” (25). Ask price with “Ev bi çendî ye?”",
+      "tr": "Onluk + “û” + birlik kullanılır (ör. “bîst û pênc” = 25). Fiyat için “Ev bi çendî ye?” sorulur.",
+      "fa": "برای عددهای مرکب از «و» بین دهگان و یکان استفاده می‌شود.",
+      "fa_hawar": "Barâye adad-hâ-ye morakkab az «û» beyn-e dahgân va yekân estefâde mîşavad: «bîst û pênc» (25)."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "k-u8-l1",
+      "unitId": "k-u8",
+      "order": 1,
+      "title": {
+        "de": "Zahlen 11–20",
+        "en": "Numbers 11–20",
+        "tr": "Sayılar 11–20",
+        "fa": "اعداد ۱۱ تا ۲۰",
+        "fa_hawar": "A’dâd-e 11 tâ 20"
+      },
+      "subtitle": {
+        "de": "yanzdeh, dwanzdeh, panzdeh, bîst",
+        "en": "yanzdeh, dwanzdeh, panzdeh, bîst",
+        "tr": "yanzdeh, dwanzdeh, panzdeh, bîst",
+        "fa": "یازده، دوازده، پانزده، بیست",
+        "fa_hawar": "yanzdeh, dwanzdeh, panzdeh, bîst"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u08-l01-v1",
+        "k-u08-l01-v2",
+        "k-u08-l01-v3",
+        "k-u08-l01-v4",
+        "k-u08-l01-v5",
+        "k-u08-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u8-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u08-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "yanzdeh"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„yanzdeh“ bedeutet „elf (11)“.",
+            "en": "“yanzdeh” means “eleven (11)”.",
+            "tr": "“yanzdeh” “on bir (11)” demektir.",
+            "fa": "این واژه به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yanzdeh» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "zwölf (12)",
+                "en": "twelve (12)",
+                "tr": "on iki (12)",
+                "fa": "دوازده (۱۲)",
+                "fa_hawar": "davâzdah (12)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u8-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u08-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u08_l01_w02.mp3",
+            "ttsFallbackText": "dwanzdeh",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "dwanzdeh"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„dwanzdeh“ bedeutet „zwölf (12)“.",
+            "en": "“dwanzdeh” means “twelve (12)”.",
+            "tr": "“dwanzdeh” “on iki (12)” demektir.",
+            "fa": "این واژه به معنی «دوازده (۱۲)» است.",
+            "fa_hawar": "«dwanzdeh» be ma’nî-ye «davâzdah (12)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "dwanzdeh"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "sêzdeh"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "panzdeh"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u8-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u08-l01-v1",
+            "k-u08-l01-v2",
+            "k-u08-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„yanzdeh“ bedeutet „elf (11)“.",
+            "en": "“yanzdeh” means “eleven (11)”.",
+            "tr": "“yanzdeh” “on bir (11)” demektir.",
+            "fa": "این واژه به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yanzdeh» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "yanzdeh"
+              },
+              "translation": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "dwanzdeh"
+              },
+              "translation": {
+                "de": "zwölf (12)",
+                "en": "twelve (12)",
+                "tr": "on iki (12)",
+                "fa": "دوازده (۱۲)",
+                "fa_hawar": "davâzdah (12)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "sêzdeh"
+              },
+              "translation": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u8-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l01-v3"
+          ],
+          "promptText": {
+            "de": "dreizehn (13)",
+            "en": "thirteen (13)",
+            "tr": "on üç (13)",
+            "fa": "سیزده (۱۳)",
+            "fa_hawar": "sîzdah (13)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sêzdeh“ bedeutet „dreizehn (13)“.",
+            "en": "“sêzdeh” means “thirteen (13)”.",
+            "tr": "“sêzdeh” “on üç (13)” demektir.",
+            "fa": "این واژه به معنی «سیزده (۱۳)» است.",
+            "fa_hawar": "«sêzdeh» be ma’nî-ye «sîzdah (13)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sêzdeh"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u08-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "panzdeh"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„panzdeh“ bedeutet „fünfzehn (15)“.",
+            "en": "“panzdeh” means “fifteen (15)”.",
+            "tr": "“panzdeh” “on beş (15)” demektir.",
+            "fa": "این واژه به معنی «پانزده (۱۵)» است.",
+            "fa_hawar": "«panzdeh» be ma’nî-ye «pânzdah (15)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "achtzehn (18)",
+                "en": "eighteen (18)",
+                "tr": "on sekiz (18)",
+                "fa": "هجده (۱۸)",
+                "fa_hawar": "hejdah (18)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "fünfzehn (15)",
+                "en": "fifteen (15)",
+                "tr": "on beş (15)",
+                "fa": "پانزده (۱۵)",
+                "fa_hawar": "pânzdah (15)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u8-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u08-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u08_l01_w05.mp3",
+            "ttsFallbackText": "hijdeh",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "hijdeh"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„hijdeh“ bedeutet „achtzehn (18)“.",
+            "en": "“hijdeh” means “eighteen (18)”.",
+            "tr": "“hijdeh” “on sekiz (18)” demektir.",
+            "fa": "این واژه به معنی «هجده (۱۸)» است.",
+            "fa_hawar": "«hijdeh» be ma’nî-ye «hejdah (18)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "panzdeh"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "bîst"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "hijdeh"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u8-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u08-l01-v4",
+            "k-u08-l01-v5",
+            "k-u08-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„hijdeh“ bedeutet „achtzehn (18)“.",
+            "en": "“hijdeh” means “eighteen (18)”.",
+            "tr": "“hijdeh” “on sekiz (18)” demektir.",
+            "fa": "این واژه به معنی «هجده (۱۸)» است.",
+            "fa_hawar": "«hijdeh» be ma’nî-ye «hejdah (18)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "panzdeh"
+              },
+              "translation": {
+                "de": "fünfzehn (15)",
+                "en": "fifteen (15)",
+                "tr": "on beş (15)",
+                "fa": "پانزده (۱۵)",
+                "fa_hawar": "pânzdah (15)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "hijdeh"
+              },
+              "translation": {
+                "de": "achtzehn (18)",
+                "en": "eighteen (18)",
+                "tr": "on sekiz (18)",
+                "fa": "هجده (۱۸)",
+                "fa_hawar": "hejdah (18)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "bîst"
+              },
+              "translation": {
+                "de": "zwanzig (20)",
+                "en": "twenty (20)",
+                "tr": "yirmi (20)",
+                "fa": "بیست (۲۰)",
+                "fa_hawar": "bîst (20)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u8-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u08-l01-v1"
+          ],
+          "promptText": {
+            "de": "Es ist zwölf Uhr",
+            "en": "It is twelve o’clock",
+            "tr": "Saat on iki",
+            "fa": "ساعت دوازده است",
+            "fa_hawar": "Sâ’at davâzdah ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Saet dwanzdeh e“ = Es ist zwölf Uhr.",
+            "en": "“Saet dwanzdeh e” = It is twelve o’clock.",
+            "tr": "“Saet dwanzdeh e” = Saat on iki.",
+            "fa": "این جمله یعنی «ساعت دوازده است».",
+            "fa_hawar": "«Saet dwanzdeh e» ya’nî sâ’at davâzdah ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Saet",
+              "dwanzdeh",
+              "e"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "yanzdeh",
+              "îro"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l01-v6"
+          ],
+          "promptText": {
+            "de": "zwanzig (20)",
+            "en": "twenty (20)",
+            "tr": "yirmi (20)",
+            "fa": "بیست (۲۰)",
+            "fa_hawar": "bîst (20)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„bîst“ bedeutet „zwanzig (20)“.",
+            "en": "“bîst” means “twenty (20)”.",
+            "tr": "“bîst” “yirmi (20)” demektir.",
+            "fa": "این واژه به معنی «بیست (۲۰)» است.",
+            "fa_hawar": "«bîst» be ma’nî-ye «bîst (20)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "bîst"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l01-v2"
+          ],
+          "promptText": {
+            "de": "zwölf (12)",
+            "en": "twelve (12)",
+            "tr": "on iki (12)",
+            "fa": "دوازده (۱۲)",
+            "fa_hawar": "davâzdah (12)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„dwanzdeh“ bedeutet „zwölf (12)“.",
+            "en": "“dwanzdeh” means “twelve (12)”.",
+            "tr": "“dwanzdeh” “on iki (12)” demektir.",
+            "fa": "این واژه به معنی «دوازده (۱۲)» است.",
+            "fa_hawar": "«dwanzdeh» be ma’nî-ye «davâzdah (12)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "dwanzdeh"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u8-l2",
+      "unitId": "k-u8",
+      "order": 2,
+      "title": {
+        "de": "Zehner 30–100 & Preise",
+        "en": "Tens 30–100 & Prices",
+        "tr": "30–100 ve Fiyatlar",
+        "fa": "دهگان ۳۰ تا ۱۰۰ و قیمت",
+        "fa_hawar": "Dahgân-e 30 tâ 100 va qeymat"
+      },
+      "subtitle": {
+        "de": "sî, pêncî, sed, pere, biha, çend",
+        "en": "sî, pêncî, sed, pere, biha, çend",
+        "tr": "sî, pêncî, sed, pere, biha, çend",
+        "fa": "سی، پنجاه، صد، پول، قیمت",
+        "fa_hawar": "sî, pêncî, sed, pere, biha, çend"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u08-l02-v1",
+        "k-u08-l02-v2",
+        "k-u08-l02-v3",
+        "k-u08-l02-v4",
+        "k-u08-l02-v5",
+        "k-u08-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u8-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u08-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "sî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„sî“ bedeutet „dreißig (30)“.",
+            "en": "“sî” means “thirty (30)”.",
+            "tr": "“sî” “otuz (30)” demektir.",
+            "fa": "این واژه به معنی «سی (۳۰)» است.",
+            "fa_hawar": "«sî» be ma’nî-ye «sî (30)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "fünfzig (50)",
+                "en": "fifty (50)",
+                "tr": "elli (50)",
+                "fa": "پنجاه (۵۰)",
+                "fa_hawar": "pancâh (50)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u8-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u08-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u08_l02_w02.mp3",
+            "ttsFallbackText": "pêncî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "pêncî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„pêncî“ bedeutet „fünfzig (50)“.",
+            "en": "“pêncî” means “fifty (50)”.",
+            "tr": "“pêncî” “elli (50)” demektir.",
+            "fa": "این واژه به معنی «پنجاه (۵۰)» است.",
+            "fa_hawar": "«pêncî» be ma’nî-ye «pancâh (50)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "pêncî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "sed"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "pere"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u8-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u08-l02-v1",
+            "k-u08-l02-v2",
+            "k-u08-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„sî“ bedeutet „dreißig (30)“.",
+            "en": "“sî” means “thirty (30)”.",
+            "tr": "“sî” “otuz (30)” demektir.",
+            "fa": "این واژه به معنی «سی (۳۰)» است.",
+            "fa_hawar": "«sî» be ma’nî-ye «sî (30)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "sî"
+              },
+              "translation": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "pêncî"
+              },
+              "translation": {
+                "de": "fünfzig (50)",
+                "en": "fifty (50)",
+                "tr": "elli (50)",
+                "fa": "پنجاه (۵۰)",
+                "fa_hawar": "pancâh (50)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "sed"
+              },
+              "translation": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u8-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l02-v3"
+          ],
+          "promptText": {
+            "de": "hundert (100)",
+            "en": "one hundred (100)",
+            "tr": "yüz (100)",
+            "fa": "صد (۱۰۰)",
+            "fa_hawar": "sad (100)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sed“ bedeutet „hundert (100)“.",
+            "en": "“sed” means “one hundred (100)”.",
+            "tr": "“sed” “yüz (100)” demektir.",
+            "fa": "این واژه به معنی «صد (۱۰۰)» است.",
+            "fa_hawar": "«sed» be ma’nî-ye «sad (100)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sed"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u08-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "pere"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„pere“ bedeutet „Geld“.",
+            "en": "“pere” means “money”.",
+            "tr": "“pere” “para” demektir.",
+            "fa": "این واژه به معنی «پول» است.",
+            "fa_hawar": "«pere» be ma’nî-ye «pûl» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Preis / Wert",
+                "en": "price / value",
+                "tr": "fiyat / değer",
+                "fa": "قیمت",
+                "fa_hawar": "qeymat"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Geld",
+                "en": "money",
+                "tr": "para",
+                "fa": "پول",
+                "fa_hawar": "pûl"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u8-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u08-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u08_l02_w05.mp3",
+            "ttsFallbackText": "biha",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "biha"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„biha“ bedeutet „Preis / Wert“.",
+            "en": "“biha” means “price / value”.",
+            "tr": "“biha” “fiyat / değer” demektir.",
+            "fa": "این واژه به معنی «قیمت» است.",
+            "fa_hawar": "«biha» be ma’nî-ye «qeymat» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "pere"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "çend"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "biha"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u8-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u08-l02-v4",
+            "k-u08-l02-v5",
+            "k-u08-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„biha“ bedeutet „Preis / Wert“.",
+            "en": "“biha” means “price / value”.",
+            "tr": "“biha” “fiyat / değer” demektir.",
+            "fa": "این واژه به معنی «قیمت» است.",
+            "fa_hawar": "«biha» be ma’nî-ye «qeymat» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "pere"
+              },
+              "translation": {
+                "de": "Geld",
+                "en": "money",
+                "tr": "para",
+                "fa": "پول",
+                "fa_hawar": "pûl"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "biha"
+              },
+              "translation": {
+                "de": "Preis / Wert",
+                "en": "price / value",
+                "tr": "fiyat / değer",
+                "fa": "قیمت",
+                "fa_hawar": "qeymat"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "çend"
+              },
+              "translation": {
+                "de": "wie viel?",
+                "en": "how much?",
+                "tr": "ne kadar?",
+                "fa": "چند؟",
+                "fa_hawar": "çand?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u8-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u08-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wie viel kostet das?",
+            "en": "How much does this cost?",
+            "tr": "Bu ne kadar?",
+            "fa": "این چند است؟",
+            "fa_hawar": "În çand ast?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ev bi çendî ye?“ = Wie viel kostet das?",
+            "en": "“Ev bi çendî ye?” = How much is this?",
+            "tr": "“Ev bi çendî ye?” = Bu ne kadar?",
+            "fa": "این پرسش یعنی «این چند است؟».",
+            "fa_hawar": "«Ev bi çendî ye?» ya’nî în çand ast?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ev",
+              "bi çendî",
+              "ye"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "pere",
+              "sed"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l02-v6"
+          ],
+          "promptText": {
+            "de": "wie viel?",
+            "en": "how much?",
+            "tr": "ne kadar?",
+            "fa": "چند؟",
+            "fa_hawar": "çand?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„çend“ bedeutet „wie viel?“.",
+            "en": "“çend” means “how much?”.",
+            "tr": "“çend” “ne kadar?” demektir.",
+            "fa": "این واژه به معنی «چند؟» است.",
+            "fa_hawar": "«çend» be ma’nî-ye «çand?» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "çend"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l02-v2"
+          ],
+          "promptText": {
+            "de": "fünfzig (50)",
+            "en": "fifty (50)",
+            "tr": "elli (50)",
+            "fa": "پنجاه (۵۰)",
+            "fa_hawar": "pancâh (50)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„pêncî“ bedeutet „fünfzig (50)“.",
+            "en": "“pêncî” means “fifty (50)”.",
+            "tr": "“pêncî” “elli (50)” demektir.",
+            "fa": "این واژه به معنی «پنجاه (۵۰)» است.",
+            "fa_hawar": "«pêncî» be ma’nî-ye «pancâh (50)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "pêncî"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u8-l3",
+      "unitId": "k-u8",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u08-l01-v1",
+        "k-u08-l01-v3",
+        "k-u08-l01-v6",
+        "k-u08-l02-v1",
+        "k-u08-l02-v3",
+        "k-u08-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u8-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u08-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "yanzdeh"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„yanzdeh“ bedeutet „elf (11)“.",
+            "en": "“yanzdeh” means “eleven (11)”.",
+            "tr": "“yanzdeh” “on bir (11)” demektir.",
+            "fa": "این واژه به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yanzdeh» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "zwanzig (20)",
+                "en": "twenty (20)",
+                "tr": "yirmi (20)",
+                "fa": "بیست (۲۰)",
+                "fa_hawar": "bîst (20)"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u8-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u08-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u08_l01_w03.mp3",
+            "ttsFallbackText": "sêzdeh",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "sêzdeh"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„sêzdeh“ bedeutet „dreizehn (13)“.",
+            "en": "“sêzdeh” means “thirteen (13)”.",
+            "tr": "“sêzdeh” “on üç (13)” demektir.",
+            "fa": "این واژه به معنی «سیزده (۱۳)» است.",
+            "fa_hawar": "«sêzdeh» be ma’nî-ye «sîzdah (13)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "sêzdeh"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "bîst"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "sî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u8-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u08-l01-v1",
+            "k-u08-l01-v3",
+            "k-u08-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„yanzdeh“ bedeutet „elf (11)“.",
+            "en": "“yanzdeh” means “eleven (11)”.",
+            "tr": "“yanzdeh” “on bir (11)” demektir.",
+            "fa": "این واژه به معنی «یازده (۱۱)» است.",
+            "fa_hawar": "«yanzdeh» be ma’nî-ye «yâzdah (11)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "yanzdeh"
+              },
+              "translation": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "sêzdeh"
+              },
+              "translation": {
+                "de": "dreizehn (13)",
+                "en": "thirteen (13)",
+                "tr": "on üç (13)",
+                "fa": "سیزده (۱۳)",
+                "fa_hawar": "sîzdah (13)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "bîst"
+              },
+              "translation": {
+                "de": "zwanzig (20)",
+                "en": "twenty (20)",
+                "tr": "yirmi (20)",
+                "fa": "بیست (۲۰)",
+                "fa_hawar": "bîst (20)"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u8-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l01-v6"
+          ],
+          "promptText": {
+            "de": "zwanzig (20)",
+            "en": "twenty (20)",
+            "tr": "yirmi (20)",
+            "fa": "بیست (۲۰)",
+            "fa_hawar": "bîst (20)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„bîst“ bedeutet „zwanzig (20)“.",
+            "en": "“bîst” means “twenty (20)”.",
+            "tr": "“bîst” “yirmi (20)” demektir.",
+            "fa": "این واژه به معنی «بیست (۲۰)» است.",
+            "fa_hawar": "«bîst» be ma’nî-ye «bîst (20)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "bîst"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u08-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "sî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„sî“ bedeutet „dreißig (30)“.",
+            "en": "“sî” means “thirty (30)”.",
+            "tr": "“sî” “otuz (30)” demektir.",
+            "fa": "این واژه به معنی «سی (۳۰)» است.",
+            "fa_hawar": "«sî» be ma’nî-ye «sî (30)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "elf (11)",
+                "en": "eleven (11)",
+                "tr": "on bir (11)",
+                "fa": "یازده (۱۱)",
+                "fa_hawar": "yâzdah (11)"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u8-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u08-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u08_l02_w03.mp3",
+            "ttsFallbackText": "sed",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "sed"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„sed“ bedeutet „hundert (100)“.",
+            "en": "“sed” means “one hundred (100)”.",
+            "tr": "“sed” “yüz (100)” demektir.",
+            "fa": "این واژه به معنی «صد (۱۰۰)» است.",
+            "fa_hawar": "«sed» be ma’nî-ye «sad (100)» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "sî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "biha"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "sed"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u8-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u08-l02-v1",
+            "k-u08-l02-v3",
+            "k-u08-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„sed“ bedeutet „hundert (100)“.",
+            "en": "“sed” means “one hundred (100)”.",
+            "tr": "“sed” “yüz (100)” demektir.",
+            "fa": "این واژه به معنی «صد (۱۰۰)» است.",
+            "fa_hawar": "«sed» be ma’nî-ye «sad (100)» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "sî"
+              },
+              "translation": {
+                "de": "dreißig (30)",
+                "en": "thirty (30)",
+                "tr": "otuz (30)",
+                "fa": "سی (۳۰)",
+                "fa_hawar": "sî (30)"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "sed"
+              },
+              "translation": {
+                "de": "hundert (100)",
+                "en": "one hundred (100)",
+                "tr": "yüz (100)",
+                "fa": "صد (۱۰۰)",
+                "fa_hawar": "sad (100)"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "biha"
+              },
+              "translation": {
+                "de": "Preis / Wert",
+                "en": "price / value",
+                "tr": "fiyat / değer",
+                "fa": "قیمت",
+                "fa_hawar": "qeymat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u8-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u08-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wie viel kostet das?",
+            "en": "How much does this cost?",
+            "tr": "Bu ne kadar?",
+            "fa": "این چند است؟",
+            "fa_hawar": "În çand ast?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ev bi çendî ye?“ = Wie viel kostet das?",
+            "en": "“Ev bi çendî ye?” = How much is this?",
+            "tr": "“Ev bi çendî ye?” = Bu ne kadar?",
+            "fa": "این پرسش یعنی «این چند است؟».",
+            "fa_hawar": "«Ev bi çendî ye?» ya’nî în çand ast?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ev",
+              "bi çendî",
+              "ye"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "pere",
+              "sed"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l02-v5"
+          ],
+          "promptText": {
+            "de": "Preis / Wert",
+            "en": "price / value",
+            "tr": "fiyat / değer",
+            "fa": "قیمت",
+            "fa_hawar": "qeymat"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„biha“ bedeutet „Preis / Wert“.",
+            "en": "“biha” means “price / value”.",
+            "tr": "“biha” “fiyat / değer” demektir.",
+            "fa": "این واژه به معنی «قیمت» است.",
+            "fa_hawar": "«biha» be ma’nî-ye «qeymat» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "biha"
+            ]
+          }
+        },
+        {
+          "id": "k-u8-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u08-l01-v3"
+          ],
+          "promptText": {
+            "de": "dreizehn (13)",
+            "en": "thirteen (13)",
+            "tr": "on üç (13)",
+            "fa": "سیزده (۱۳)",
+            "fa_hawar": "sîzdah (13)"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„sêzdeh“ bedeutet „dreizehn (13)“.",
+            "en": "“sêzdeh” means “thirteen (13)”.",
+            "tr": "“sêzdeh” “on üç (13)” demektir.",
+            "fa": "این واژه به معنی «سیزده (۱۳)» است.",
+            "fa_hawar": "«sêzdeh» be ma’nî-ye «sîzdah (13)» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "sêzdeh"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

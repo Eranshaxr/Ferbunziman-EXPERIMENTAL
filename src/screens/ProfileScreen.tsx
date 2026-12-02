@@ -2,26 +2,34 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import {
-  isSupabaseConfigured,
   pushProgressToSupabase,
   signInWithEmail,
-  signOutFromSupabase,
   signUpWithEmail,
 } from '../services/supabaseSync';
 import { useAppStore } from '../store/useAppStore';
-import { DIALECT_THEMES, UI_COLORS, getLatinFontFamily } from '../theme/dialects';
+import { getLatinFontFamily } from '../theme/dialects';
+import { ThemePreference } from '../theme/tokens';
+import { useAppTheme } from '../theme/useTheme';
 import { DialectId, ScriptType, SourceLanguage } from '../types/content';
 
 export const ProfileScreen: React.FC = () => {
   const { t } = useTranslation();
+  const { tokens } = useAppTheme();
   const state = useAppStore();
   const {
     sourceLanguage,
     setSourceLanguage,
+    setLocalAuth,
+    soundEffectsEnabled,
+    setSoundEffectsEnabled,
+    themePreference,
+    setThemePreference,
     activeDialect,
     setActiveDialect,
     soraniScript,
     setSoraniScript,
+    persianScript,
+    setPersianScript,
     fontScale,
     setFontScale,
     xp,
@@ -34,7 +42,6 @@ export const ProfileScreen: React.FC = () => {
     resetProgress,
   } = state;
 
-  const theme = DIALECT_THEMES[activeDialect];
   const activeStats = progressByDialect[activeDialect];
   const totalLearnedWords =
     progressByDialect.kurmanci.learnedVocabIds.length +
@@ -45,6 +52,8 @@ export const ProfileScreen: React.FC = () => {
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
+  const [focusedField, setFocusedField] = useState<'email' | 'password' | null>(null);
   const [authMessage, setAuthMessage] = useState<string | null>(null);
 
   const handleAuth = async (mode: 'signin' | 'signup') => {
@@ -78,169 +87,304 @@ export const ProfileScreen: React.FC = () => {
   };
 
   const handleSignOut = async () => {
-    await signOutFromSupabase();
+    setLocalAuth('', '', null);
     setProfile({ id: 'local-guest', displayName: 'Guest', isGuest: true });
     setAuthMessage(null);
   };
 
+  const chipStyle = (active: boolean) => [
+    styles.chip,
+    {
+      backgroundColor: active ? tokens.greenContainer : tokens.surfaceElevated,
+      borderColor: active ? tokens.green : tokens.border,
+    },
+  ];
+
+  const themeOptions: Array<{ id: ThemePreference; label: string }> = [
+    { id: 'system', label: 'System' },
+    { id: 'light', label: 'Hell' },
+    { id: 'dark', label: 'Dunkel' },
+  ];
+
   return (
-    <ScrollView contentContainerStyle={styles.container}>
-      <Text style={[styles.screenTitle, { fontSize: 22 * fontScale }]}>{t('profile.title')}</Text>
+    <ScrollView
+      style={{ backgroundColor: tokens.background }}
+      contentContainerStyle={styles.container}
+    >
+      <Text style={[styles.screenTitle, { color: tokens.textPrimary, fontSize: 22 * fontScale }]}>
+        {t('profile.title')}
+      </Text>
 
       {/* Stats Grid */}
       <View style={styles.statsGrid}>
-        <View style={styles.statCard}>
-          <Text style={[styles.statValue, { color: UI_COLORS.xp }]}>★ {xp}</Text>
-          <Text style={styles.statLabel}>{t('profile.totalXp')}</Text>
+        <View
+          style={[
+            styles.statCard,
+            { backgroundColor: tokens.surface, borderColor: tokens.border },
+          ]}
+        >
+          <Text style={[styles.statValue, { color: tokens.gold }]}>★ {xp}</Text>
+          <Text style={[styles.statLabel, { color: tokens.textSecondary }]}>
+            {t('profile.totalXp')}
+          </Text>
         </View>
-        <View style={styles.statCard}>
-          <Text style={[styles.statValue, { color: UI_COLORS.streak }]}>🔥 {streakDays}</Text>
-          <Text style={styles.statLabel}>{t('profile.streak')}</Text>
+        <View
+          style={[
+            styles.statCard,
+            { backgroundColor: tokens.surface, borderColor: tokens.border },
+          ]}
+        >
+          <Text style={[styles.statValue, { color: tokens.gold }]}>🔥 {streakDays}</Text>
+          <Text style={[styles.statLabel, { color: tokens.textSecondary }]}>
+            {t('profile.streak')}
+          </Text>
         </View>
-        <View style={styles.statCard}>
-          <Text style={[styles.statValue, { color: theme.primary }]}>{totalLearnedWords}</Text>
-          <Text style={styles.statLabel}>{t('profile.learnedWords')}</Text>
+        <View
+          style={[
+            styles.statCard,
+            { backgroundColor: tokens.surface, borderColor: tokens.border },
+          ]}
+        >
+          <Text style={[styles.statValue, { color: tokens.green }]}>{totalLearnedWords}</Text>
+          <Text style={[styles.statLabel, { color: tokens.textSecondary }]}>
+            {t('profile.learnedWords')}
+          </Text>
         </View>
-        <View style={styles.statCard}>
-          <Text style={[styles.statValue, { color: UI_COLORS.success }]}>
+        <View
+          style={[
+            styles.statCard,
+            { backgroundColor: tokens.surface, borderColor: tokens.border },
+          ]}
+        >
+          <Text style={[styles.statValue, { color: tokens.green }]}>
             {totalCompletedLessons}
           </Text>
-          <Text style={styles.statLabel}>{t('profile.completedLessons')}</Text>
+          <Text style={[styles.statLabel, { color: tokens.textSecondary }]}>
+            {t('profile.completedLessons')}
+          </Text>
         </View>
       </View>
 
       {/* Settings Card */}
-      <View style={styles.card}>
-        <Text style={[styles.cardTitle, { fontSize: 17 * fontScale }]}>{t('profile.settings')}</Text>
+      <View style={[styles.card, { backgroundColor: tokens.surface, borderColor: tokens.border }]}>
+        <Text style={[styles.cardTitle, { color: tokens.textPrimary, fontSize: 17 * fontScale }]}>
+          {t('profile.settings')}
+        </Text>
 
-        {/* Source Language */}
-        <Text style={styles.fieldLabel}>{t('profile.sourceLanguage')}</Text>
+        {/* Theme Preference */}
+        <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>
+          Erscheinungsbild / Theme
+        </Text>
         <View style={styles.rowWrap}>
-          {(['de', 'en', 'tr'] as SourceLanguage[]).map((lang) => (
+          {themeOptions.map((opt) => (
             <Pressable
-              key={lang}
-              onPress={() => setSourceLanguage(lang)}
-              style={[
-                styles.chip,
-                sourceLanguage === lang && {
-                  borderColor: theme.primary,
-                  backgroundColor: theme.surfaceTint,
-                },
-              ]}
+              key={opt.id}
+              onPress={() => setThemePreference(opt.id)}
+              style={chipStyle((themePreference ?? 'system') === opt.id)}
             >
-              <Text style={styles.chipText}>{lang.toUpperCase()}</Text>
+              <Text style={[styles.chipText, { color: tokens.textPrimary }]}>{opt.label}</Text>
             </Pressable>
           ))}
         </View>
 
-        {/* Active Dialect */}
-        <Text style={styles.fieldLabel}>{t('profile.activeDialect')}</Text>
+        {/* Source Language */}
+        <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>
+          {t('profile.sourceLanguage')}
+        </Text>
+        <View style={styles.rowWrap}>
+          {(['de', 'en', 'tr', 'fa'] as SourceLanguage[]).map((lang) => (
+            <Pressable
+              key={lang}
+              onPress={() => setSourceLanguage(lang)}
+              style={chipStyle(sourceLanguage === lang)}
+            >
+              <Text style={[styles.chipText, { color: tokens.textPrimary }]}>
+                {lang.toUpperCase()}
+              </Text>
+            </Pressable>
+          ))}
+        </View>
+
+        {sourceLanguage === 'fa' && (
+          <>
+            <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>
+              خط فارسی / Persian Script
+            </Text>
+            <View style={styles.rowWrap}>
+              {(['arabic', 'hawar'] as ScriptType[]).map((script) => (
+                <Pressable
+                  key={script}
+                  onPress={() => setPersianScript(script)}
+                  style={chipStyle(persianScript === script)}
+                >
+                  <Text style={[styles.chipText, { color: tokens.textPrimary }]}>
+                    {script === 'arabic' ? 'عربی-فارسی (RTL)' : 'Latin / Hawar (LTR)'}
+                  </Text>
+                </Pressable>
+              ))}
+            </View>
+          </>
+        )}
+
+        <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>
+          {t('profile.activeDialect')}
+        </Text>
         <View style={styles.rowWrap}>
           {(['kurmanci', 'sorani'] as DialectId[]).map((d) => (
             <Pressable
               key={d}
               onPress={() => setActiveDialect(d)}
-              style={[
-                styles.chip,
-                activeDialect === d && {
-                  borderColor: DIALECT_THEMES[d].primary,
-                  backgroundColor: DIALECT_THEMES[d].surfaceTint,
-                },
-              ]}
+              style={chipStyle(activeDialect === d)}
             >
-              <Text style={styles.chipText}>
-                {DIALECT_THEMES[d].label} ({progressByDialect[d].completedLessonIds.length})
+              <Text style={[styles.chipText, { color: tokens.textPrimary }]}>
+                {d === 'kurmanci' ? 'Kurmancî' : 'Soranî / سۆرانی'} (
+                {progressByDialect[d].completedLessonIds.length})
               </Text>
             </Pressable>
           ))}
         </View>
 
         {/* Sorani Script */}
-        <Text style={styles.fieldLabel}>{t('profile.soraniScript')}</Text>
+        <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>
+          {t('profile.soraniScript')}
+        </Text>
         <View style={styles.rowWrap}>
           {(['arabic', 'hawar'] as ScriptType[]).map((scr) => (
             <Pressable
               key={scr}
               onPress={() => setSoraniScript(scr)}
-              style={[
-                styles.chip,
-                soraniScript === scr && {
-                  borderColor: DIALECT_THEMES.sorani.primary,
-                  backgroundColor: DIALECT_THEMES.sorani.surfaceTint,
-                },
-              ]}
+              style={chipStyle(soraniScript === scr)}
             >
-              <Text style={styles.chipText}>
+              <Text style={[styles.chipText, { color: tokens.textPrimary }]}>
                 {scr === 'arabic' ? t('onboarding.scriptArabic') : t('onboarding.scriptHawar')}
               </Text>
             </Pressable>
           ))}
         </View>
 
+        {/* Sound effects */}
+        <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>Soundeffekte</Text>
+        <View style={styles.rowWrap}>
+          {([true, false] as const).map((enabled) => (
+            <Pressable
+              key={String(enabled)}
+              onPress={() => setSoundEffectsEnabled(enabled)}
+              style={chipStyle((soundEffectsEnabled ?? true) === enabled)}
+            >
+              <Text style={[styles.chipText, { color: tokens.textPrimary }]}>
+                {enabled ? '🔊 An' : '🔇 Aus'}
+              </Text>
+            </Pressable>
+          ))}
+        </View>
+
         {/* Accessibility Font Scale */}
-        <Text style={styles.fieldLabel}>{t('profile.fontScale')}</Text>
+        <Text style={[styles.fieldLabel, { color: tokens.textSecondary }]}>
+          {t('profile.fontScale')}
+        </Text>
         <View style={styles.rowWrap}>
           {[0.95, 1.0, 1.15, 1.3].map((scale) => (
             <Pressable
               key={scale}
               onPress={() => setFontScale(scale)}
-              style={[
-                styles.chip,
-                fontScale === scale && {
-                  borderColor: theme.primary,
-                  backgroundColor: theme.surfaceTint,
-                },
-              ]}
+              style={chipStyle(fontScale === scale)}
             >
-              <Text style={styles.chipText}>{Math.round(scale * 100)}%</Text>
+              <Text style={[styles.chipText, { color: tokens.textPrimary }]}>
+                {Math.round(scale * 100)}%
+              </Text>
             </Pressable>
           ))}
         </View>
       </View>
 
-      {/* Account & Supabase Sync */}
-      <View style={styles.card}>
-        <Text style={[styles.cardTitle, { fontSize: 17 * fontScale }]}>
+      {/* Account & Sync */}
+      <View style={[styles.card, { backgroundColor: tokens.surface, borderColor: tokens.border }]}>
+        <Text style={[styles.cardTitle, { color: tokens.textPrimary, fontSize: 17 * fontScale }]}>
           {t('profile.accountSync')}
         </Text>
-        <Text style={styles.mutedText}>
+        <Text style={[styles.mutedText, { color: tokens.textSecondary }]}>
           {profile.isGuest
             ? t('profile.guestMode')
             : t('profile.signedInAs', { email: profile.email ?? profile.displayName })}
         </Text>
-        {!isSupabaseConfigured() && (
-          <Text style={styles.mutedText}>{t('profile.syncLocalNote')}</Text>
-        )}
 
         {profile.isGuest ? (
           <View style={styles.authForm}>
             <TextInput
               value={email}
               onChangeText={setEmail}
+              onFocus={() => setFocusedField('email')}
+              onBlur={() => setFocusedField(null)}
               placeholder={t('profile.emailPlaceholder')}
+              placeholderTextColor={tokens.textDisabled}
               autoCapitalize="none"
               keyboardType="email-address"
-              style={styles.input}
+              style={[
+                styles.input,
+                {
+                  backgroundColor: tokens.surfaceElevated,
+                  borderColor: focusedField === 'email' ? tokens.green : tokens.border,
+                  color: tokens.textPrimary,
+                },
+              ]}
             />
-            <TextInput
-              value={password}
-              onChangeText={setPassword}
-              placeholder={t('profile.passwordPlaceholder')}
-              secureTextEntry
-              style={styles.input}
-            />
+            <View style={{ position: 'relative', justifyContent: 'center' }}>
+              <TextInput
+                value={password}
+                onChangeText={setPassword}
+                onFocus={() => setFocusedField('password')}
+                onBlur={() => setFocusedField(null)}
+                placeholder={t('profile.passwordPlaceholder')}
+                placeholderTextColor={tokens.textDisabled}
+                secureTextEntry={!showPassword}
+                style={[
+                  styles.input,
+                  {
+                    paddingRight: 44,
+                    backgroundColor: tokens.surfaceElevated,
+                    borderColor: focusedField === 'password' ? tokens.green : tokens.border,
+                    color: tokens.textPrimary,
+                  },
+                ]}
+              />
+              <Pressable
+                onPress={() => setShowPassword((v) => !v)}
+                style={{ position: 'absolute', right: 12, padding: 4 }}
+                accessibilityLabel="Toggle password visibility"
+              >
+                <Text style={{ fontSize: 18 }}>{showPassword ? '🙈' : '👁️'}</Text>
+              </Pressable>
+            </View>
             <View style={styles.rowWrap}>
               <Pressable
                 onPress={() => handleAuth('signin')}
-                style={[styles.authBtn, { backgroundColor: theme.primary }]}
+                style={[
+                  styles.authBtn,
+                  {
+                    backgroundColor: tokens.green,
+                    borderBottomWidth: 3,
+                    borderBottomColor: tokens.greenPressed,
+                  },
+                ]}
               >
-                <Text style={styles.authBtnText}>{t('profile.signIn')}</Text>
+                <Text style={[styles.authBtnText, { color: tokens.onGreen }]}>
+                  {t('profile.signIn')}
+                </Text>
               </Pressable>
               <Pressable
                 onPress={() => handleAuth('signup')}
-                style={[styles.authBtn, { backgroundColor: theme.accent }]}
+                style={[
+                  styles.authBtn,
+                  {
+                    backgroundColor: tokens.surfaceElevated,
+                    borderWidth: 1.5,
+                    borderColor: tokens.border,
+                  },
+                ]}
               >
-                <Text style={styles.authBtnText}>{t('profile.signUp')}</Text>
+                <Text style={[styles.authBtnText, { color: tokens.textPrimary }]}>
+                  {t('profile.signUp')}
+                </Text>
               </Pressable>
             </View>
           </View>
@@ -248,25 +392,60 @@ export const ProfileScreen: React.FC = () => {
           <View style={styles.rowWrap}>
             <Pressable
               onPress={handleSync}
-              style={[styles.authBtn, { backgroundColor: theme.primary }]}
+              style={[
+                styles.authBtn,
+                {
+                  backgroundColor: tokens.green,
+                  borderBottomWidth: 3,
+                  borderBottomColor: tokens.greenPressed,
+                },
+              ]}
             >
-              <Text style={styles.authBtnText}>{t('profile.syncNow')}</Text>
+              <Text style={[styles.authBtnText, { color: tokens.onGreen }]}>
+                {t('profile.syncNow')}
+              </Text>
             </Pressable>
             <Pressable
               onPress={handleSignOut}
-              style={[styles.authBtn, { backgroundColor: UI_COLORS.textMuted }]}
+              style={[
+                styles.authBtn,
+                {
+                  backgroundColor: tokens.surfaceElevated,
+                  borderWidth: 1.5,
+                  borderColor: tokens.border,
+                },
+              ]}
             >
-              <Text style={styles.authBtnText}>{t('profile.signOut')}</Text>
+              <Text style={[styles.authBtnText, { color: tokens.textPrimary }]}>
+                {t('profile.signOut')}
+              </Text>
             </Pressable>
           </View>
         )}
 
-        {lastSyncedAt && <Text style={styles.mutedText}>Last sync: {lastSyncedAt}</Text>}
-        {authMessage && <Text style={styles.authMsg}>{authMessage}</Text>}
+        {lastSyncedAt && (
+          <Text style={[styles.mutedText, { color: tokens.textSecondary }]}>
+            Last sync: {lastSyncedAt}
+          </Text>
+        )}
+        {authMessage && (
+          <Text style={[styles.authMsg, { color: tokens.gold }]}>{authMessage}</Text>
+        )}
       </View>
 
-      <Pressable onPress={resetProgress} style={styles.resetBtn}>
-        <Text style={styles.resetBtnText}>
+      <Pressable
+        onPress={resetProgress}
+        style={[
+          styles.resetBtn,
+          {
+            borderColor: tokens.red,
+            backgroundColor: tokens.redContainer,
+            borderBottomWidth: 3,
+            borderBottomColor: tokens.redPressed,
+          },
+        ]}
+      >
+        <Text style={[styles.resetBtnText, { color: tokens.redText }]}>
           {t('profile.resetProgress')} ({activeStats.completedLessonIds.length})
         </Text>
       </Pressable>
@@ -282,7 +461,6 @@ const styles = StyleSheet.create({
   },
   screenTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   statsGrid: {
     flexDirection: 'row',
@@ -292,9 +470,7 @@ const styles = StyleSheet.create({
   },
   statCard: {
     width: '48%',
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
-    borderColor: UI_COLORS.border,
+    borderWidth: 1.5,
     borderRadius: 16,
     padding: 14,
     gap: 4,
@@ -306,24 +482,19 @@ const styles = StyleSheet.create({
   statLabel: {
     fontFamily: getLatinFontFamily(false),
     fontSize: 12,
-    color: UI_COLORS.textMuted,
   },
   card: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
-    borderColor: UI_COLORS.border,
+    borderWidth: 1.5,
     borderRadius: 18,
     padding: 16,
     gap: 10,
   },
   cardTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   fieldLabel: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 13,
-    color: UI_COLORS.textMuted,
     marginTop: 4,
   },
   rowWrap: {
@@ -332,31 +503,25 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   chip: {
-    borderWidth: 2,
-    borderColor: UI_COLORS.border,
+    borderWidth: 1.5,
     borderRadius: 12,
     paddingHorizontal: 12,
     paddingVertical: 8,
-    backgroundColor: UI_COLORS.bg,
   },
   chipText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 13,
-    color: UI_COLORS.text,
   },
   mutedText: {
     fontFamily: getLatinFontFamily(false),
     fontSize: 12,
-    color: UI_COLORS.textMuted,
   },
   authForm: {
     gap: 8,
     marginTop: 4,
   },
   input: {
-    backgroundColor: UI_COLORS.bg,
     borderWidth: 1.5,
-    borderColor: UI_COLORS.borderStrong,
     borderRadius: 12,
     paddingHorizontal: 12,
     paddingVertical: 10,
@@ -370,24 +535,20 @@ const styles = StyleSheet.create({
   },
   authBtnText: {
     fontFamily: getLatinFontFamily(true),
-    color: '#FFFFFF',
     fontSize: 13,
   },
   authMsg: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 12,
-    color: UI_COLORS.warning,
   },
   resetBtn: {
     borderWidth: 1.5,
-    borderColor: UI_COLORS.error,
     borderRadius: 14,
     paddingVertical: 12,
     alignItems: 'center',
   },
   resetBtnText: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.error,
     fontSize: 14,
   },
 });

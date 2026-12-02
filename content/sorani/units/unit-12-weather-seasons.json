@@ -1,0 +1,1764 @@
+{
+  "id": "s-u12",
+  "courseId": "sorani-a1",
+  "order": 12,
+  "title": {
+    "de": "Wetter & Jahreszeiten",
+    "en": "Weather & Seasons",
+    "tr": "Hava Durumu ve Mevsimler",
+    "fa": "آب‌وهوا و فصل‌ها",
+    "fa_hawar": "Âb-o-havâ va fasl-hâ"
+  },
+  "description": {
+    "de": "Über Wetter, Temperaturen und die vier Jahreszeiten sprechen.",
+    "en": "Talk about the weather, temperatures, and the four seasons.",
+    "tr": "Hava durumu, sıcaklıklar ve dört mevsim hakkında konuşma.",
+    "fa": "صحبت درباره آب‌وهوا، دما و چهار فصل سال به سورانی.",
+    "fa_hawar": "Sohbat darbâre-ye âb-o-havâ, damâ va çahâr fasl be Sorânî."
+  },
+  "icon": "sun",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Wetter-Sätze mit „کەش“ & „-ە“",
+      "en": "Grammar: Describing Weather",
+      "tr": "Dilbilgisi: Hava Durumu",
+      "fa": "نکته دستوری: وصف آب‌وهوا",
+      "fa_hawar": "Nokte-ye dastûrî: Vasf-e âb-o-havâ"
+    },
+    "summary": {
+      "de": "„ئەمڕۆ کەش گەرمە“ (Heute ist das Wetter warm): Nach dem Adjektiv folgt die Kopula „-ە“ (-e).",
+      "en": "“ئەمڕۆ کەش گەرمە” means “Today the weather is warm” — adjectives take the suffix “-e” (-ە) as “is”.",
+      "tr": "“ئەمڕۆ کەش گەرمە” “Bugün hava sıcak” demektir — sıfatın sonuna “-ە” (-e) eklenir.",
+      "fa": "«ئەمڕۆ کەش گەرمە» یعنی امروز هوا گرم است؛ پسوند «-ە» در پایان صفت نقش «است» دارد.",
+      "fa_hawar": "«Emro keş germe» ya’nî emrûz havâ garm ast; pasvand-e «-e» dar pâyân-e sefat naqş-e «ast» dârad."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u12-l1",
+      "unitId": "s-u12",
+      "order": 1,
+      "title": {
+        "de": "Wetter",
+        "en": "Weather",
+        "tr": "Hava durumu",
+        "fa": "آب‌وهوا",
+        "fa_hawar": "Âb-o-havâ"
+      },
+      "subtitle": {
+        "de": "خۆر، باران، بەفر، با، گەرم، سارد",
+        "en": "xor, baran, befir, ba, germ, sard",
+        "tr": "xor, baran, befir, ba, germ, sard",
+        "fa": "خۆر، باران، بەفر، با، گەرم، سارد",
+        "fa_hawar": "xor, baran, befir, ba, germ, sard"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u12-l01-v1",
+        "s-u12-l01-v2",
+        "s-u12-l01-v3",
+        "s-u12-l01-v4",
+        "s-u12-l01-v5",
+        "s-u12-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u12-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u12-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "خۆر",
+            "hawar": "xor"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„خۆر“ (xor) bedeutet „Sonne“.",
+            "en": "“خۆر” (xor) means “sun”.",
+            "tr": "“خۆر” (xor) “güneş” demektir.",
+            "fa": "«خۆر» به معنی «خورشید» است.",
+            "fa_hawar": "«xor» be ma’nî-ye «xorşîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Sonne",
+                "en": "sun",
+                "tr": "güneş",
+                "fa": "خورشید",
+                "fa_hawar": "xorşîd"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Regen",
+                "en": "rain",
+                "tr": "yağmur",
+                "fa": "باران",
+                "fa_hawar": "bârân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Schnee",
+                "en": "snow",
+                "tr": "kar",
+                "fa": "برف",
+                "fa_hawar": "barf"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u12-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u12-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u12_l01_w02.mp3",
+            "ttsFallbackText": "baran",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "باران",
+            "hawar": "baran"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„باران“ (baran) bedeutet „Regen“.",
+            "en": "“باران” (baran) means “rain”.",
+            "tr": "“باران” (baran) “yağmur” demektir.",
+            "fa": "«باران» به معنی «باران» است.",
+            "fa_hawar": "«baran» be ma’nî-ye «bârân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "باران",
+                "hawar": "baran"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "بەفر",
+                "hawar": "befir"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "با",
+                "hawar": "ba"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u12-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u12-l01-v1",
+            "s-u12-l01-v2",
+            "s-u12-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„خۆر“ (xor) bedeutet „Sonne“.",
+            "en": "“خۆر” (xor) means “sun”.",
+            "tr": "“خۆر” (xor) “güneş” demektir.",
+            "fa": "«خۆر» به معنی «خورشید» است.",
+            "fa_hawar": "«xor» be ma’nî-ye «xorşîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "خۆر",
+                "hawar": "xor"
+              },
+              "translation": {
+                "de": "Sonne",
+                "en": "sun",
+                "tr": "güneş",
+                "fa": "خورشید",
+                "fa_hawar": "xorşîd"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "باران",
+                "hawar": "baran"
+              },
+              "translation": {
+                "de": "Regen",
+                "en": "rain",
+                "tr": "yağmur",
+                "fa": "باران",
+                "fa_hawar": "bârân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "بەفر",
+                "hawar": "befir"
+              },
+              "translation": {
+                "de": "Schnee",
+                "en": "snow",
+                "tr": "kar",
+                "fa": "برف",
+                "fa_hawar": "barf"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u12-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l01-v3"
+          ],
+          "promptText": {
+            "de": "Schnee",
+            "en": "snow",
+            "tr": "kar",
+            "fa": "برف",
+            "fa_hawar": "barf"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„بەفر“ (befir) bedeutet „Schnee“.",
+            "en": "“بەفر” (befir) means “snow”.",
+            "tr": "“بەفر” (befir) “kar” demektir.",
+            "fa": "«بەفر» به معنی «برف» است.",
+            "fa_hawar": "«befir» be ma’nî-ye «barf» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "بەفر"
+            ],
+            "hawar": [
+              "befir"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u12-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "با",
+            "hawar": "ba"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„با“ (ba) bedeutet „Wind“.",
+            "en": "“با” (ba) means “wind”.",
+            "tr": "“با” (ba) “rüzgar” demektir.",
+            "fa": "«با» به معنی «باد» است.",
+            "fa_hawar": "«ba» be ma’nî-ye «bâd» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "warm / heiß",
+                "en": "warm / hot",
+                "tr": "sıcak",
+                "fa": "گرم",
+                "fa_hawar": "garm"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Wind",
+                "en": "wind",
+                "tr": "rüzgar",
+                "fa": "باد",
+                "fa_hawar": "bâd"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Sonne",
+                "en": "sun",
+                "tr": "güneş",
+                "fa": "خورشید",
+                "fa_hawar": "xorşîd"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u12-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u12-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u12_l01_w05.mp3",
+            "ttsFallbackText": "germ",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "گەرم",
+            "hawar": "germ"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„گەرم“ (germ) bedeutet „warm / heiß“.",
+            "en": "“گەرم” (germ) means “warm / hot”.",
+            "tr": "“گەرم” (germ) “sıcak” demektir.",
+            "fa": "«گەرم» به معنی «گرم» است.",
+            "fa_hawar": "«germ» be ma’nî-ye «garm» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "با",
+                "hawar": "ba"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "سارد",
+                "hawar": "sard"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "گەرم",
+                "hawar": "germ"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u12-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u12-l01-v4",
+            "s-u12-l01-v5",
+            "s-u12-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„گەرم“ (germ) bedeutet „warm / heiß“.",
+            "en": "“گەرم” (germ) means “warm / hot”.",
+            "tr": "“گەرم” (germ) “sıcak” demektir.",
+            "fa": "«گەرم» به معنی «گرم» است.",
+            "fa_hawar": "«germ» be ma’nî-ye «garm» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "با",
+                "hawar": "ba"
+              },
+              "translation": {
+                "de": "Wind",
+                "en": "wind",
+                "tr": "rüzgar",
+                "fa": "باد",
+                "fa_hawar": "bâd"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "گەرم",
+                "hawar": "germ"
+              },
+              "translation": {
+                "de": "warm / heiß",
+                "en": "warm / hot",
+                "tr": "sıcak",
+                "fa": "گرم",
+                "fa_hawar": "garm"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "سارد",
+                "hawar": "sard"
+              },
+              "translation": {
+                "de": "kalt",
+                "en": "cold",
+                "tr": "soğuk",
+                "fa": "سرد",
+                "fa_hawar": "sard"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u12-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u12-l01-v1"
+          ],
+          "promptText": {
+            "de": "Heute ist es kalt",
+            "en": "Today it is cold",
+            "tr": "Bugün hava soğuk",
+            "fa": "امروز هوا سرد است",
+            "fa_hawar": "Emrûz havâ sard ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئەمڕۆ ساردە“ = Heute ist es kalt.",
+            "en": "“ئەمڕۆ ساردە” = Today it is cold.",
+            "tr": "“ئەمڕۆ ساردە” = Bugün soğuk.",
+            "fa": "«ئەمڕۆ ساردە» یعنی امروز سرد است.",
+            "fa_hawar": "«Emro sarde» ya’nî emrûz sard ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئەمڕۆ",
+              "ساردە"
+            ],
+            "hawar": [
+              "Emro",
+              "sarde"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "گەرم",
+              "باران"
+            ],
+            "hawar": [
+              "germ",
+              "baran"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l01-v6"
+          ],
+          "promptText": {
+            "de": "kalt",
+            "en": "cold",
+            "tr": "soğuk",
+            "fa": "سرد",
+            "fa_hawar": "sard"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„سارد“ (sard) bedeutet „kalt“.",
+            "en": "“سارد” (sard) means “cold”.",
+            "tr": "“سارد” (sard) “soğuk” demektir.",
+            "fa": "«سارد» به معنی «سرد» است.",
+            "fa_hawar": "«sard» be ma’nî-ye «sard» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "سارد"
+            ],
+            "hawar": [
+              "sard"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l01-v2"
+          ],
+          "promptText": {
+            "de": "Regen",
+            "en": "rain",
+            "tr": "yağmur",
+            "fa": "باران",
+            "fa_hawar": "bârân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„باران“ (baran) bedeutet „Regen“.",
+            "en": "“باران” (baran) means “rain”.",
+            "tr": "“باران” (baran) “yağmur” demektir.",
+            "fa": "«باران» به معنی «باران» است.",
+            "fa_hawar": "«baran» be ma’nî-ye «bârân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "باران"
+            ],
+            "hawar": [
+              "baran"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u12-l2",
+      "unitId": "s-u12",
+      "order": 2,
+      "title": {
+        "de": "Jahreszeiten & Natur",
+        "en": "Seasons & Nature",
+        "tr": "Mevsimler ve Doğa",
+        "fa": "فصل‌ها و طبیعت",
+        "fa_hawar": "Fasl-hâ va tabî’at"
+      },
+      "subtitle": {
+        "de": "بەهار، هاوین، پایز، زستان، چیا",
+        "en": "behar, hawîn, payz, zistan, çiya",
+        "tr": "behar, hawîn, payz, zistan, çiya",
+        "fa": "بەهار، هاوین، پایز، زستان، چیا",
+        "fa_hawar": "behar, hawîn, payz, zistan, çiya"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u12-l02-v1",
+        "s-u12-l02-v2",
+        "s-u12-l02-v3",
+        "s-u12-l02-v4",
+        "s-u12-l02-v5",
+        "s-u12-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u12-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u12-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "بەهار",
+            "hawar": "behar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„بەهار“ (behar) bedeutet „Frühling“.",
+            "en": "“بەهار” (behar) means “spring”.",
+            "tr": "“بەهار” (behar) “ilkbahar” demektir.",
+            "fa": "«بەهار» به معنی «بهار» است.",
+            "fa_hawar": "«behar» be ma’nî-ye «bahâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Frühling",
+                "en": "spring",
+                "tr": "ilkbahar",
+                "fa": "بهار",
+                "fa_hawar": "bahâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Sommer",
+                "en": "summer",
+                "tr": "yaz",
+                "fa": "تابستان",
+                "fa_hawar": "tâbestân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Herbst",
+                "en": "autumn / fall",
+                "tr": "sonbahar",
+                "fa": "پاییز",
+                "fa_hawar": "pâyîz"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u12-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u12-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u12_l02_w02.mp3",
+            "ttsFallbackText": "hawîn",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "هاوین",
+            "hawar": "hawîn"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„هاوین“ (hawîn) bedeutet „Sommer“.",
+            "en": "“هاوین” (hawîn) means “summer”.",
+            "tr": "“هاوین” (hawîn) “yaz” demektir.",
+            "fa": "«هاوین» به معنی «تابستان» است.",
+            "fa_hawar": "«hawîn» be ma’nî-ye «tâbestân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "هاوین",
+                "hawar": "hawîn"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "پایز",
+                "hawar": "payz"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "زستان",
+                "hawar": "zistan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u12-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u12-l02-v1",
+            "s-u12-l02-v2",
+            "s-u12-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بەهار“ (behar) bedeutet „Frühling“.",
+            "en": "“بەهار” (behar) means “spring”.",
+            "tr": "“بەهار” (behar) “ilkbahar” demektir.",
+            "fa": "«بەهار» به معنی «بهار» است.",
+            "fa_hawar": "«behar» be ma’nî-ye «bahâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بەهار",
+                "hawar": "behar"
+              },
+              "translation": {
+                "de": "Frühling",
+                "en": "spring",
+                "tr": "ilkbahar",
+                "fa": "بهار",
+                "fa_hawar": "bahâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "هاوین",
+                "hawar": "hawîn"
+              },
+              "translation": {
+                "de": "Sommer",
+                "en": "summer",
+                "tr": "yaz",
+                "fa": "تابستان",
+                "fa_hawar": "tâbestân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "پایز",
+                "hawar": "payz"
+              },
+              "translation": {
+                "de": "Herbst",
+                "en": "autumn / fall",
+                "tr": "sonbahar",
+                "fa": "پاییز",
+                "fa_hawar": "pâyîz"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u12-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l02-v3"
+          ],
+          "promptText": {
+            "de": "Herbst",
+            "en": "autumn / fall",
+            "tr": "sonbahar",
+            "fa": "پاییز",
+            "fa_hawar": "pâyîz"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„پایز“ (payz) bedeutet „Herbst“.",
+            "en": "“پایز” (payz) means “autumn / fall”.",
+            "tr": "“پایز” (payz) “sonbahar” demektir.",
+            "fa": "«پایز» به معنی «پاییز» است.",
+            "fa_hawar": "«payz» be ma’nî-ye «pâyîz» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "پایز"
+            ],
+            "hawar": [
+              "payz"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u12-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "زستان",
+            "hawar": "zistan"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„زستان“ (zistan) bedeutet „Winter“.",
+            "en": "“زستان” (zistan) means “winter”.",
+            "tr": "“زستان” (zistan) “kış” demektir.",
+            "fa": "«زستان» به معنی «زمستان» است.",
+            "fa_hawar": "«zistan» be ma’nî-ye «zemestân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Berg",
+                "en": "mountain",
+                "tr": "dağ",
+                "fa": "کوه",
+                "fa_hawar": "kûh"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Winter",
+                "en": "winter",
+                "tr": "kış",
+                "fa": "زمستان",
+                "fa_hawar": "zemestân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Frühling",
+                "en": "spring",
+                "tr": "ilkbahar",
+                "fa": "بهار",
+                "fa_hawar": "bahâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u12-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u12-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u12_l02_w05.mp3",
+            "ttsFallbackText": "çiya",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "چیا",
+            "hawar": "çiya"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„چیا“ (çiya) bedeutet „Berg“.",
+            "en": "“چیا” (çiya) means “mountain”.",
+            "tr": "“چیا” (çiya) “dağ” demektir.",
+            "fa": "«چیا» به معنی «کوه» است.",
+            "fa_hawar": "«çiya» be ma’nî-ye «kûh» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "زستان",
+                "hawar": "zistan"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دار",
+                "hawar": "dar"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "چیا",
+                "hawar": "çiya"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u12-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u12-l02-v4",
+            "s-u12-l02-v5",
+            "s-u12-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„چیا“ (çiya) bedeutet „Berg“.",
+            "en": "“چیا” (çiya) means “mountain”.",
+            "tr": "“چیا” (çiya) “dağ” demektir.",
+            "fa": "«چیا» به معنی «کوه» است.",
+            "fa_hawar": "«çiya» be ma’nî-ye «kûh» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "زستان",
+                "hawar": "zistan"
+              },
+              "translation": {
+                "de": "Winter",
+                "en": "winter",
+                "tr": "kış",
+                "fa": "زمستان",
+                "fa_hawar": "zemestân"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "چیا",
+                "hawar": "çiya"
+              },
+              "translation": {
+                "de": "Berg",
+                "en": "mountain",
+                "tr": "dağ",
+                "fa": "کوه",
+                "fa_hawar": "kûh"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دار",
+                "hawar": "dar"
+              },
+              "translation": {
+                "de": "Baum",
+                "en": "tree",
+                "tr": "ağaç",
+                "fa": "درخت",
+                "fa_hawar": "deraxt"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u12-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u12-l02-v1"
+          ],
+          "promptText": {
+            "de": "Der Sommer ist warm",
+            "en": "Summer is warm",
+            "tr": "Yaz sıcaktır",
+            "fa": "تابستان گرم است",
+            "fa_hawar": "Tâbestân garm ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„هاوین گەرمە“ = Der Sommer ist warm.",
+            "en": "“هاوین گەرمە” = Summer is warm.",
+            "tr": "“هاوین گەرمە” = Yaz sıcaktır.",
+            "fa": "«هاوین گەرمە» یعنی تابستان گرم است.",
+            "fa_hawar": "«Hawîn germe» ya’nî tâbestân garm ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "هاوین",
+              "گەرمە"
+            ],
+            "hawar": [
+              "Hawîn",
+              "germe"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "زستان",
+              "سارد"
+            ],
+            "hawar": [
+              "zistan",
+              "sard"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l02-v6"
+          ],
+          "promptText": {
+            "de": "Baum",
+            "en": "tree",
+            "tr": "ağaç",
+            "fa": "درخت",
+            "fa_hawar": "deraxt"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دار“ (dar) bedeutet „Baum“.",
+            "en": "“دار” (dar) means “tree”.",
+            "tr": "“دار” (dar) “ağaç” demektir.",
+            "fa": "«دار» به معنی «درخت» است.",
+            "fa_hawar": "«dar» be ma’nî-ye «deraxt» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دار"
+            ],
+            "hawar": [
+              "dar"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l02-v2"
+          ],
+          "promptText": {
+            "de": "Sommer",
+            "en": "summer",
+            "tr": "yaz",
+            "fa": "تابستان",
+            "fa_hawar": "tâbestân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„هاوین“ (hawîn) bedeutet „Sommer“.",
+            "en": "“هاوین” (hawîn) means “summer”.",
+            "tr": "“هاوین” (hawîn) “yaz” demektir.",
+            "fa": "«هاوین» به معنی «تابستان» است.",
+            "fa_hawar": "«hawîn» be ma’nî-ye «tâbestân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "هاوین"
+            ],
+            "hawar": [
+              "hawîn"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u12-l3",
+      "unitId": "s-u12",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u12-l01-v1",
+        "s-u12-l01-v3",
+        "s-u12-l01-v6",
+        "s-u12-l02-v1",
+        "s-u12-l02-v3",
+        "s-u12-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u12-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u12-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "خۆر",
+            "hawar": "xor"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„خۆر“ (xor) bedeutet „Sonne“.",
+            "en": "“خۆر” (xor) means “sun”.",
+            "tr": "“خۆر” (xor) “güneş” demektir.",
+            "fa": "«خۆر» به معنی «خورشید» است.",
+            "fa_hawar": "«xor» be ma’nî-ye «xorşîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Sonne",
+                "en": "sun",
+                "tr": "güneş",
+                "fa": "خورشید",
+                "fa_hawar": "xorşîd"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Schnee",
+                "en": "snow",
+                "tr": "kar",
+                "fa": "برف",
+                "fa_hawar": "barf"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "kalt",
+                "en": "cold",
+                "tr": "soğuk",
+                "fa": "سرد",
+                "fa_hawar": "sard"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u12-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u12-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u12_l01_w03.mp3",
+            "ttsFallbackText": "befir",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "بەفر",
+            "hawar": "befir"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„بەفر“ (befir) bedeutet „Schnee“.",
+            "en": "“بەفر” (befir) means “snow”.",
+            "tr": "“بەفر” (befir) “kar” demektir.",
+            "fa": "«بەفر» به معنی «برف» است.",
+            "fa_hawar": "«befir» be ma’nî-ye «barf» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "بەفر",
+                "hawar": "befir"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "سارد",
+                "hawar": "sard"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "بەهار",
+                "hawar": "behar"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u12-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u12-l01-v1",
+            "s-u12-l01-v3",
+            "s-u12-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„خۆر“ (xor) bedeutet „Sonne“.",
+            "en": "“خۆر” (xor) means “sun”.",
+            "tr": "“خۆر” (xor) “güneş” demektir.",
+            "fa": "«خۆر» به معنی «خورشید» است.",
+            "fa_hawar": "«xor» be ma’nî-ye «xorşîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "خۆر",
+                "hawar": "xor"
+              },
+              "translation": {
+                "de": "Sonne",
+                "en": "sun",
+                "tr": "güneş",
+                "fa": "خورشید",
+                "fa_hawar": "xorşîd"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "بەفر",
+                "hawar": "befir"
+              },
+              "translation": {
+                "de": "Schnee",
+                "en": "snow",
+                "tr": "kar",
+                "fa": "برف",
+                "fa_hawar": "barf"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "سارد",
+                "hawar": "sard"
+              },
+              "translation": {
+                "de": "kalt",
+                "en": "cold",
+                "tr": "soğuk",
+                "fa": "سرد",
+                "fa_hawar": "sard"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u12-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l01-v6"
+          ],
+          "promptText": {
+            "de": "kalt",
+            "en": "cold",
+            "tr": "soğuk",
+            "fa": "سرد",
+            "fa_hawar": "sard"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„سارد“ (sard) bedeutet „kalt“.",
+            "en": "“سارد” (sard) means “cold”.",
+            "tr": "“سارد” (sard) “soğuk” demektir.",
+            "fa": "«سارد» به معنی «سرد» است.",
+            "fa_hawar": "«sard» be ma’nî-ye «sard» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "سارد"
+            ],
+            "hawar": [
+              "sard"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u12-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "بەهار",
+            "hawar": "behar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„بەهار“ (behar) bedeutet „Frühling“.",
+            "en": "“بەهار” (behar) means “spring”.",
+            "tr": "“بەهار” (behar) “ilkbahar” demektir.",
+            "fa": "«بەهار» به معنی «بهار» است.",
+            "fa_hawar": "«behar» be ma’nî-ye «bahâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Herbst",
+                "en": "autumn / fall",
+                "tr": "sonbahar",
+                "fa": "پاییز",
+                "fa_hawar": "pâyîz"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Frühling",
+                "en": "spring",
+                "tr": "ilkbahar",
+                "fa": "بهار",
+                "fa_hawar": "bahâr"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Sonne",
+                "en": "sun",
+                "tr": "güneş",
+                "fa": "خورشید",
+                "fa_hawar": "xorşîd"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u12-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u12-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u12_l02_w03.mp3",
+            "ttsFallbackText": "payz",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "پایز",
+            "hawar": "payz"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„پایز“ (payz) bedeutet „Herbst“.",
+            "en": "“پایز” (payz) means “autumn / fall”.",
+            "tr": "“پایز” (payz) “sonbahar” demektir.",
+            "fa": "«پایز» به معنی «پاییز» است.",
+            "fa_hawar": "«payz» be ma’nî-ye «pâyîz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "بەهار",
+                "hawar": "behar"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "چیا",
+                "hawar": "çiya"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پایز",
+                "hawar": "payz"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u12-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u12-l02-v1",
+            "s-u12-l02-v3",
+            "s-u12-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„پایز“ (payz) bedeutet „Herbst“.",
+            "en": "“پایز” (payz) means “autumn / fall”.",
+            "tr": "“پایز” (payz) “sonbahar” demektir.",
+            "fa": "«پایز» به معنی «پاییز» است.",
+            "fa_hawar": "«payz» be ma’nî-ye «pâyîz» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بەهار",
+                "hawar": "behar"
+              },
+              "translation": {
+                "de": "Frühling",
+                "en": "spring",
+                "tr": "ilkbahar",
+                "fa": "بهار",
+                "fa_hawar": "bahâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "پایز",
+                "hawar": "payz"
+              },
+              "translation": {
+                "de": "Herbst",
+                "en": "autumn / fall",
+                "tr": "sonbahar",
+                "fa": "پاییز",
+                "fa_hawar": "pâyîz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "چیا",
+                "hawar": "çiya"
+              },
+              "translation": {
+                "de": "Berg",
+                "en": "mountain",
+                "tr": "dağ",
+                "fa": "کوه",
+                "fa_hawar": "kûh"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u12-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u12-l02-v1"
+          ],
+          "promptText": {
+            "de": "Der Sommer ist warm",
+            "en": "Summer is warm",
+            "tr": "Yaz sıcaktır",
+            "fa": "تابستان گرم است",
+            "fa_hawar": "Tâbestân garm ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„هاوین گەرمە“ = Der Sommer ist warm.",
+            "en": "“هاوین گەرمە” = Summer is warm.",
+            "tr": "“هاوین گەرمە” = Yaz sıcaktır.",
+            "fa": "«هاوین گەرمە» یعنی تابستان گرم است.",
+            "fa_hawar": "«Hawîn germe» ya’nî tâbestân garm ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "هاوین",
+              "گەرمە"
+            ],
+            "hawar": [
+              "Hawîn",
+              "germe"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "زستان",
+              "سارد"
+            ],
+            "hawar": [
+              "zistan",
+              "sard"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l02-v5"
+          ],
+          "promptText": {
+            "de": "Berg",
+            "en": "mountain",
+            "tr": "dağ",
+            "fa": "کوه",
+            "fa_hawar": "kûh"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„چیا“ (çiya) bedeutet „Berg“.",
+            "en": "“چیا” (çiya) means “mountain”.",
+            "tr": "“چیا” (çiya) “dağ” demektir.",
+            "fa": "«چیا» به معنی «کوه» است.",
+            "fa_hawar": "«çiya» be ma’nî-ye «kûh» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "چیا"
+            ],
+            "hawar": [
+              "çiya"
+            ]
+          }
+        },
+        {
+          "id": "s-u12-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u12-l01-v3"
+          ],
+          "promptText": {
+            "de": "Schnee",
+            "en": "snow",
+            "tr": "kar",
+            "fa": "برف",
+            "fa_hawar": "barf"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„بەفر“ (befir) bedeutet „Schnee“.",
+            "en": "“بەفر” (befir) means “snow”.",
+            "tr": "“بەفر” (befir) “kar” demektir.",
+            "fa": "«بەفر» به معنی «برف» است.",
+            "fa_hawar": "«befir» be ma’nî-ye «barf» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "بەفر"
+            ],
+            "hawar": [
+              "befir"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,11 @@
   "id": "s-u4",
   "courseId": "sorani-a1",
   "order": 4,
-  "title": { "de": "Familie & Zuhause", "en": "Family & Home", "tr": "Aile ve Ev" },
+  "title": {
+    "de": "Familie & Zuhause",
+    "en": "Family & Home",
+    "tr": "Aile ve Ev"
+  },
   "description": {
     "de": "Wichtige Wörter rund um Familie, Eltern und Geschwister auf Sorani.",
     "en": "Essential words for family, parents, and siblings in Sorani.",
@@ -14,146 +18,508 @@
       "id": "s-u4-l1",
       "unitId": "s-u4",
       "order": 6,
-      "title": { "de": "Meine Familie", "en": "My Family", "tr": "Ailem" },
-      "subtitle": { "de": "خێزان، دایک، باوک، برا، خوشک", "en": "خێزان، دایک، باوک، برا، خوشک", "tr": "خێزان، دایک، باوک، برا، خوشک" },
+      "title": {
+        "de": "Meine Familie",
+        "en": "My Family",
+        "tr": "Ailem",
+        "fa": "خانواده من",
+        "fa_hawar": "Xânevâde-ye man"
+      },
+      "subtitle": {
+        "de": "خێزان، دایک، باوک، برا، خوشک",
+        "en": "خێزان، دایک، باوک، برا، خوشک",
+        "tr": "خێزان، دایک، باوک، برا، خوشک"
+      },
       "xpReward": 25,
-      "vocabIds": ["s-xezan", "s-dayik", "s-bawk", "s-bira", "s-xusk", "s-mal"],
+      "vocabIds": [
+        "s-xezan",
+        "s-dayik",
+        "s-bawk",
+        "s-bira",
+        "s-xusk",
+        "s-mal"
+      ],
       "reviewStatus": "unverified",
       "exercises": [
         {
           "id": "s-u4-l1-e1",
           "type": "image_match",
-          "vocabIds": ["s-xezan"],
-          "promptText": { "arabic": "خێزان", "hawar": "xêzan" },
-          "instruction": { "de": "Wähle das passende Bild:", "en": "Choose the matching image:", "tr": "Uygun resmi seç:" },
-          "explanation": { "de": "„خێزان“ (xêzan) bedeutet „Familie“.", "en": "“خێزان” (xêzan) means “family”.", "tr": "“خێزان” (xêzan) “aile” demektir." },
+          "vocabIds": [
+            "s-xezan"
+          ],
+          "promptText": {
+            "arabic": "خێزان",
+            "hawar": "xêzan"
+          },
+          "instruction": {
+            "de": "Wähle das passende Bild:",
+            "en": "Choose the matching image:",
+            "tr": "Uygun resmi seç:"
+          },
+          "explanation": {
+            "de": "„خێزان“ (xêzan) bedeutet „Familie“.",
+            "en": "“خێزان” (xêzan) means “family”.",
+            "tr": "“خێزان” (xêzan) “aile” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "family", "label": { "de": "Familie", "en": "Family", "tr": "Aile" } },
-            { "id": "c2", "illustrationKey": "house", "label": { "de": "Haus", "en": "House", "tr": "Ev" } },
-            { "id": "c3", "illustrationKey": "water", "label": { "de": "Wasser", "en": "Water", "tr": "Su" } },
-            { "id": "c4", "illustrationKey": "sun", "label": { "de": "Sonne / Tag", "en": "Sun / Day", "tr": "Güneş / Gün" } }
+            {
+              "id": "c1",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Familie",
+                "en": "Family",
+                "tr": "Aile",
+                "fa": "خانواده",
+                "fa_hawar": "xânevâde"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Haus",
+                "en": "House",
+                "tr": "Ev"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "water",
+              "label": {
+                "de": "Wasser",
+                "en": "Water",
+                "tr": "Su"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Sonne / Tag",
+                "en": "Sun / Day",
+                "tr": "Güneş / Gün"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "s-u4-l1-e2",
           "type": "image_match",
-          "vocabIds": ["s-mal"],
-          "promptText": { "arabic": "ماڵ", "hawar": "mal" },
-          "instruction": { "de": "Wähle das passende Bild:", "en": "Choose the matching image:", "tr": "Uygun resmi seç:" },
-          "explanation": { "de": "„ماڵ“ (mal) bedeutet „Haus / Zuhause“.", "en": "“ماڵ” (mal) means “house / home”.", "tr": "“ماڵ” (mal) “ev” demektir." },
+          "vocabIds": [
+            "s-mal"
+          ],
+          "promptText": {
+            "arabic": "ماڵ",
+            "hawar": "mal"
+          },
+          "instruction": {
+            "de": "Wähle das passende Bild:",
+            "en": "Choose the matching image:",
+            "tr": "Uygun resmi seç:"
+          },
+          "explanation": {
+            "de": "„ماڵ“ (mal) bedeutet „Haus / Zuhause“.",
+            "en": "“ماڵ” (mal) means “house / home”.",
+            "tr": "“ماڵ” (mal) “ev” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "illustrationKey": "tea", "label": { "de": "Tee", "en": "Tea", "tr": "Çay" } },
-            { "id": "c2", "illustrationKey": "house", "label": { "de": "Haus", "en": "House", "tr": "Ev" } },
-            { "id": "c3", "illustrationKey": "apple", "label": { "de": "Apfel", "en": "Apple", "tr": "Elma" } },
-            { "id": "c4", "illustrationKey": "family", "label": { "de": "Familie", "en": "Family", "tr": "Aile" } }
+            {
+              "id": "c1",
+              "illustrationKey": "tea",
+              "label": {
+                "de": "Tee",
+                "en": "Tea",
+                "tr": "Çay"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Haus",
+                "en": "House",
+                "tr": "Ev"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "apple",
+              "label": {
+                "de": "Apfel",
+                "en": "Apple",
+                "tr": "Elma"
+              }
+            },
+            {
+              "id": "c4",
+              "illustrationKey": "family",
+              "label": {
+                "de": "Familie",
+                "en": "Family",
+                "tr": "Aile",
+                "fa": "خانواده",
+                "fa_hawar": "xânevâde"
+              }
+            }
           ],
           "correctChoiceId": "c2"
         },
         {
           "id": "s-u4-l1-e3",
           "type": "pair_match",
-          "vocabIds": ["s-dayik", "s-bawk", "s-bira", "s-xusk"],
-          "instruction": { "de": "Verbinde die Familienmitglieder:", "en": "Match the family members:", "tr": "Aile üyelerini eşleştir:" },
-          "explanation": { "de": "دایک/dayik = Mutter, باوک/bawk = Vater, برا/bira = Bruder, خوشک/xuşk = Schwester.", "en": "دایک/dayik = mother, باوک/bawk = father, برا/bira = brother, خوشک/xuşk = sister.", "tr": "دایک/dayik = anne, باوک/bawk = baba, برا/bira = erkek kardeş, خوشک/xuşk = kız kardeş." },
+          "vocabIds": [
+            "s-dayik",
+            "s-bawk",
+            "s-bira",
+            "s-xusk"
+          ],
+          "instruction": {
+            "de": "Verbinde die Familienmitglieder:",
+            "en": "Match the family members:",
+            "tr": "Aile üyelerini eşleştir:"
+          },
+          "explanation": {
+            "de": "دایک/dayik = Mutter, باوک/bawk = Vater, برا/bira = Bruder, خوشک/xuşk = Schwester.",
+            "en": "دایک/dayik = mother, باوک/bawk = father, برا/bira = brother, خوشک/xuşk = sister.",
+            "tr": "دایک/dayik = anne, باوک/bawk = baba, برا/bira = erkek kardeş, خوشک/xuşk = kız kardeş."
+          },
           "reviewStatus": "unverified",
           "pairs": [
-            { "id": "p1", "kurdish": { "arabic": "دایک", "hawar": "dayik" }, "translation": { "de": "Mutter", "en": "mother", "tr": "anne" } },
-            { "id": "p2", "kurdish": { "arabic": "باوک", "hawar": "bawk" }, "translation": { "de": "Vater", "en": "father", "tr": "baba" } },
-            { "id": "p3", "kurdish": { "arabic": "برا", "hawar": "bira" }, "translation": { "de": "Bruder", "en": "brother", "tr": "erkek kardeş" } },
-            { "id": "p4", "kurdish": { "arabic": "خوشک", "hawar": "xuşk" }, "translation": { "de": "Schwester", "en": "sister", "tr": "kız kardeş" } }
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "دایک",
+                "hawar": "dayik"
+              },
+              "translation": {
+                "de": "Mutter",
+                "en": "mother",
+                "tr": "anne",
+                "fa": "مادر",
+                "fa_hawar": "mâdar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "باوک",
+                "hawar": "bawk"
+              },
+              "translation": {
+                "de": "Vater",
+                "en": "father",
+                "tr": "baba",
+                "fa": "پدر",
+                "fa_hawar": "pedar"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "برا",
+                "hawar": "bira"
+              },
+              "translation": {
+                "de": "Bruder",
+                "en": "brother",
+                "tr": "erkek kardeş",
+                "fa": "برادر",
+                "fa_hawar": "barâdar"
+              }
+            },
+            {
+              "id": "p4",
+              "kurdish": {
+                "arabic": "خوشک",
+                "hawar": "xuşk"
+              },
+              "translation": {
+                "de": "Schwester",
+                "en": "sister",
+                "tr": "kız kardeş",
+                "fa": "خواهر",
+                "fa_hawar": "xâhar"
+              }
+            }
           ]
         },
         {
           "id": "s-u4-l1-e4",
           "type": "listening",
-          "vocabIds": ["s-dayik"],
-          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "dayik", "ttsIsEmergencyFallback": true },
-          "transcript": { "arabic": "دایک", "hawar": "dayik" },
-          "instruction": { "de": "Höre zu und wähle das Wort:", "en": "Listen and choose the word:", "tr": "Dinle ve kelimeyi seç:" },
-          "explanation": { "de": "„دایک“ (dayik) bedeutet „Mutter“.", "en": "“دایک” (dayik) means “mother”.", "tr": "“دایک” (dayik) “anne” demektir." },
+          "vocabIds": [
+            "s-dayik"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": null,
+            "ttsFallbackText": "dayik",
+            "ttsIsEmergencyFallback": true
+          },
+          "transcript": {
+            "arabic": "دایک",
+            "hawar": "dayik"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das Wort:",
+            "en": "Listen and choose the word:",
+            "tr": "Dinle ve kelimeyi seç:"
+          },
+          "explanation": {
+            "de": "„دایک“ (dayik) bedeutet „Mutter“.",
+            "en": "“دایک” (dayik) means “mother”.",
+            "tr": "“دایک” (dayik) “anne” demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "text": { "arabic": "دایک", "hawar": "dayik" } },
-            { "id": "c2", "text": { "arabic": "باوک", "hawar": "bawk" } },
-            { "id": "c3", "text": { "arabic": "برا", "hawar": "bira" } }
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دایک",
+                "hawar": "dayik"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "باوک",
+                "hawar": "bawk"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "برا",
+                "hawar": "bira"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "s-u4-l1-e5",
           "type": "word_tiles",
-          "vocabIds": ["s-dayik", "s-bawk"],
-          "promptText": { "de": "Mutter und Vater", "en": "Mother and father", "tr": "Anne ve baba" },
+          "vocabIds": [
+            "s-dayik",
+            "s-bawk"
+          ],
+          "promptText": {
+            "de": "Mutter und Vater",
+            "en": "Mother and father",
+            "tr": "Anne ve baba"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Baue die Wortgruppe:", "en": "Build the phrase:", "tr": "İfadeyi oluştur:" },
-          "explanation": { "de": "„دایک و باوک“ / „dayik û bawk“.", "en": "“دایک و باوک” / “dayik û bawk”.", "tr": "“دایک و باوک” / “dayik û bawk”." },
+          "instruction": {
+            "de": "Baue die Wortgruppe:",
+            "en": "Build the phrase:",
+            "tr": "İfadeyi oluştur:"
+          },
+          "explanation": {
+            "de": "„دایک و باوک“ / „dayik û bawk“.",
+            "en": "“دایک و باوک” / “dayik û bawk”.",
+            "tr": "“دایک و باوک” / “dayik û bawk”."
+          },
           "reviewStatus": "unverified",
-          "correctTokens": { "arabic": ["دایک", "و", "باوک"], "hawar": ["dayik", "û", "bawk"] },
-          "distractorTokens": { "arabic": ["برا", "ماڵ"], "hawar": ["bira", "mal"] }
+          "correctTokens": {
+            "arabic": [
+              "دایک",
+              "و",
+              "باوک"
+            ],
+            "hawar": [
+              "dayik",
+              "û",
+              "bawk"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "برا",
+              "ماڵ"
+            ],
+            "hawar": [
+              "bira",
+              "mal"
+            ]
+          }
         },
         {
           "id": "s-u4-l1-e6",
           "type": "free_text",
-          "vocabIds": ["s-dayik"],
-          "promptText": { "de": "Mutter", "en": "mother", "tr": "anne" },
+          "vocabIds": [
+            "s-dayik"
+          ],
+          "promptText": {
+            "de": "Mutter",
+            "en": "mother",
+            "tr": "anne",
+            "fa": "مادر",
+            "fa_hawar": "mâdar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Mutter“ auf Sorani:", "en": "Type “mother” in Sorani:", "tr": "Sorani “anne” yaz:" },
-          "explanation": { "de": "„دایک“ bzw. „dayik“.", "en": "“دایک” or “dayik”.", "tr": "“دایک” veya “dayik”." },
+          "instruction": {
+            "de": "Schreibe „Mutter“ auf Sorani:",
+            "en": "Type “mother” in Sorani:",
+            "tr": "Sorani “anne” yaz:"
+          },
+          "explanation": {
+            "de": "„دایک“ bzw. „dayik“.",
+            "en": "“دایک” or “dayik”.",
+            "tr": "“دایک” veya “dayik”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["دایک"], "hawar": ["dayik"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "دایک"
+            ],
+            "hawar": [
+              "dayik"
+            ]
+          }
         },
         {
           "id": "s-u4-l1-e7",
           "type": "free_text",
-          "vocabIds": ["s-bawk"],
-          "promptText": { "de": "Vater", "en": "father", "tr": "baba" },
+          "vocabIds": [
+            "s-bawk"
+          ],
+          "promptText": {
+            "de": "Vater",
+            "en": "father",
+            "tr": "baba",
+            "fa": "پدر",
+            "fa_hawar": "pedar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Vater“ auf Sorani:", "en": "Type “father” in Sorani:", "tr": "Sorani “baba” yaz:" },
-          "explanation": { "de": "„باوک“ bzw. „bawk“.", "en": "“باوک” or “bawk”.", "tr": "“باوک” veya “bawk”." },
+          "instruction": {
+            "de": "Schreibe „Vater“ auf Sorani:",
+            "en": "Type “father” in Sorani:",
+            "tr": "Sorani “baba” yaz:"
+          },
+          "explanation": {
+            "de": "„باوک“ bzw. „bawk“.",
+            "en": "“باوک” or “bawk”.",
+            "tr": "“باوک” veya “bawk”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["باوک"], "hawar": ["bawk"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "باوک"
+            ],
+            "hawar": [
+              "bawk"
+            ]
+          }
         },
         {
           "id": "s-u4-l1-e8",
           "type": "free_text",
-          "vocabIds": ["s-bira"],
-          "promptText": { "de": "Bruder", "en": "brother", "tr": "erkek kardeş" },
+          "vocabIds": [
+            "s-bira"
+          ],
+          "promptText": {
+            "de": "Bruder",
+            "en": "brother",
+            "tr": "erkek kardeş",
+            "fa": "برادر",
+            "fa_hawar": "barâdar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Bruder“ auf Sorani:", "en": "Type “brother” in Sorani:", "tr": "Sorani “erkek kardeş” yaz:" },
-          "explanation": { "de": "„برا“ bzw. „bira“.", "en": "“برا” or “bira”.", "tr": "“برا” veya “bira”." },
+          "instruction": {
+            "de": "Schreibe „Bruder“ auf Sorani:",
+            "en": "Type “brother” in Sorani:",
+            "tr": "Sorani “erkek kardeş” yaz:"
+          },
+          "explanation": {
+            "de": "„برا“ bzw. „bira“.",
+            "en": "“برا” or “bira”.",
+            "tr": "“برا” veya “bira”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["برا"], "hawar": ["bira"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "برا"
+            ],
+            "hawar": [
+              "bira"
+            ]
+          }
         },
         {
           "id": "s-u4-l1-e9",
           "type": "free_text",
-          "vocabIds": ["s-xusk"],
-          "promptText": { "de": "Schwester", "en": "sister", "tr": "kız kardeş" },
+          "vocabIds": [
+            "s-xusk"
+          ],
+          "promptText": {
+            "de": "Schwester",
+            "en": "sister",
+            "tr": "kız kardeş",
+            "fa": "خواهر",
+            "fa_hawar": "xâhar"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Schwester“ auf Sorani:", "en": "Type “sister” in Sorani:", "tr": "Sorani “kız kardeş” yaz:" },
-          "explanation": { "de": "„خوشک“ bzw. „xuşk“.", "en": "“خوشک” or “xuşk”.", "tr": "“خوشک” veya “xuşk”." },
+          "instruction": {
+            "de": "Schreibe „Schwester“ auf Sorani:",
+            "en": "Type “sister” in Sorani:",
+            "tr": "Sorani “kız kardeş” yaz:"
+          },
+          "explanation": {
+            "de": "„خوشک“ bzw. „xuşk“.",
+            "en": "“خوشک” or “xuşk”.",
+            "tr": "“خوشک” veya “xuşk”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["خوشک"], "hawar": ["xuşk"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "خوشک"
+            ],
+            "hawar": [
+              "xuşk"
+            ]
+          }
         },
         {
           "id": "s-u4-l1-e10",
           "type": "free_text",
-          "vocabIds": ["s-xezan"],
-          "promptText": { "de": "Familie", "en": "family", "tr": "aile" },
+          "vocabIds": [
+            "s-xezan"
+          ],
+          "promptText": {
+            "de": "Familie",
+            "en": "family",
+            "tr": "aile",
+            "fa": "خانواده",
+            "fa_hawar": "xânevâde"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe „Familie“ auf Sorani:", "en": "Type “family” in Sorani:", "tr": "Sorani “aile” yaz:" },
-          "explanation": { "de": "„خێزان“ bzw. „xêzan“.", "en": "“خێزان” or “xêzan”.", "tr": "“خێزان” veya “xêzan”." },
+          "instruction": {
+            "de": "Schreibe „Familie“ auf Sorani:",
+            "en": "Type “family” in Sorani:",
+            "tr": "Sorani “aile” yaz:"
+          },
+          "explanation": {
+            "de": "„خێزان“ bzw. „xêzan“.",
+            "en": "“خێزان” or “xêzan”.",
+            "tr": "“خێزان” veya “xêzan”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["خێزان"], "hawar": ["xêzan"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "خێزان"
+            ],
+            "hawar": [
+              "xêzan"
+            ]
+          }
         }
       ]
     }

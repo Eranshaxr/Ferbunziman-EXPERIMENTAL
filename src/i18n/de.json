@@ -88,5 +88,18 @@
     "syncNow": "Jetzt synchronisieren",
     "syncLocalNote": "Supabase-Sync ist vorbereitet. Ohne konfigurierte .env-Keys werden Fortschritte lokal gespeichert.",
     "resetProgress": "Fortschritt zurücksetzen"
+  },
+  "auth": {
+    "registerSubtitle": "Erstelle dein Konto, um deinen Lernfortschritt auf deinem PC zu speichern.",
+    "loginSubtitle": "Melde dich an, um deinen gespeicherten Lernfortschritt zu laden.",
+    "registerTab": "Registrieren",
+    "loginTab": "Anmelden",
+    "emailPlaceholder": "E-Mail-Adresse",
+    "passwordPlaceholder": "Passwort (min. 4 Zeichen)",
+    "registerBtn": "Registrieren & weiter",
+    "loginBtn": "Anmelden & laden",
+    "loading": "Bitte warten...",
+    "skipGuest": "Ohne Konto fortfahren",
+    "chooseLang": "1. Sprache wählen"
   }
 }

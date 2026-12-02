@@ -3,12 +3,16 @@ import { initReactI18next } from 'react-i18next';
 import de from './de.json';
 import en from './en.json';
 import tr from './tr.json';
-import { SourceLanguage } from '../types/content';
+import fa from './fa.json';
+import faHawar from './fa-hawar.json';
+import { ScriptType, SourceLanguage } from '../types/content';
 
 export const resources = {
   de: { translation: de },
   en: { translation: en },
   tr: { translation: tr },
+  fa: { translation: fa },
+  fa_hawar: { translation: faHawar },
 } as const;
 
 if (!i18n.isInitialized) {
@@ -22,9 +26,10 @@ if (!i18n.isInitialized) {
   });
 }
 
-export function setAppLanguage(lang: SourceLanguage) {
-  if (i18n.language !== lang) {
-    i18n.changeLanguage(lang);
+export function setAppLanguage(lang: SourceLanguage, persianScript: ScriptType = 'arabic') {
+  const target = lang === 'fa' && persianScript === 'hawar' ? 'fa_hawar' : lang;
+  if (i18n.language !== target) {
+    i18n.changeLanguage(target);
   }
 }
 

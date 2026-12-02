@@ -88,5 +88,18 @@
     "syncNow": "Şimdi senkronize et",
     "syncLocalNote": "Supabase senkronizasyonu hazır. .env anahtarları olmadan ilerleme yerel olarak kaydedilir.",
     "resetProgress": "İlerlemeyi sıfırla"
+  },
+  "auth": {
+    "registerSubtitle": "Öğrenme ilerlemeni bilgisayarında saklamak için hesabını oluştur.",
+    "loginSubtitle": "Kayıtlı öğrenme ilerlemeni yüklemek için giriş yap.",
+    "registerTab": "Kayıt ol",
+    "loginTab": "Giriş yap",
+    "emailPlaceholder": "E-posta adresi",
+    "passwordPlaceholder": "Şifre (en az 4 karakter)",
+    "registerBtn": "Kayıt ol ve devam et",
+    "loginBtn": "Giriş yap ve yükle",
+    "loading": "Lütfen bekleyin...",
+    "skipGuest": "Hesapsız devam et",
+    "chooseLang": "1. Dil seçin"
   }
 }

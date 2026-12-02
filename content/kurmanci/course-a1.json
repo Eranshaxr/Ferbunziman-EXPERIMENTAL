@@ -5,20 +5,41 @@
   "title": {
     "de": "Kurmanci A1 – Grundlagen",
     "en": "Kurmanji A1 – Foundations",
-    "tr": "Kurmanci A1 – Temeller"
+    "tr": "Kurmanci A1 – Temeller",
+    "fa": "کرمانجی A1 – مبانی",
+    "fa_hawar": "Kormancî A1 – Mabânî"
   },
   "description": {
-    "de": "Begrüßung, Vorstellen, Zahlen, Familie sowie Essen & Trinken in Hawar-Schrift.",
-    "en": "Greetings, introductions, numbers, family, and food & drink in Hawar script.",
-    "tr": "Hawar alfabesiyle selamlaşma, tanışma, sayılar, aile ve yeme-içme."
+    "de": "20 Einheiten von den Grundlagen (A1) bis Alltag, Reisen & Kultur (A2) in Hawar-Schrift.",
+    "en": "20 units from foundations (A1) to everyday life, travel & culture (A2) in Hawar script.",
+    "tr": "Hawar alfabesiyle temellerden (A1) günlük yaşama ve kültüre (A2) 20 bölüm.",
+    "fa": "۲۰ بخش از مبانی (A1) تا زندگی روزمره، سفر و فرهنگ (A2) به خط هاوار.",
+    "fa_hawar": "20 baxş az mabânî (A1) tâ zendegî-ye rûzmarre, safar va farhang (A2) be xat-e Hâwâr."
   },
-  "supportedScripts": ["hawar"],
+  "supportedScripts": [
+    "hawar"
+  ],
   "defaultScript": "hawar",
   "unitFiles": [
     "unit-01-greetings.json",
     "unit-02-introductions.json",
     "unit-03-numbers.json",
     "unit-04-family.json",
-    "unit-05-food-drink.json"
+    "unit-05-food-drink.json",
+    "unit-06-days-months.json",
+    "unit-07-time-routine.json",
+    "unit-08-numbers-prices.json",
+    "unit-09-shopping-market.json",
+    "unit-10-colors-clothing.json",
+    "unit-11-body-health.json",
+    "unit-12-weather-seasons.json",
+    "unit-13-city-directions.json",
+    "unit-14-travel-transport.json",
+    "unit-15-jobs-hobbies.json",
+    "unit-16-newroz.json",
+    "unit-17-traditional-clothing.json",
+    "unit-18-hospitality-feast.json",
+    "unit-19-music-dance-stories.json",
+    "unit-20-weddings-festivals.json"
   ]
 }

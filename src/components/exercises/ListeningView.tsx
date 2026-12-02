@@ -1,15 +1,12 @@
+import { useAppStore } from '../../store/useAppStore';
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { getTextDirection, selectKurdishText } from '../../engine/unicode';
+import { getTextDirection, selectKurdishText , getLocalizedText } from '../../engine/unicode';
 import { playKurdishAudio } from '../../services/audioPlayer';
 import { DialectId, ListeningExercise, ScriptType, SourceLanguage } from '../../types/content';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../../theme/dialects';
+import { useAppTheme } from '../../theme/useTheme';
 
 interface Props {
   exercise: ListeningExercise;
@@ -32,8 +29,10 @@ export const ListeningView: React.FC<Props> = ({
   locked,
   onSelect,
 }) => {
+  const persianScript = useAppStore((s) => s.persianScript ?? 'arabic');
   const { t } = useTranslation();
-  const theme = DIALECT_THEMES[dialect];
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(dialect, tokens);
   const dir = getTextDirection(dialect, soraniScript);
   const [usedFallback, setUsedFallback] = useState(exercise.audio.status === 'placeholder');
 
@@ -46,24 +45,24 @@ export const ListeningView: React.FC<Props> = ({
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
-        {exercise.instruction[sourceLanguage]}
+      <Text style={[styles.instruction, { color: tokens.textPrimary, fontSize: 16 * fontScale }]}>
+        {getLocalizedText(exercise.instruction, sourceLanguage, persianScript)}
       </Text>
 
-      <View style={[styles.audioCard, { borderColor: theme.primaryLight, backgroundColor: theme.surfaceTint }]}>
+      <View style={[styles.audioCard, { borderColor: tokens.border, backgroundColor: tokens.surface }]}>
         <View style={styles.audioButtonsRow}>
           <Pressable
             onPress={() => handlePlay(false)}
             style={[styles.playButton, { backgroundColor: theme.primary }]}
           >
-            <Text style={[styles.playButtonText, { fontSize: 16 * fontScale }]}>
+            <Text style={[styles.playButtonText, { color: tokens.onGreen, fontSize: 16 * fontScale }]}>
               🔊 {t('lesson.playAudio')}
             </Text>
           </Pressable>
 
           <Pressable
             onPress={() => handlePlay(true)}
-            style={[styles.slowButton, { borderColor: theme.primary }]}
+            style={[styles.slowButton, { borderColor: tokens.border, backgroundColor: tokens.surfaceElevated }]}
           >
             <Text style={[styles.slowButtonText, { color: theme.primary, fontSize: 14 * fontScale }]}>
               🐢 {t('lesson.playSlow')}
@@ -72,8 +71,8 @@ export const ListeningView: React.FC<Props> = ({
         </View>
 
         {usedFallback && (
-          <View style={styles.ttsNotice}>
-            <Text style={[styles.ttsNoticeText, { fontSize: 12 * fontScale }]}>
+          <View style={[styles.ttsNotice, { backgroundColor: tokens.goldContainer }]}>
+            <Text style={[styles.ttsNoticeText, { color: tokens.gold, fontSize: 12 * fontScale }]}>
               ⚠ {t('app.ttsFallbackNotice')}
             </Text>
           </View>
@@ -91,9 +90,9 @@ export const ListeningView: React.FC<Props> = ({
               onPress={() => onSelect(choice.id)}
               style={[
                 styles.choiceButton,
-                isSelected && {
-                  borderColor: theme.primary,
-                  backgroundColor: theme.surfaceTint,
+                {
+                  backgroundColor: isSelected ? tokens.greenContainer : tokens.surface,
+                  borderColor: isSelected ? tokens.green : tokens.border,
                 },
               ]}
             >
@@ -105,7 +104,7 @@ export const ListeningView: React.FC<Props> = ({
                     fontFamily: getKurdishFontFamily(dialect, soraniScript, isSelected),
                     writingDirection: dir,
                     textAlign: dir === 'rtl' ? 'right' : 'left',
-                    color: isSelected ? theme.primaryDark : UI_COLORS.text,
+                    color: isSelected ? tokens.green : tokens.textPrimary,
                   },
                 ]}
               >
@@ -123,7 +122,6 @@ const styles = StyleSheet.create({
   container: { gap: 16 },
   instruction: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   audioCard: {
     borderWidth: 2,
@@ -144,42 +142,35 @@ const styles = StyleSheet.create({
   },
   playButtonText: {
     fontFamily: getLatinFontFamily(true),
-    color: '#FFFFFF',
-  },
+      },
   slowButton: {
     borderWidth: 2,
     borderRadius: 14,
     paddingHorizontal: 14,
     paddingVertical: 10,
-    backgroundColor: UI_COLORS.card,
-  },
+      },
   slowButtonText: {
     fontFamily: getLatinFontFamily(true),
   },
   ttsNotice: {
-    backgroundColor: UI_COLORS.warningBg,
-    borderRadius: 10,
+        borderRadius: 10,
     paddingHorizontal: 10,
     paddingVertical: 6,
   },
   ttsNoticeText: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.warning,
-    textAlign: 'center',
+        textAlign: 'center',
   },
   choicesList: {
     gap: 12,
   },
   choiceButton: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderBottomWidth: 4,
-    borderColor: UI_COLORS.border,
-    borderRadius: 16,
+        borderRadius: 16,
     paddingVertical: 15,
     paddingHorizontal: 18,
   },
   choiceText: {
-    color: UI_COLORS.text,
-  },
+      },
 });

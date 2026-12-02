@@ -1,0 +1,1768 @@
+{
+  "id": "s-u15",
+  "courseId": "sorani-a1",
+  "order": 15,
+  "title": {
+    "de": "Beruf, Schule & Hobbys",
+    "en": "Jobs, School & Hobbies",
+    "tr": "Meslek, Okul ve Hobiler",
+    "fa": "شغل، آموزش و سرگرمی",
+    "fa_hawar": "Şoğl, âmûzeş va sargarmî"
+  },
+  "description": {
+    "de": "Über Schule, Berufe, Lesen/Schreiben und Hobbys sprechen – plus große A1→A2-Wiederholung.",
+    "en": "Talk about school, jobs, reading/writing, and hobbies — plus full A1→A2 unit review.",
+    "tr": "Okul, meslek, okuma/yazma ve hobiler hakkında konuşma — ve kapsamlı tekrar.",
+    "fa": "صحبت درباره مدرسه، شغل، خواندن، نوشتن و سرگرمی‌ها – به همراه مرور بزرگ به سورانی.",
+    "fa_hawar": "Sohbat darbâre-ye madrese, şoğl, xândan va sargarmî-hâ be Sorânî."
+  },
+  "icon": "book",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: „حەزم لە...“ (Ich mag …)",
+      "en": "Grammar: Saying “I like …”",
+      "tr": "Dilbilgisi: “Seviyorum” İfadesi",
+      "fa": "نکته دستوری: «حەزم لە...» (دوست دارم)",
+      "fa_hawar": "Nokte-ye dastûrî: «hezim le...» (dûst dâram)"
+    },
+    "summary": {
+      "de": "„حەزم لە مۆسیقایە“ heißt „Ich mag Musik“ (wörtlich: meine Lust ist an Musik). Auch „من مامۆستام“ bedeutet „Ich bin Lehrer/in“.",
+      "en": "“حەزم لە مۆسیقایە” means “I like music”. Notice noun predicates take “-m” for “I am”: “من مامۆستام” (I am a teacher).",
+      "tr": "“حەزم لە مۆسیقایە” “Müziği seviyorum” demektir. İsim cümlelerinde “ben ...im” için “-m” eklenir: “من مامۆستام”.",
+      "fa": "«حەزم لە مۆسیقایە» یعنی «موسیقی دوست دارم». برای «من ... هستم» به پایان نام «-م» می‌افزاییم: «من مامۆستام».",
+      "fa_hawar": "«Hezim le mûzîke» ya’nî «mûzîk dûst dâram». Barâye «man ... hastam» be pâyân-e nâm «-m» mîafzâyîm: «Min mamostam»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u15-l1",
+      "unitId": "s-u15",
+      "order": 1,
+      "title": {
+        "de": "Berufe & Lernen",
+        "en": "Jobs & Learning",
+        "tr": "Meslekler ve Öğrenme",
+        "fa": "شغل‌ها و آموزش",
+        "fa_hawar": "Şoğl-hâ va âmûzeş"
+      },
+      "subtitle": {
+        "de": "مامۆستا، قوتابی، کتێب، خوێندن، نووسین",
+        "en": "mamosta, qutabî, kitêb, xwêndin, nûsîn",
+        "tr": "mamosta, qutabî, kitêb, xwêndin, nûsîn",
+        "fa": "مامۆستا، قوتابی، کتێب، خوێندن، نووسین",
+        "fa_hawar": "mamosta, qutabî, kitêb, xwêndin, nûsîn"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u15-l01-v1",
+        "s-u15-l01-v2",
+        "s-u15-l01-v3",
+        "s-u15-l01-v4",
+        "s-u15-l01-v5",
+        "s-u15-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u15-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u15-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "مامۆستا",
+            "hawar": "mamosta"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„مامۆستا“ (mamosta) bedeutet „Lehrer/in“.",
+            "en": "“مامۆستا” (mamosta) means “teacher”.",
+            "tr": "“مامۆستا” (mamosta) “öğretmen” demektir.",
+            "fa": "«مامۆستا» به معنی «آموزگار» است.",
+            "fa_hawar": "«mamosta» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Schüler/in / Student/in",
+                "en": "student",
+                "tr": "öğrenci",
+                "fa": "دانش‌آموز",
+                "fa_hawar": "dâneşâmûz"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u15-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u15-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u15_l01_w02.mp3",
+            "ttsFallbackText": "qutabî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "قوتابی",
+            "hawar": "qutabî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„قوتابی“ (qutabî) bedeutet „Schüler/in / Student/in“.",
+            "en": "“قوتابی” (qutabî) means “student”.",
+            "tr": "“قوتابی” (qutabî) “öğrenci” demektir.",
+            "fa": "«قوتابی» به معنی «دانش‌آموز» است.",
+            "fa_hawar": "«qutabî» be ma’nî-ye «dâneşâmûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "قوتابی",
+                "hawar": "qutabî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "کتێب",
+                "hawar": "kitêb"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "خوێندن",
+                "hawar": "xwêndin"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u15-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u15-l01-v1",
+            "s-u15-l01-v2",
+            "s-u15-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„مامۆستا“ (mamosta) bedeutet „Lehrer/in“.",
+            "en": "“مامۆستا” (mamosta) means “teacher”.",
+            "tr": "“مامۆستا” (mamosta) “öğretmen” demektir.",
+            "fa": "«مامۆستا» به معنی «آموزگار» است.",
+            "fa_hawar": "«mamosta» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "مامۆستا",
+                "hawar": "mamosta"
+              },
+              "translation": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "قوتابی",
+                "hawar": "qutabî"
+              },
+              "translation": {
+                "de": "Schüler/in / Student/in",
+                "en": "student",
+                "tr": "öğrenci",
+                "fa": "دانش‌آموز",
+                "fa_hawar": "dâneşâmûz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "کتێب",
+                "hawar": "kitêb"
+              },
+              "translation": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u15-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l01-v3"
+          ],
+          "promptText": {
+            "de": "Buch",
+            "en": "book",
+            "tr": "kitap",
+            "fa": "کتاب",
+            "fa_hawar": "ketâb"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„کتێب“ (kitêb) bedeutet „Buch“.",
+            "en": "“کتێب” (kitêb) means “book”.",
+            "tr": "“کتێب” (kitêb) “kitap” demektir.",
+            "fa": "«کتێب» به معنی «کتاب» است.",
+            "fa_hawar": "«kitêb» be ma’nî-ye «ketâb» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "کتێب"
+            ],
+            "hawar": [
+              "kitêb"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u15-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "خوێندن",
+            "hawar": "xwêndin"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„خوێندن“ (xwêndin) bedeutet „lesen / studieren“.",
+            "en": "“خوێندن” (xwêndin) means “to read / study”.",
+            "tr": "“خوێندن” (xwêndin) “okumak” demektir.",
+            "fa": "«خوێندن» به معنی «خواندن» است.",
+            "fa_hawar": "«xwêndin» be ma’nî-ye «xândan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "schreiben",
+                "en": "to write",
+                "tr": "yazmak",
+                "fa": "نوشتن",
+                "fa_hawar": "neveştan"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "lesen / studieren",
+                "en": "to read / study",
+                "tr": "okumak",
+                "fa": "خواندن",
+                "fa_hawar": "xândan"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u15-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u15-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u15_l01_w05.mp3",
+            "ttsFallbackText": "nûsîn",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "نووسین",
+            "hawar": "nûsîn"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„نووسین“ (nûsîn) bedeutet „schreiben“.",
+            "en": "“نووسین” (nûsîn) means “to write”.",
+            "tr": "“نووسین” (nûsîn) “yazmak” demektir.",
+            "fa": "«نووسین» به معنی «نوشتن» است.",
+            "fa_hawar": "«nûsîn» be ma’nî-ye «neveştan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "خوێندن",
+                "hawar": "xwêndin"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "کار",
+                "hawar": "kar"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "نووسین",
+                "hawar": "nûsîn"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u15-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u15-l01-v4",
+            "s-u15-l01-v5",
+            "s-u15-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„نووسین“ (nûsîn) bedeutet „schreiben“.",
+            "en": "“نووسین” (nûsîn) means “to write”.",
+            "tr": "“نووسین” (nûsîn) “yazmak” demektir.",
+            "fa": "«نووسین» به معنی «نوشتن» است.",
+            "fa_hawar": "«nûsîn» be ma’nî-ye «neveştan» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "خوێندن",
+                "hawar": "xwêndin"
+              },
+              "translation": {
+                "de": "lesen / studieren",
+                "en": "to read / study",
+                "tr": "okumak",
+                "fa": "خواندن",
+                "fa_hawar": "xândan"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "نووسین",
+                "hawar": "nûsîn"
+              },
+              "translation": {
+                "de": "schreiben",
+                "en": "to write",
+                "tr": "yazmak",
+                "fa": "نوشتن",
+                "fa_hawar": "neveştan"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "کار",
+                "hawar": "kar"
+              },
+              "translation": {
+                "de": "Arbeit / Beruf",
+                "en": "work / job",
+                "tr": "iş / meslek",
+                "fa": "کار",
+                "fa_hawar": "kâr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u15-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u15-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich bin Lehrer",
+            "en": "I am a teacher",
+            "tr": "Ben öğretmenim",
+            "fa": "من آموزگار هستم",
+            "fa_hawar": "Man âmûzegâr hastam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„من مامۆستام“ = Ich bin Lehrer/in.",
+            "en": "“من مامۆستام” = I am a teacher.",
+            "tr": "“من مامۆستام” = Ben öğretmenim.",
+            "fa": "«من مامۆستام» یعنی من آموزگار هستم.",
+            "fa_hawar": "«Min mamostam» ya’nî man âmûzegâr hastam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "من",
+              "مامۆستام"
+            ],
+            "hawar": [
+              "Min",
+              "mamostam"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "کتێب",
+              "نووسین"
+            ],
+            "hawar": [
+              "kitêb",
+              "nûsîn"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l01-v6"
+          ],
+          "promptText": {
+            "de": "Arbeit / Beruf",
+            "en": "work / job",
+            "tr": "iş / meslek",
+            "fa": "کار",
+            "fa_hawar": "kâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„کار“ (kar) bedeutet „Arbeit / Beruf“.",
+            "en": "“کار” (kar) means “work / job”.",
+            "tr": "“کار” (kar) “iş / meslek” demektir.",
+            "fa": "«کار» به معنی «کار» است.",
+            "fa_hawar": "«kar» be ma’nî-ye «kâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "کار"
+            ],
+            "hawar": [
+              "kar"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l01-v2"
+          ],
+          "promptText": {
+            "de": "Schüler/in / Student/in",
+            "en": "student",
+            "tr": "öğrenci",
+            "fa": "دانش‌آموز",
+            "fa_hawar": "dâneşâmûz"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„قوتابی“ (qutabî) bedeutet „Schüler/in / Student/in“.",
+            "en": "“قوتابی” (qutabî) means “student”.",
+            "tr": "“قوتابی” (qutabî) “öğrenci” demektir.",
+            "fa": "«قوتابی» به معنی «دانش‌آموز» است.",
+            "fa_hawar": "«qutabî» be ma’nî-ye «dâneşâmûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "قوتابی"
+            ],
+            "hawar": [
+              "qutabî"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u15-l2",
+      "unitId": "s-u15",
+      "order": 2,
+      "title": {
+        "de": "Freizeit & Hobbys",
+        "en": "Free time & Hobbies",
+        "tr": "Boş Zaman ve Hobiler",
+        "fa": "اوقات فراغت و سرگرمی",
+        "fa_hawar": "Owqât-e ferâğat va sargarmî"
+      },
+      "subtitle": {
+        "de": "مۆسیقا، وەرزش، هاوڕێ، قسەکردن",
+        "en": "mosîqa, werziş, hawrê, qisekirdin",
+        "tr": "mosîqa, werziş, hawrê, qisekirdin",
+        "fa": "مۆسیقا، وەرزش، هاوڕێ، قسەکردن",
+        "fa_hawar": "mosîqa, werziş, hawrê, qisekirdin"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u15-l02-v1",
+        "s-u15-l02-v2",
+        "s-u15-l02-v3",
+        "s-u15-l02-v4",
+        "s-u15-l02-v5",
+        "s-u15-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u15-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u15-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "مۆسیقا",
+            "hawar": "mosîqa"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„مۆسیقا“ (mosîqa) bedeutet „Musik“.",
+            "en": "“مۆسیقا” (mosîqa) means “music”.",
+            "tr": "“مۆسیقا” (mosîqa) “müzik” demektir.",
+            "fa": "«مۆسیقا» به معنی «موسیقی» است.",
+            "fa_hawar": "«mosîqa» be ma’nî-ye «mûsîqî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Sport",
+                "en": "sport",
+                "tr": "spor",
+                "fa": "ورزش",
+                "fa_hawar": "varzeş"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u15-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u15-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u15_l02_w02.mp3",
+            "ttsFallbackText": "werziş",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "وەرزش",
+            "hawar": "werziş"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„وەرزش“ (werziş) bedeutet „Sport“.",
+            "en": "“وەرزش” (werziş) means “sport”.",
+            "tr": "“وەرزش” (werziş) “spor” demektir.",
+            "fa": "«وەرزش» به معنی «ورزش» است.",
+            "fa_hawar": "«werziş» be ma’nî-ye «varzeş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "وەرزش",
+                "hawar": "werziş"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "هاوڕێ",
+                "hawar": "hawrê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "قسەکردن",
+                "hawar": "qisekirdin"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u15-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u15-l02-v1",
+            "s-u15-l02-v2",
+            "s-u15-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„مۆسیقا“ (mosîqa) bedeutet „Musik“.",
+            "en": "“مۆسیقا” (mosîqa) means “music”.",
+            "tr": "“مۆسیقا” (mosîqa) “müzik” demektir.",
+            "fa": "«مۆسیقا» به معنی «موسیقی» است.",
+            "fa_hawar": "«mosîqa» be ma’nî-ye «mûsîqî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "مۆسیقا",
+                "hawar": "mosîqa"
+              },
+              "translation": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "وەرزش",
+                "hawar": "werziş"
+              },
+              "translation": {
+                "de": "Sport",
+                "en": "sport",
+                "tr": "spor",
+                "fa": "ورزش",
+                "fa_hawar": "varzeş"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "هاوڕێ",
+                "hawar": "hawrê"
+              },
+              "translation": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u15-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l02-v3"
+          ],
+          "promptText": {
+            "de": "Freund/in",
+            "en": "friend",
+            "tr": "arkadaş",
+            "fa": "دوست",
+            "fa_hawar": "dûst"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„هاوڕێ“ (hawrê) bedeutet „Freund/in“.",
+            "en": "“هاوڕێ” (hawrê) means “friend”.",
+            "tr": "“هاوڕێ” (hawrê) “arkadaş” demektir.",
+            "fa": "«هاوڕێ» به معنی «دوست» است.",
+            "fa_hawar": "«hawrê» be ma’nî-ye «dûst» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "هاوڕێ"
+            ],
+            "hawar": [
+              "hawrê"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u15-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "قسەکردن",
+            "hawar": "qisekirdin"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„قسەکردن“ (qisekirdin) bedeutet „sprechen / reden“.",
+            "en": "“قسەکردن” (qisekirdin) means “to speak / talk”.",
+            "tr": "“قسەکردن” (qisekirdin) “konuşmak” demektir.",
+            "fa": "«قسەکردن» به معنی «گفتگو کردن» است.",
+            "fa_hawar": "«qisekirdin» be ma’nî-ye «goftegû kardan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "kochen",
+                "en": "to cook",
+                "tr": "yemek pişirmek",
+                "fa": "آشپزی",
+                "fa_hawar": "âşpazî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "sprechen / reden",
+                "en": "to speak / talk",
+                "tr": "konuşmak",
+                "fa": "گفتگو کردن",
+                "fa_hawar": "goftegû kardan"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u15-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u15-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u15_l02_w05.mp3",
+            "ttsFallbackText": "çêştlênan",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "چێشتلێنان",
+            "hawar": "çêştlênan"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„چێشتلێنان“ (çêştlênan) bedeutet „kochen“.",
+            "en": "“چێشتلێنان” (çêştlênan) means “to cook”.",
+            "tr": "“چێشتلێنان” (çêştlênan) “yemek pişirmek” demektir.",
+            "fa": "«چێشتلێنان» به معنی «آشپزی» است.",
+            "fa_hawar": "«çêştlênan» be ma’nî-ye «âşpazî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "قسەکردن",
+                "hawar": "qisekirdin"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "زۆر باش",
+                "hawar": "zor baş"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "چێشتلێنان",
+                "hawar": "çêştlênan"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u15-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u15-l02-v4",
+            "s-u15-l02-v5",
+            "s-u15-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„چێشتلێنان“ (çêştlênan) bedeutet „kochen“.",
+            "en": "“چێشتلێنان” (çêştlênan) means “to cook”.",
+            "tr": "“چێشتلێنان” (çêştlênan) “yemek pişirmek” demektir.",
+            "fa": "«چێشتلێنان» به معنی «آشپزی» است.",
+            "fa_hawar": "«çêştlênan» be ma’nî-ye «âşpazî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "قسەکردن",
+                "hawar": "qisekirdin"
+              },
+              "translation": {
+                "de": "sprechen / reden",
+                "en": "to speak / talk",
+                "tr": "konuşmak",
+                "fa": "گفتگو کردن",
+                "fa_hawar": "goftegû kardan"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "چێشتلێنان",
+                "hawar": "çêştlênan"
+              },
+              "translation": {
+                "de": "kochen",
+                "en": "to cook",
+                "tr": "yemek pişirmek",
+                "fa": "آشپزی",
+                "fa_hawar": "âşpazî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "زۆر باش",
+                "hawar": "zor baş"
+              },
+              "translation": {
+                "de": "sehr gut",
+                "en": "very good",
+                "tr": "çok iyi",
+                "fa": "بسیار خوب",
+                "fa_hawar": "besyâr xûb"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u15-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u15-l02-v1"
+          ],
+          "promptText": {
+            "de": "Mein Freund spricht Sorani",
+            "en": "My friend speaks Sorani",
+            "tr": "Arkadaşım Sorani konuşuyor",
+            "fa": "دوستم سورانی صحبت می‌کند",
+            "fa_hawar": "Dûstam Sorânî sohbat mîkonad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„هاوڕێم بە سۆرانی قسە دەکات“ = Mein Freund spricht Sorani.",
+            "en": "“هاوڕێم بە سۆرانی قسە دەکات” = My friend speaks Sorani.",
+            "tr": "“هاوڕێم بە سۆرانی قسە دەکات” = Arkadaşım Sorani konuşuyor.",
+            "fa": "«هاوڕێم بە سۆرانی قسە دەکات» یعنی دوستم به سورانی صحبت می‌کند.",
+            "fa_hawar": "«Hawrêm be Soranî qise dekat» ya’nî dûstam be Sorânî sohbat mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "هاوڕێم",
+              "بە سۆرانی",
+              "قسە دەکات"
+            ],
+            "hawar": [
+              "Hawrêm",
+              "be Soranî",
+              "qise dekat"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "وەرزش",
+              "مۆسیقا"
+            ],
+            "hawar": [
+              "werziş",
+              "mosîqa"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l02-v6"
+          ],
+          "promptText": {
+            "de": "sehr gut",
+            "en": "very good",
+            "tr": "çok iyi",
+            "fa": "بسیار خوب",
+            "fa_hawar": "besyâr xûb"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„زۆر باش“ (zor baş) bedeutet „sehr gut“.",
+            "en": "“زۆر باش” (zor baş) means “very good”.",
+            "tr": "“زۆر باش” (zor baş) “çok iyi” demektir.",
+            "fa": "«زۆر باش» به معنی «بسیار خوب» است.",
+            "fa_hawar": "«zor baş» be ma’nî-ye «besyâr xûb» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "زۆر باش"
+            ],
+            "hawar": [
+              "zor baş"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l02-v2"
+          ],
+          "promptText": {
+            "de": "Sport",
+            "en": "sport",
+            "tr": "spor",
+            "fa": "ورزش",
+            "fa_hawar": "varzeş"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„وەرزش“ (werziş) bedeutet „Sport“.",
+            "en": "“وەرزش” (werziş) means “sport”.",
+            "tr": "“وەرزش” (werziş) “spor” demektir.",
+            "fa": "«وەرزش» به معنی «ورزش» است.",
+            "fa_hawar": "«werziş» be ma’nî-ye «varzeş» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "وەرزش"
+            ],
+            "hawar": [
+              "werziş"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u15-l3",
+      "unitId": "s-u15",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u15-l01-v1",
+        "s-u15-l01-v3",
+        "s-u15-l01-v6",
+        "s-u15-l02-v1",
+        "s-u15-l02-v3",
+        "s-u15-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u15-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u15-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "مامۆستا",
+            "hawar": "mamosta"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„مامۆستا“ (mamosta) bedeutet „Lehrer/in“.",
+            "en": "“مامۆستا” (mamosta) means “teacher”.",
+            "tr": "“مامۆستا” (mamosta) “öğretmen” demektir.",
+            "fa": "«مامۆستا» به معنی «آموزگار» است.",
+            "fa_hawar": "«mamosta» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Arbeit / Beruf",
+                "en": "work / job",
+                "tr": "iş / meslek",
+                "fa": "کار",
+                "fa_hawar": "kâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u15-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u15-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u15_l01_w03.mp3",
+            "ttsFallbackText": "kitêb",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "کتێب",
+            "hawar": "kitêb"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„کتێب“ (kitêb) bedeutet „Buch“.",
+            "en": "“کتێب” (kitêb) means “book”.",
+            "tr": "“کتێب” (kitêb) “kitap” demektir.",
+            "fa": "«کتێب» به معنی «کتاب» است.",
+            "fa_hawar": "«kitêb» be ma’nî-ye «ketâb» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "کتێب",
+                "hawar": "kitêb"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "کار",
+                "hawar": "kar"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "مۆسیقا",
+                "hawar": "mosîqa"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u15-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u15-l01-v1",
+            "s-u15-l01-v3",
+            "s-u15-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„مامۆستا“ (mamosta) bedeutet „Lehrer/in“.",
+            "en": "“مامۆستا” (mamosta) means “teacher”.",
+            "tr": "“مامۆستا” (mamosta) “öğretmen” demektir.",
+            "fa": "«مامۆستا» به معنی «آموزگار» است.",
+            "fa_hawar": "«mamosta» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "مامۆستا",
+                "hawar": "mamosta"
+              },
+              "translation": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "کتێب",
+                "hawar": "kitêb"
+              },
+              "translation": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "کار",
+                "hawar": "kar"
+              },
+              "translation": {
+                "de": "Arbeit / Beruf",
+                "en": "work / job",
+                "tr": "iş / meslek",
+                "fa": "کار",
+                "fa_hawar": "kâr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u15-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l01-v6"
+          ],
+          "promptText": {
+            "de": "Arbeit / Beruf",
+            "en": "work / job",
+            "tr": "iş / meslek",
+            "fa": "کار",
+            "fa_hawar": "kâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„کار“ (kar) bedeutet „Arbeit / Beruf“.",
+            "en": "“کار” (kar) means “work / job”.",
+            "tr": "“کار” (kar) “iş / meslek” demektir.",
+            "fa": "«کار» به معنی «کار» است.",
+            "fa_hawar": "«kar» be ma’nî-ye «kâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "کار"
+            ],
+            "hawar": [
+              "kar"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u15-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "مۆسیقا",
+            "hawar": "mosîqa"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„مۆسیقا“ (mosîqa) bedeutet „Musik“.",
+            "en": "“مۆسیقا” (mosîqa) means “music”.",
+            "tr": "“مۆسیقا” (mosîqa) “müzik” demektir.",
+            "fa": "«مۆسیقا» به معنی «موسیقی» است.",
+            "fa_hawar": "«mosîqa» be ma’nî-ye «mûsîqî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u15-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u15-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u15_l02_w03.mp3",
+            "ttsFallbackText": "hawrê",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "هاوڕێ",
+            "hawar": "hawrê"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„هاوڕێ“ (hawrê) bedeutet „Freund/in“.",
+            "en": "“هاوڕێ” (hawrê) means “friend”.",
+            "tr": "“هاوڕێ” (hawrê) “arkadaş” demektir.",
+            "fa": "«هاوڕێ» به معنی «دوست» است.",
+            "fa_hawar": "«hawrê» be ma’nî-ye «dûst» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "مۆسیقا",
+                "hawar": "mosîqa"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "چێشتلێنان",
+                "hawar": "çêştlênan"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "هاوڕێ",
+                "hawar": "hawrê"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u15-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u15-l02-v1",
+            "s-u15-l02-v3",
+            "s-u15-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„هاوڕێ“ (hawrê) bedeutet „Freund/in“.",
+            "en": "“هاوڕێ” (hawrê) means “friend”.",
+            "tr": "“هاوڕێ” (hawrê) “arkadaş” demektir.",
+            "fa": "«هاوڕێ» به معنی «دوست» است.",
+            "fa_hawar": "«hawrê» be ma’nî-ye «dûst» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "مۆسیقا",
+                "hawar": "mosîqa"
+              },
+              "translation": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "هاوڕێ",
+                "hawar": "hawrê"
+              },
+              "translation": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "چێشتلێنان",
+                "hawar": "çêştlênan"
+              },
+              "translation": {
+                "de": "kochen",
+                "en": "to cook",
+                "tr": "yemek pişirmek",
+                "fa": "آشپزی",
+                "fa_hawar": "âşpazî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u15-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u15-l02-v1"
+          ],
+          "promptText": {
+            "de": "Mein Freund spricht Sorani",
+            "en": "My friend speaks Sorani",
+            "tr": "Arkadaşım Sorani konuşuyor",
+            "fa": "دوستم سورانی صحبت می‌کند",
+            "fa_hawar": "Dûstam Sorânî sohbat mîkonad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„هاوڕێم بە سۆرانی قسە دەکات“ = Mein Freund spricht Sorani.",
+            "en": "“هاوڕێم بە سۆرانی قسە دەکات” = My friend speaks Sorani.",
+            "tr": "“هاوڕێم بە سۆرانی قسە دەکات” = Arkadaşım Sorani konuşuyor.",
+            "fa": "«هاوڕێم بە سۆرانی قسە دەکات» یعنی دوستم به سورانی صحبت می‌کند.",
+            "fa_hawar": "«Hawrêm be Soranî qise dekat» ya’nî dûstam be Sorânî sohbat mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "هاوڕێم",
+              "بە سۆرانی",
+              "قسە دەکات"
+            ],
+            "hawar": [
+              "Hawrêm",
+              "be Soranî",
+              "qise dekat"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "وەرزش",
+              "مۆسیقا"
+            ],
+            "hawar": [
+              "werziş",
+              "mosîqa"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l02-v5"
+          ],
+          "promptText": {
+            "de": "kochen",
+            "en": "to cook",
+            "tr": "yemek pişirmek",
+            "fa": "آشپزی",
+            "fa_hawar": "âşpazî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„چێشتلێنان“ (çêştlênan) bedeutet „kochen“.",
+            "en": "“چێشتلێنان” (çêştlênan) means “to cook”.",
+            "tr": "“چێشتلێنان” (çêştlênan) “yemek pişirmek” demektir.",
+            "fa": "«چێشتلێنان» به معنی «آشپزی» است.",
+            "fa_hawar": "«çêştlênan» be ma’nî-ye «âşpazî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "چێشتلێنان"
+            ],
+            "hawar": [
+              "çêştlênan"
+            ]
+          }
+        },
+        {
+          "id": "s-u15-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u15-l01-v3"
+          ],
+          "promptText": {
+            "de": "Buch",
+            "en": "book",
+            "tr": "kitap",
+            "fa": "کتاب",
+            "fa_hawar": "ketâb"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„کتێب“ (kitêb) bedeutet „Buch“.",
+            "en": "“کتێب” (kitêb) means “book”.",
+            "tr": "“کتێب” (kitêb) “kitap” demektir.",
+            "fa": "«کتێب» به معنی «کتاب» است.",
+            "fa_hawar": "«kitêb» be ma’nî-ye «ketâb» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "کتێب"
+            ],
+            "hawar": [
+              "kitêb"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -2,7 +2,13 @@
   "id": "s-u3",
   "courseId": "sorani-a1",
   "order": 3,
-  "title": { "de": "Zahlen 1–10", "en": "Numbers 1–10", "tr": "Sayılar 1–10" },
+  "title": {
+    "de": "Zahlen 1–10",
+    "en": "Numbers 1–10",
+    "tr": "Sayılar 1–10",
+    "fa": "اعداد ۱ تا ۱۰",
+    "fa_hawar": "A’dâd-e 1 tâ 10"
+  },
   "description": {
     "de": "Die Grundzahlen von eins bis zehn auf Sorani – in beiden Schriften.",
     "en": "Basic numbers from one to ten in Sorani — in both scripts.",
@@ -14,145 +20,501 @@
       "id": "s-u3-l1",
       "unitId": "s-u3",
       "order": 4,
-      "title": { "de": "Zahlen 1–5", "en": "Numbers 1–5", "tr": "Sayılar 1–5" },
-      "subtitle": { "de": "یەک، دوو، سێ، چوار، پێنج", "en": "یەک، دوو، سێ، چوار، پێنج", "tr": "یەک، دوو، سێ، چوار، پێنج" },
+      "title": {
+        "de": "Zahlen 1–5",
+        "en": "Numbers 1–5",
+        "tr": "Sayılar 1–5",
+        "fa": "اعداد ۱ تا ۵",
+        "fa_hawar": "A’dâd-e 1 tâ 5"
+      },
+      "subtitle": {
+        "de": "یەک، دوو، سێ، چوار، پێنج",
+        "en": "یەک، دوو، سێ، چوار، پێنج",
+        "tr": "یەک، دوو، سێ، چوار، پێنج"
+      },
       "xpReward": 20,
-      "vocabIds": ["s-yek", "s-du", "s-se", "s-cwar", "s-penc"],
+      "vocabIds": [
+        "s-yek",
+        "s-du",
+        "s-se",
+        "s-cwar",
+        "s-penc"
+      ],
       "reviewStatus": "unverified",
       "exercises": [
         {
           "id": "s-u3-l1-e1",
           "type": "multiple_choice",
-          "vocabIds": ["s-yek"],
-          "promptText": { "arabic": "یەک", "hawar": "yek" },
+          "vocabIds": [
+            "s-yek"
+          ],
+          "promptText": {
+            "arabic": "یەک",
+            "hawar": "yek"
+          },
           "promptIsKurdish": true,
-          "instruction": { "de": "Welche Zahl ist das?", "en": "Which number is this?", "tr": "Bu hangi sayıdır?" },
-          "explanation": { "de": "„یەک“ (yek) bedeutet 1.", "en": "“یەک” (yek) means 1.", "tr": "“یەک” (yek) 1 demektir." },
+          "instruction": {
+            "de": "Welche Zahl ist das?",
+            "en": "Which number is this?",
+            "tr": "Bu hangi sayıdır?"
+          },
+          "explanation": {
+            "de": "„یەک“ (yek) bedeutet 1.",
+            "en": "“یەک” (yek) means 1.",
+            "tr": "“یەک” (yek) 1 demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "isKurdish": false, "text": { "de": "1 (eins)", "en": "1 (one)", "tr": "1 (bir)" } },
-            { "id": "c2", "isKurdish": false, "text": { "de": "4 (vier)", "en": "4 (four)", "tr": "4 (dört)" } },
-            { "id": "c3", "isKurdish": false, "text": { "de": "5 (fünf)", "en": "5 (five)", "tr": "5 (beş)" } }
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "1 (eins)",
+                "en": "1 (one)",
+                "tr": "1 (bir)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "4 (vier)",
+                "en": "4 (four)",
+                "tr": "4 (dört)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "5 (fünf)",
+                "en": "5 (five)",
+                "tr": "5 (beş)"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "s-u3-l1-e2",
           "type": "listening",
-          "vocabIds": ["s-cwar"],
-          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "çwar", "ttsIsEmergencyFallback": true },
-          "transcript": { "arabic": "چوار", "hawar": "çwar" },
-          "instruction": { "de": "Höre zu und wähle die Zahl:", "en": "Listen and choose the number:", "tr": "Dinle ve sayıyı seç:" },
-          "explanation": { "de": "„چوار“ (çwar) bedeutet 4.", "en": "“چوار” (çwar) means 4.", "tr": "“چوار” (çwar) 4 demektir." },
+          "vocabIds": [
+            "s-cwar"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": null,
+            "ttsFallbackText": "çwar",
+            "ttsIsEmergencyFallback": true
+          },
+          "transcript": {
+            "arabic": "چوار",
+            "hawar": "çwar"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle die Zahl:",
+            "en": "Listen and choose the number:",
+            "tr": "Dinle ve sayıyı seç:"
+          },
+          "explanation": {
+            "de": "„چوار“ (çwar) bedeutet 4.",
+            "en": "“چوار” (çwar) means 4.",
+            "tr": "“چوار” (çwar) 4 demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "text": { "arabic": "دوو", "hawar": "du" } },
-            { "id": "c2", "text": { "arabic": "چوار", "hawar": "çwar" } },
-            { "id": "c3", "text": { "arabic": "پێنج", "hawar": "pênc" } }
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دوو",
+                "hawar": "du"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "چوار",
+                "hawar": "çwar"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پێنج",
+                "hawar": "pênc"
+              }
+            }
           ],
           "correctChoiceId": "c2"
         },
         {
           "id": "s-u3-l1-e3",
           "type": "pair_match",
-          "vocabIds": ["s-yek", "s-du", "s-se", "s-cwar", "s-penc"],
-          "instruction": { "de": "Verbinde die Zahlen 1–5:", "en": "Match numbers 1–5:", "tr": "1–5 arası sayıları eşleştir:" },
-          "explanation": { "de": "یەک/yek (1), دوو/du (2), سێ/sê (3), چوار/çwar (4), پێنج/pênc (5).", "en": "یەک/yek (1), دوو/du (2), سێ/sê (3), چوار/çwar (4), پێنج/pênc (5).", "tr": "یەک/yek (1), دوو/du (2), سێ/sê (3), چوار/çwar (4), پێنج/pênc (5)." },
+          "vocabIds": [
+            "s-yek",
+            "s-du",
+            "s-se",
+            "s-cwar",
+            "s-penc"
+          ],
+          "instruction": {
+            "de": "Verbinde die Zahlen 1–5:",
+            "en": "Match numbers 1–5:",
+            "tr": "1–5 arası sayıları eşleştir:"
+          },
+          "explanation": {
+            "de": "یەک/yek (1), دوو/du (2), سێ/sê (3), چوار/çwar (4), پێنج/pênc (5).",
+            "en": "یەک/yek (1), دوو/du (2), سێ/sê (3), چوار/çwar (4), پێنج/pênc (5).",
+            "tr": "یەک/yek (1), دوو/du (2), سێ/sê (3), چوار/çwar (4), پێنج/pênc (5)."
+          },
           "reviewStatus": "unverified",
           "pairs": [
-            { "id": "p1", "kurdish": { "arabic": "یەک", "hawar": "yek" }, "translation": { "de": "eins", "en": "one", "tr": "bir" } },
-            { "id": "p2", "kurdish": { "arabic": "دوو", "hawar": "du" }, "translation": { "de": "zwei", "en": "two", "tr": "iki" } },
-            { "id": "p3", "kurdish": { "arabic": "سێ", "hawar": "sê" }, "translation": { "de": "drei", "en": "three", "tr": "üç" } },
-            { "id": "p4", "kurdish": { "arabic": "چوار", "hawar": "çwar" }, "translation": { "de": "vier", "en": "four", "tr": "dört" } },
-            { "id": "p5", "kurdish": { "arabic": "پێنج", "hawar": "pênc" }, "translation": { "de": "fünf", "en": "five", "tr": "beş" } }
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "یەک",
+                "hawar": "yek"
+              },
+              "translation": {
+                "de": "eins",
+                "en": "one",
+                "tr": "bir",
+                "fa": "یک",
+                "fa_hawar": "yek"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دوو",
+                "hawar": "du"
+              },
+              "translation": {
+                "de": "zwei",
+                "en": "two",
+                "tr": "iki",
+                "fa": "دو",
+                "fa_hawar": "do"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "سێ",
+                "hawar": "sê"
+              },
+              "translation": {
+                "de": "drei",
+                "en": "three",
+                "tr": "üç",
+                "fa": "سه",
+                "fa_hawar": "se"
+              }
+            },
+            {
+              "id": "p4",
+              "kurdish": {
+                "arabic": "چوار",
+                "hawar": "çwar"
+              },
+              "translation": {
+                "de": "vier",
+                "en": "four",
+                "tr": "dört",
+                "fa": "چهار",
+                "fa_hawar": "çahâr"
+              }
+            },
+            {
+              "id": "p5",
+              "kurdish": {
+                "arabic": "پێنج",
+                "hawar": "pênc"
+              },
+              "translation": {
+                "de": "fünf",
+                "en": "five",
+                "tr": "beş",
+                "fa": "پنج",
+                "fa_hawar": "panc"
+              }
+            }
           ]
         },
         {
           "id": "s-u3-l1-e4",
           "type": "word_tiles",
-          "vocabIds": ["s-yek", "s-du", "s-se"],
-          "promptText": { "de": "eins, zwei, drei", "en": "one, two, three", "tr": "bir, iki, üç" },
+          "vocabIds": [
+            "s-yek",
+            "s-du",
+            "s-se"
+          ],
+          "promptText": {
+            "de": "eins, zwei, drei",
+            "en": "one, two, three",
+            "tr": "bir, iki, üç"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Ordne von 1 bis 3:", "en": "Order from 1 to 3:", "tr": "1'den 3'e sırala:" },
-          "explanation": { "de": "یەک دوو سێ / yek du sê.", "en": "یەک دوو سێ / yek du sê.", "tr": "یەک دوو سێ / yek du sê." },
+          "instruction": {
+            "de": "Ordne von 1 bis 3:",
+            "en": "Order from 1 to 3:",
+            "tr": "1'den 3'e sırala:"
+          },
+          "explanation": {
+            "de": "یەک دوو سێ / yek du sê.",
+            "en": "یەک دوو سێ / yek du sê.",
+            "tr": "یەک دوو سێ / yek du sê."
+          },
           "reviewStatus": "unverified",
-          "correctTokens": { "arabic": ["یەک", "دوو", "سێ"], "hawar": ["yek", "du", "sê"] },
-          "distractorTokens": { "arabic": ["چوار", "پێنج"], "hawar": ["çwar", "pênc"] }
+          "correctTokens": {
+            "arabic": [
+              "یەک",
+              "دوو",
+              "سێ"
+            ],
+            "hawar": [
+              "yek",
+              "du",
+              "sê"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "چوار",
+              "پێنج"
+            ],
+            "hawar": [
+              "çwar",
+              "pênc"
+            ]
+          }
         },
         {
           "id": "s-u3-l1-e5",
           "type": "free_text",
-          "vocabIds": ["s-yek"],
-          "promptText": { "de": "eins", "en": "one", "tr": "bir" },
+          "vocabIds": [
+            "s-yek"
+          ],
+          "promptText": {
+            "de": "eins",
+            "en": "one",
+            "tr": "bir",
+            "fa": "یک",
+            "fa_hawar": "yek"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 1 auf Sorani:", "en": "Write 1 in Sorani:", "tr": "Sorani 1 yaz:" },
-          "explanation": { "de": "„یەک“ bzw. „yek“.", "en": "“یەک” or “yek”.", "tr": "“یەک” veya “yek”." },
+          "instruction": {
+            "de": "Schreibe 1 auf Sorani:",
+            "en": "Write 1 in Sorani:",
+            "tr": "Sorani 1 yaz:"
+          },
+          "explanation": {
+            "de": "„یەک“ bzw. „yek“.",
+            "en": "“یەک” or “yek”.",
+            "tr": "“یەک” veya “yek”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["یەک"], "hawar": ["yek"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "یەک"
+            ],
+            "hawar": [
+              "yek"
+            ]
+          }
         },
         {
           "id": "s-u3-l1-e6",
           "type": "free_text",
-          "vocabIds": ["s-du"],
-          "promptText": { "de": "zwei", "en": "two", "tr": "iki" },
+          "vocabIds": [
+            "s-du"
+          ],
+          "promptText": {
+            "de": "zwei",
+            "en": "two",
+            "tr": "iki",
+            "fa": "دو",
+            "fa_hawar": "do"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 2 auf Sorani:", "en": "Write 2 in Sorani:", "tr": "Sorani 2 yaz:" },
-          "explanation": { "de": "„دوو“ bzw. „du“.", "en": "“دوو” or “du”.", "tr": "“دوو” veya “du”." },
+          "instruction": {
+            "de": "Schreibe 2 auf Sorani:",
+            "en": "Write 2 in Sorani:",
+            "tr": "Sorani 2 yaz:"
+          },
+          "explanation": {
+            "de": "„دوو“ bzw. „du“.",
+            "en": "“دوو” or “du”.",
+            "tr": "“دوو” veya “du”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["دوو"], "hawar": ["du"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "دوو"
+            ],
+            "hawar": [
+              "du"
+            ]
+          }
         },
         {
           "id": "s-u3-l1-e7",
           "type": "free_text",
-          "vocabIds": ["s-se"],
-          "promptText": { "de": "drei", "en": "three", "tr": "üç" },
+          "vocabIds": [
+            "s-se"
+          ],
+          "promptText": {
+            "de": "drei",
+            "en": "three",
+            "tr": "üç",
+            "fa": "سه",
+            "fa_hawar": "se"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 3 auf Sorani:", "en": "Write 3 in Sorani:", "tr": "Sorani 3 yaz:" },
-          "explanation": { "de": "Achte auf „ێ“ in „سێ“ bzw. „ê“ in „sê“.", "en": "Watch “ێ” in “سێ” or “ê” in “sê”.", "tr": "“سێ” / “sê” yazımına dikkat et." },
+          "instruction": {
+            "de": "Schreibe 3 auf Sorani:",
+            "en": "Write 3 in Sorani:",
+            "tr": "Sorani 3 yaz:"
+          },
+          "explanation": {
+            "de": "Achte auf „ێ“ in „سێ“ bzw. „ê“ in „sê“.",
+            "en": "Watch “ێ” in “سێ” or “ê” in “sê”.",
+            "tr": "“سێ” / “sê” yazımına dikkat et."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["سێ"], "hawar": ["sê"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "سێ"
+            ],
+            "hawar": [
+              "sê"
+            ]
+          }
         },
         {
           "id": "s-u3-l1-e8",
           "type": "free_text",
-          "vocabIds": ["s-cwar"],
-          "promptText": { "de": "vier", "en": "four", "tr": "dört" },
+          "vocabIds": [
+            "s-cwar"
+          ],
+          "promptText": {
+            "de": "vier",
+            "en": "four",
+            "tr": "dört",
+            "fa": "چهار",
+            "fa_hawar": "çahâr"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 4 auf Sorani:", "en": "Write 4 in Sorani:", "tr": "Sorani 4 yaz:" },
-          "explanation": { "de": "„چوار“ bzw. „çwar“.", "en": "“چوار” or “çwar”.", "tr": "“چوار” veya “çwar”." },
+          "instruction": {
+            "de": "Schreibe 4 auf Sorani:",
+            "en": "Write 4 in Sorani:",
+            "tr": "Sorani 4 yaz:"
+          },
+          "explanation": {
+            "de": "„چوار“ bzw. „çwar“.",
+            "en": "“چوار” or “çwar”.",
+            "tr": "“چوار” veya “çwar”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["چوار"], "hawar": ["çwar"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "چوار"
+            ],
+            "hawar": [
+              "çwar"
+            ]
+          }
         },
         {
           "id": "s-u3-l1-e9",
           "type": "free_text",
-          "vocabIds": ["s-penc"],
-          "promptText": { "de": "fünf", "en": "five", "tr": "beş" },
+          "vocabIds": [
+            "s-penc"
+          ],
+          "promptText": {
+            "de": "fünf",
+            "en": "five",
+            "tr": "beş",
+            "fa": "پنج",
+            "fa_hawar": "panc"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 5 auf Sorani:", "en": "Write 5 in Sorani:", "tr": "Sorani 5 yaz:" },
-          "explanation": { "de": "„پێنج“ bzw. „pênc“.", "en": "“پێنج” or “pênc”.", "tr": "“پێنج” veya “pênc”." },
+          "instruction": {
+            "de": "Schreibe 5 auf Sorani:",
+            "en": "Write 5 in Sorani:",
+            "tr": "Sorani 5 yaz:"
+          },
+          "explanation": {
+            "de": "„پێنج“ bzw. „pênc“.",
+            "en": "“پێنج” or “pênc”.",
+            "tr": "“پێنج” veya “pênc”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["پێنج"], "hawar": ["pênc"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "پێنج"
+            ],
+            "hawar": [
+              "pênc"
+            ]
+          }
         },
         {
           "id": "s-u3-l1-e10",
           "type": "multiple_choice",
-          "vocabIds": ["s-ses"],
-          "promptText": { "arabic": "شەش", "hawar": "şeş" },
+          "vocabIds": [
+            "s-ses"
+          ],
+          "promptText": {
+            "arabic": "شەش",
+            "hawar": "şeş"
+          },
           "promptIsKurdish": true,
-          "instruction": { "de": "Ausblick: Welche Zahl ist „شەش“ / „şeş“?", "en": "Preview: Which number is “شەش” / “şeş”?", "tr": "Ön izleme: “شەش” / “şeş” hangi sayıdır?" },
-          "explanation": { "de": "„شەش“ (şeş) ist 6.", "en": "“شەش” (şeş) is 6.", "tr": "“شەش” (şeş) 6 demektir." },
+          "instruction": {
+            "de": "Ausblick: Welche Zahl ist „شەش“ / „şeş“?",
+            "en": "Preview: Which number is “شەش” / “şeş”?",
+            "tr": "Ön izleme: “شەش” / “şeş” hangi sayıdır?"
+          },
+          "explanation": {
+            "de": "„شەش“ (şeş) ist 6.",
+            "en": "“شەش” (şeş) is 6.",
+            "tr": "“شەش” (şeş) 6 demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "isKurdish": false, "text": { "de": "6 (sechs)", "en": "6 (six)", "tr": "6 (altı)" } },
-            { "id": "c2", "isKurdish": false, "text": { "de": "8 (acht)", "en": "8 (eight)", "tr": "8 (sekiz)" } },
-            { "id": "c3", "isKurdish": false, "text": { "de": "10 (zehn)", "en": "10 (ten)", "tr": "10 (on)" } }
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "6 (sechs)",
+                "en": "6 (six)",
+                "tr": "6 (altı)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "8 (acht)",
+                "en": "8 (eight)",
+                "tr": "8 (sekiz)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "10 (zehn)",
+                "en": "10 (ten)",
+                "tr": "10 (on)"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         }
@@ -162,145 +524,497 @@
       "id": "s-u3-l2",
       "unitId": "s-u3",
       "order": 5,
-      "title": { "de": "Zahlen 6–10", "en": "Numbers 6–10", "tr": "Sayılar 6–10" },
-      "subtitle": { "de": "شەش، حەوت، هەشت، نۆ، دە", "en": "شەش، حەوت، هەشت، نۆ، دە", "tr": "شەش، حەوت، هەشت، نۆ، دە" },
+      "title": {
+        "de": "Zahlen 6–10",
+        "en": "Numbers 6–10",
+        "tr": "Sayılar 6–10",
+        "fa": "اعداد ۶ تا ۱۰",
+        "fa_hawar": "A’dâd-e 6 tâ 10"
+      },
+      "subtitle": {
+        "de": "شەش، حەوت، هەشت، نۆ، دە",
+        "en": "شەش، حەوت، هەشت، نۆ، دە",
+        "tr": "شەش، حەوت، هەشت، نۆ، دە"
+      },
       "xpReward": 20,
-      "vocabIds": ["s-ses", "s-hewt", "s-hest", "s-no", "s-de"],
+      "vocabIds": [
+        "s-ses",
+        "s-hewt",
+        "s-hest",
+        "s-no",
+        "s-de"
+      ],
       "reviewStatus": "unverified",
       "exercises": [
         {
           "id": "s-u3-l2-e1",
           "type": "pair_match",
-          "vocabIds": ["s-ses", "s-hewt", "s-hest", "s-no", "s-de"],
-          "instruction": { "de": "Verbinde die Zahlen 6–10:", "en": "Match numbers 6–10:", "tr": "6–10 arası sayıları eşleştir:" },
-          "explanation": { "de": "شەش/şeş (6), حەوت/hewt (7), هەشت/heşt (8), نۆ/no (9), دە/de (10).", "en": "شەش/şeş (6), حەوت/hewt (7), هەشت/heşt (8), نۆ/no (9), دە/de (10).", "tr": "شەش/şeş (6), حەوت/hewt (7), هەشت/heşt (8), نۆ/no (9), دە/de (10)." },
+          "vocabIds": [
+            "s-ses",
+            "s-hewt",
+            "s-hest",
+            "s-no",
+            "s-de"
+          ],
+          "instruction": {
+            "de": "Verbinde die Zahlen 6–10:",
+            "en": "Match numbers 6–10:",
+            "tr": "6–10 arası sayıları eşleştir:"
+          },
+          "explanation": {
+            "de": "شەش/şeş (6), حەوت/hewt (7), هەشت/heşt (8), نۆ/no (9), دە/de (10).",
+            "en": "شەش/şeş (6), حەوت/hewt (7), هەشت/heşt (8), نۆ/no (9), دە/de (10).",
+            "tr": "شەش/şeş (6), حەوت/hewt (7), هەشت/heşt (8), نۆ/no (9), دە/de (10)."
+          },
           "reviewStatus": "unverified",
           "pairs": [
-            { "id": "p1", "kurdish": { "arabic": "شەش", "hawar": "şeş" }, "translation": { "de": "sechs", "en": "six", "tr": "altı" } },
-            { "id": "p2", "kurdish": { "arabic": "حەوت", "hawar": "hewt" }, "translation": { "de": "sieben", "en": "seven", "tr": "yedi" } },
-            { "id": "p3", "kurdish": { "arabic": "هەشت", "hawar": "heşt" }, "translation": { "de": "acht", "en": "eight", "tr": "sekiz" } },
-            { "id": "p4", "kurdish": { "arabic": "نۆ", "hawar": "no" }, "translation": { "de": "neun", "en": "nine", "tr": "dokuz" } },
-            { "id": "p5", "kurdish": { "arabic": "دە", "hawar": "de" }, "translation": { "de": "zehn", "en": "ten", "tr": "on" } }
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "شەش",
+                "hawar": "şeş"
+              },
+              "translation": {
+                "de": "sechs",
+                "en": "six",
+                "tr": "altı",
+                "fa": "شش",
+                "fa_hawar": "şeş"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "حەوت",
+                "hawar": "hewt"
+              },
+              "translation": {
+                "de": "sieben",
+                "en": "seven",
+                "tr": "yedi",
+                "fa": "هفت",
+                "fa_hawar": "haft"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "هەشت",
+                "hawar": "heşt"
+              },
+              "translation": {
+                "de": "acht",
+                "en": "eight",
+                "tr": "sekiz",
+                "fa": "هشت",
+                "fa_hawar": "haşt"
+              }
+            },
+            {
+              "id": "p4",
+              "kurdish": {
+                "arabic": "نۆ",
+                "hawar": "no"
+              },
+              "translation": {
+                "de": "neun",
+                "en": "nine",
+                "tr": "dokuz",
+                "fa": "نه",
+                "fa_hawar": "noh"
+              }
+            },
+            {
+              "id": "p5",
+              "kurdish": {
+                "arabic": "دە",
+                "hawar": "de"
+              },
+              "translation": {
+                "de": "zehn",
+                "en": "ten",
+                "tr": "on",
+                "fa": "ده",
+                "fa_hawar": "dah"
+              }
+            }
           ]
         },
         {
           "id": "s-u3-l2-e2",
           "type": "listening",
-          "vocabIds": ["s-hewt"],
-          "audio": { "status": "placeholder", "nativeFile": null, "ttsFallbackText": "hewt", "ttsIsEmergencyFallback": true },
-          "transcript": { "arabic": "حەوت", "hawar": "hewt" },
-          "instruction": { "de": "Höre zu und wähle die Zahl:", "en": "Listen and choose the number:", "tr": "Dinle ve sayıyı seç:" },
-          "explanation": { "de": "„حەوت“ (hewt) bedeutet 7.", "en": "“حەوت” (hewt) means 7.", "tr": "“حەوت” (hewt) 7 demektir." },
+          "vocabIds": [
+            "s-hewt"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": null,
+            "ttsFallbackText": "hewt",
+            "ttsIsEmergencyFallback": true
+          },
+          "transcript": {
+            "arabic": "حەوت",
+            "hawar": "hewt"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle die Zahl:",
+            "en": "Listen and choose the number:",
+            "tr": "Dinle ve sayıyı seç:"
+          },
+          "explanation": {
+            "de": "„حەوت“ (hewt) bedeutet 7.",
+            "en": "“حەوت” (hewt) means 7.",
+            "tr": "“حەوت” (hewt) 7 demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "text": { "arabic": "حەوت", "hawar": "hewt" } },
-            { "id": "c2", "text": { "arabic": "هەشت", "hawar": "heşt" } },
-            { "id": "c3", "text": { "arabic": "دە", "hawar": "de" } }
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "حەوت",
+                "hawar": "hewt"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "هەشت",
+                "hawar": "heşt"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دە",
+                "hawar": "de"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "s-u3-l2-e3",
           "type": "word_tiles",
-          "vocabIds": ["s-hest", "s-no", "s-de"],
-          "promptText": { "de": "acht, neun, zehn", "en": "eight, nine, ten", "tr": "sekiz, dokuz, on" },
+          "vocabIds": [
+            "s-hest",
+            "s-no",
+            "s-de"
+          ],
+          "promptText": {
+            "de": "acht, neun, zehn",
+            "en": "eight, nine, ten",
+            "tr": "sekiz, dokuz, on"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Ordne von 8 bis 10:", "en": "Order from 8 to 10:", "tr": "8'den 10'a sırala:" },
-          "explanation": { "de": "هەشت نۆ دە / heşt no de.", "en": "هەشت نۆ دە / heşt no de.", "tr": "هەشت نۆ دە / heşt no de." },
+          "instruction": {
+            "de": "Ordne von 8 bis 10:",
+            "en": "Order from 8 to 10:",
+            "tr": "8'den 10'a sırala:"
+          },
+          "explanation": {
+            "de": "هەشت نۆ دە / heşt no de.",
+            "en": "هەشت نۆ دە / heşt no de.",
+            "tr": "هەشت نۆ دە / heşt no de."
+          },
           "reviewStatus": "unverified",
-          "correctTokens": { "arabic": ["هەشت", "نۆ", "دە"], "hawar": ["heşt", "no", "de"] },
-          "distractorTokens": { "arabic": ["یەک", "شەش"], "hawar": ["yek", "şeş"] }
+          "correctTokens": {
+            "arabic": [
+              "هەشت",
+              "نۆ",
+              "دە"
+            ],
+            "hawar": [
+              "heşt",
+              "no",
+              "de"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "یەک",
+              "شەش"
+            ],
+            "hawar": [
+              "yek",
+              "şeş"
+            ]
+          }
         },
         {
           "id": "s-u3-l2-e4",
           "type": "free_text",
-          "vocabIds": ["s-ses"],
-          "promptText": { "de": "sechs", "en": "six", "tr": "altı" },
+          "vocabIds": [
+            "s-ses"
+          ],
+          "promptText": {
+            "de": "sechs",
+            "en": "six",
+            "tr": "altı",
+            "fa": "شش",
+            "fa_hawar": "şeş"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 6 auf Sorani:", "en": "Write 6 in Sorani:", "tr": "Sorani 6 yaz:" },
-          "explanation": { "de": "„شەش“ bzw. „şeş“.", "en": "“شەش” or “şeş”.", "tr": "“شەش” veya “şeş”." },
+          "instruction": {
+            "de": "Schreibe 6 auf Sorani:",
+            "en": "Write 6 in Sorani:",
+            "tr": "Sorani 6 yaz:"
+          },
+          "explanation": {
+            "de": "„شەش“ bzw. „şeş“.",
+            "en": "“شەش” or “şeş”.",
+            "tr": "“شەش” veya “şeş”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["شەش"], "hawar": ["şeş"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "شەش"
+            ],
+            "hawar": [
+              "şeş"
+            ]
+          }
         },
         {
           "id": "s-u3-l2-e5",
           "type": "free_text",
-          "vocabIds": ["s-hewt"],
-          "promptText": { "de": "sieben", "en": "seven", "tr": "yedi" },
+          "vocabIds": [
+            "s-hewt"
+          ],
+          "promptText": {
+            "de": "sieben",
+            "en": "seven",
+            "tr": "yedi",
+            "fa": "هفت",
+            "fa_hawar": "haft"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 7 auf Sorani:", "en": "Write 7 in Sorani:", "tr": "Sorani 7 yaz:" },
-          "explanation": { "de": "„حەوت“ bzw. „hewt“.", "en": "“حەوت” or “hewt”.", "tr": "“حەوت” veya “hewt”." },
+          "instruction": {
+            "de": "Schreibe 7 auf Sorani:",
+            "en": "Write 7 in Sorani:",
+            "tr": "Sorani 7 yaz:"
+          },
+          "explanation": {
+            "de": "„حەوت“ bzw. „hewt“.",
+            "en": "“حەوت” or “hewt”.",
+            "tr": "“حەوت” veya “hewt”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["حەوت"], "hawar": ["hewt"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "حەوت"
+            ],
+            "hawar": ["hewt", "heft"]
+          }
         },
         {
           "id": "s-u3-l2-e6",
           "type": "free_text",
-          "vocabIds": ["s-hest"],
-          "promptText": { "de": "acht", "en": "eight", "tr": "sekiz" },
+          "vocabIds": [
+            "s-hest"
+          ],
+          "promptText": {
+            "de": "acht",
+            "en": "eight",
+            "tr": "sekiz",
+            "fa": "هشت",
+            "fa_hawar": "haşt"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 8 auf Sorani:", "en": "Write 8 in Sorani:", "tr": "Sorani 8 yaz:" },
-          "explanation": { "de": "„هەشت“ bzw. „heşt“.", "en": "“هەشت” or “heşt”.", "tr": "“هەشت” veya “heşt”." },
+          "instruction": {
+            "de": "Schreibe 8 auf Sorani:",
+            "en": "Write 8 in Sorani:",
+            "tr": "Sorani 8 yaz:"
+          },
+          "explanation": {
+            "de": "„هەشت“ bzw. „heşt“.",
+            "en": "“هەشت” or “heşt”.",
+            "tr": "“هەشت” veya “heşt”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["هەشت"], "hawar": ["heşt"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "هەشت"
+            ],
+            "hawar": [
+              "heşt"
+            ]
+          }
         },
         {
           "id": "s-u3-l2-e7",
           "type": "free_text",
-          "vocabIds": ["s-no"],
-          "promptText": { "de": "neun", "en": "nine", "tr": "dokuz" },
+          "vocabIds": [
+            "s-no"
+          ],
+          "promptText": {
+            "de": "neun",
+            "en": "nine",
+            "tr": "dokuz",
+            "fa": "نه",
+            "fa_hawar": "noh"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 9 auf Sorani:", "en": "Write 9 in Sorani:", "tr": "Sorani 9 yaz:" },
-          "explanation": { "de": "„نۆ“ bzw. „no“.", "en": "“نۆ” or “no”.", "tr": "“نۆ” veya “no”." },
+          "instruction": {
+            "de": "Schreibe 9 auf Sorani:",
+            "en": "Write 9 in Sorani:",
+            "tr": "Sorani 9 yaz:"
+          },
+          "explanation": {
+            "de": "„نۆ“ bzw. „no“.",
+            "en": "“نۆ” or “no”.",
+            "tr": "“نۆ” veya “no”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["نۆ"], "hawar": ["no"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "نۆ"
+            ],
+            "hawar": [
+              "no"
+            ]
+          }
         },
         {
           "id": "s-u3-l2-e8",
           "type": "free_text",
-          "vocabIds": ["s-de"],
-          "promptText": { "de": "zehn", "en": "ten", "tr": "on" },
+          "vocabIds": [
+            "s-de"
+          ],
+          "promptText": {
+            "de": "zehn",
+            "en": "ten",
+            "tr": "on",
+            "fa": "ده",
+            "fa_hawar": "dah"
+          },
           "promptIsKurdish": false,
           "answerIsKurdish": true,
-          "instruction": { "de": "Schreibe 10 auf Sorani:", "en": "Write 10 in Sorani:", "tr": "Sorani 10 yaz:" },
-          "explanation": { "de": "„دە“ bzw. „de“.", "en": "“دە” or “de”.", "tr": "“دە” veya “de”." },
+          "instruction": {
+            "de": "Schreibe 10 auf Sorani:",
+            "en": "Write 10 in Sorani:",
+            "tr": "Sorani 10 yaz:"
+          },
+          "explanation": {
+            "de": "„دە“ bzw. „de“.",
+            "en": "“دە” or “de”.",
+            "tr": "“دە” veya “de”."
+          },
           "reviewStatus": "unverified",
-          "acceptedAnswers": { "arabic": ["دە"], "hawar": ["de"] }
+          "acceptedAnswers": {
+            "arabic": [
+              "دە"
+            ],
+            "hawar": [
+              "de"
+            ]
+          }
         },
         {
           "id": "s-u3-l2-e9",
           "type": "multiple_choice",
-          "vocabIds": ["s-no"],
-          "promptText": { "arabic": "نۆ", "hawar": "no" },
+          "vocabIds": [
+            "s-no"
+          ],
+          "promptText": {
+            "arabic": "نۆ",
+            "hawar": "no"
+          },
           "promptIsKurdish": true,
-          "instruction": { "de": "Welche Zahl ist „نۆ“ / „no“?", "en": "Which number is “نۆ” / “no”?", "tr": "“نۆ” / “no” hangi sayıdır?" },
-          "explanation": { "de": "„نۆ“ (no) ist 9.", "en": "“نۆ” (no) is 9.", "tr": "“نۆ” (no) 9 demektir." },
+          "instruction": {
+            "de": "Welche Zahl ist „نۆ“ / „no“?",
+            "en": "Which number is “نۆ” / “no”?",
+            "tr": "“نۆ” / “no” hangi sayıdır?"
+          },
+          "explanation": {
+            "de": "„نۆ“ (no) ist 9.",
+            "en": "“نۆ” (no) is 9.",
+            "tr": "“نۆ” (no) 9 demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "isKurdish": false, "text": { "de": "9 (neun)", "en": "9 (nine)", "tr": "9 (dokuz)" } },
-            { "id": "c2", "isKurdish": false, "text": { "de": "6 (sechs)", "en": "6 (six)", "tr": "6 (altı)" } },
-            { "id": "c3", "isKurdish": false, "text": { "de": "2 (zwei)", "en": "2 (two)", "tr": "2 (iki)" } }
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "9 (neun)",
+                "en": "9 (nine)",
+                "tr": "9 (dokuz)"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "6 (sechs)",
+                "en": "6 (six)",
+                "tr": "6 (altı)"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "2 (zwei)",
+                "en": "2 (two)",
+                "tr": "2 (iki)"
+              }
+            }
           ],
           "correctChoiceId": "c1"
         },
         {
           "id": "s-u3-l2-e10",
           "type": "multiple_choice",
-          "vocabIds": ["s-de"],
-          "promptText": { "de": "10 (zehn)", "en": "10 (ten)", "tr": "10 (on)" },
+          "vocabIds": [
+            "s-de"
+          ],
+          "promptText": {
+            "de": "10 (zehn)",
+            "en": "10 (ten)",
+            "tr": "10 (on)"
+          },
           "promptIsKurdish": false,
-          "instruction": { "de": "Wähle das Wort für 10:", "en": "Choose the word for 10:", "tr": "10 için kelimeyi seç:" },
-          "explanation": { "de": "„دە“ (de) ist 10.", "en": "“دە” (de) is 10.", "tr": "“دە” (de) 10 demektir." },
+          "instruction": {
+            "de": "Wähle das Wort für 10:",
+            "en": "Choose the word for 10:",
+            "tr": "10 için kelimeyi seç:"
+          },
+          "explanation": {
+            "de": "„دە“ (de) ist 10.",
+            "en": "“دە” (de) is 10.",
+            "tr": "“دە” (de) 10 demektir."
+          },
           "reviewStatus": "unverified",
           "choices": [
-            { "id": "c1", "isKurdish": true, "text": { "arabic": "یەک", "hawar": "yek" } },
-            { "id": "c2", "isKurdish": true, "text": { "arabic": "دە", "hawar": "de" } },
-            { "id": "c3", "isKurdish": true, "text": { "arabic": "شەش", "hawar": "şeş" } }
+            {
+              "id": "c1",
+              "isKurdish": true,
+              "text": {
+                "arabic": "یەک",
+                "hawar": "yek"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": true,
+              "text": {
+                "arabic": "دە",
+                "hawar": "de"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": true,
+              "text": {
+                "arabic": "شەش",
+                "hawar": "şeş"
+              }
+            }
           ],
           "correctChoiceId": "c2"
         }

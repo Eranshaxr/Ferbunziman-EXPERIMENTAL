@@ -1,0 +1,2371 @@
+{
+  "id": "k-u16",
+  "courseId": "kurmanci-a1",
+  "order": 16,
+  "chapter": "culture",
+  "title": {
+    "de": "Newroz & Frühlingsfest",
+    "en": "Newroz & Spring Festival",
+    "tr": "Newroz ve Bahar Bayramı",
+    "fa": "نوروز و جشن بهار",
+    "fa_hawar": "Nowrûz va caşn-e bahâr"
+  },
+  "description": {
+    "de": "Frühlingsbräuche, Naturwörter und traditionelle Newroz-Glückwünsche auf Kurmanci.",
+    "en": "Spring customs, nature words, and traditional Newroz greetings in Kurmanji.",
+    "tr": "Bahar gelenekleri, doğa kelimeleri ve Kurmanci’de Newroz kutlamaları.",
+    "fa": "آیین‌های بهاری، واژگان طبیعت و تبریک‌های نوروزی به کرمانجی.",
+    "fa_hawar": "Âyîn-hâ-ye bahârî, vâjegân-e tabî’at va tabrîk-hâ-ye Nowrûzî be Kormancî."
+  },
+  "icon": "fire",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Glückwünsche mit „pîroz be!“",
+      "en": "Grammar: Wishes with “pîroz be!”",
+      "tr": "Dilbilgisi: “pîroz be” ile Kutlama",
+      "fa": "نکته دستوری: تبریک در کرمانجی",
+      "fa_hawar": "Nokte-ye dastûrî: Tabrîk dar Kormancî"
+    },
+    "summary": {
+      "de": "Mit dem Ezafe „-a“ und „we“ (euer) gratuliert man höflich: „Newroza we pîroz be!“ (Frohes Newroz euch!) oder „Cejna te pîroz be!“ (dir).",
+      "en": "Link the festival noun with ezafe “-a” + “we” (your, plural) and “pîroz be!”: “Newroza we pîroz be!”.",
+      "tr": "Bayram adlarına “-a we pîroz be!” eklenerek kutlama yapılır: “Newroza we pîroz be!”.",
+      "fa": "برای تبریک جشن از نشانه اضافه و صفت ملکی همراه با «پیروز باد» استفاده می‌کنیم.",
+      "fa_hawar": "Barâye tabrîk-e caşn az «-a we pîroz be» estefâde mîkonîm: «Newroza we pîroz be!»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "cultureCard": {
+    "title": {
+      "de": "Wusstest du? Newroz am 21. März",
+      "en": "Did you know? Newroz on March 21",
+      "tr": "Biliyor muydunuz? 21 Mart Newroz",
+      "fa": "آیا می‌دانستید؟ نوروز در آغاز بهار",
+      "fa_hawar": "Âyâ mîdânestîd? Nowrûz dar âğâz-e bahâr"
+    },
+    "body": {
+      "de": "Newroz markiert rund um den 21. März den Frühlingsbeginn und das neue Jahr. In vielen Regionen versammeln sich Familien und Nachbarn im Freien, entzünden am Vorabend Feuer und wünschen einander Frieden und Freude – die genauen Bräuche variieren je nach Region.",
+      "en": "Around March 21, Newroz marks the start of spring and the new year. In many regions, families and neighbors gather outdoors, light evening fires, and wish one another peace and joy, with customs varying by region.",
+      "tr": "Newroz 21 Mart civarında baharın gelişini ve yeni yılı simgeler. Birçok bölgede aileler açık havada toplanır, akşam ateş yakılır ve barış ile sevinç dilenir; gelenekler bölgeden bölgeye değişebilir.",
+      "fa": "نوروز در آغاز بهار نماد نو شدن طبیعت و سال نو است. در بسیاری از مناطق خانواده‌ها و همسایگان گرد هم می‌آیند، آتش می‌افروزند و برای یکدیگر شادی و آشتی آرزو می‌کنند.",
+      "fa_hawar": "Nowrûz dar âğâz-e bahâr namâd-e now şodan-e tabî’at ast. Dar besyârî az manâteq xânevâde-hâ gerd-e ham mîâyand, âtaş mîafrûzand va barâye yekdîgar şâdî va âştî ârezû mîkonand."
+    },
+    "reviewStatus": "unverified",
+    "factCheckNote": "Quelle prüfen – allgemeine Darstellung von Newroz ohne politische Wertung"
+  },
+  "lessons": [
+    {
+      "id": "k-u16-l1",
+      "unitId": "k-u16",
+      "order": 1,
+      "title": {
+        "de": "Feuer & Frühling",
+        "en": "Fire & Spring",
+        "tr": "Ateş ve Bahar",
+        "fa": "آتش و بهار",
+        "fa_hawar": "Âtaş va bahâr"
+      },
+      "subtitle": {
+        "de": "agir, Newroz, cejn, kulîlk, çira",
+        "en": "agir, Newroz, cejn, kulîlk, çira",
+        "tr": "agir, Newroz, cejn, kulîlk, çira",
+        "fa": "آتش، نوروز، جشن، گل، چراغ",
+        "fa_hawar": "agir, Newroz, cejn, kulîlk, çira"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u16-l01-v1",
+        "k-u16-l01-v2",
+        "k-u16-l01-v3",
+        "k-u16-l01-v4",
+        "k-u16-l01-v5",
+        "k-u16-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u16-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "agir"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Newroz (Frühlingsfest)",
+                "en": "Newroz (Spring festival)",
+                "tr": "Newroz (Bahar bayramı)",
+                "fa": "نوروز",
+                "fa_hawar": "Nowrûz"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Fest / Feiertag",
+                "en": "festival / celebration",
+                "tr": "bayram",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l1-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "agir"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Newroz (Frühlingsfest)",
+                "en": "Newroz (Spring festival)",
+                "tr": "Newroz (Bahar bayramı)",
+                "fa": "نوروز",
+                "fa_hawar": "Nowrûz"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Fest / Feiertag",
+                "en": "festival / celebration",
+                "tr": "bayram",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l1-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l01_w02.mp3",
+            "ttsFallbackText": "Newroz",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "Newroz"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„Newroz“ bedeutet „Newroz (Frühlingsfest)“.",
+            "en": "“Newroz” means “Newroz (Spring festival)”.",
+            "tr": "“Newroz” “Newroz (Bahar bayramı)” demektir.",
+            "fa": "این واژه به معنی «نوروز» است.",
+            "fa_hawar": "«Newroz» be ma’nî-ye «Nowrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "Newroz"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "cejn"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "kulîlk"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l1-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l01-v1",
+            "k-u16-l01-v2",
+            "k-u16-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "agir"
+              },
+              "translation": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "Newroz"
+              },
+              "translation": {
+                "de": "Newroz (Frühlingsfest)",
+                "en": "Newroz (Spring festival)",
+                "tr": "Newroz (Bahar bayramı)",
+                "fa": "نوروز",
+                "fa_hawar": "Nowrûz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "cejn"
+              },
+              "translation": {
+                "de": "Fest / Feiertag",
+                "en": "festival / celebration",
+                "tr": "bayram",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l1-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l01-v3"
+          ],
+          "promptText": {
+            "de": "Fest / Feiertag",
+            "en": "festival / celebration",
+            "tr": "bayram",
+            "fa": "جشن",
+            "fa_hawar": "caşn"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„cejn“ bedeutet „Fest / Feiertag“.",
+            "en": "“cejn” means “festival / celebration”.",
+            "tr": "“cejn” “bayram” demektir.",
+            "fa": "این واژه به معنی «جشن» است.",
+            "fa_hawar": "«cejn» be ma’nî-ye «caşn» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "cejn",
+              "ceşn",
+              "cêjn"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l1-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "kulîlk"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„kulîlk“ bedeutet „Blume / Blüte“.",
+            "en": "“kulîlk” means “flower / blossom”.",
+            "tr": "“kulîlk” “çiçek” demektir.",
+            "fa": "این واژه به معنی «گل» است.",
+            "fa_hawar": "«kulîlk» be ma’nî-ye «gol» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Picknickplatz / Ausflugsziel",
+                "en": "picnic spot",
+                "tr": "mesire alanı",
+                "fa": "تفرجگاه",
+                "fa_hawar": "tafarrocgâh"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Blume / Blüte",
+                "en": "flower / blossom",
+                "tr": "çiçek",
+                "fa": "گل",
+                "fa_hawar": "gol"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u16-l1-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l01_w05.mp3",
+            "ttsFallbackText": "seyrangeh",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "seyrangeh"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„seyrangeh“ bedeutet „Picknickplatz / Ausflugsziel“.",
+            "en": "“seyrangeh” means “picnic spot”.",
+            "tr": "“seyrangeh” “mesire alanı” demektir.",
+            "fa": "این واژه به معنی «تفرجگاه» است.",
+            "fa_hawar": "«seyrangeh» be ma’nî-ye «tafarrocgâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "kulîlk"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "çira"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "seyrangeh"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u16-l1-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l01-v4",
+            "k-u16-l01-v5",
+            "k-u16-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„seyrangeh“ bedeutet „Picknickplatz / Ausflugsziel“.",
+            "en": "“seyrangeh” means “picnic spot”.",
+            "tr": "“seyrangeh” “mesire alanı” demektir.",
+            "fa": "این واژه به معنی «تفرجگاه» است.",
+            "fa_hawar": "«seyrangeh» be ma’nî-ye «tafarrocgâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "kulîlk"
+              },
+              "translation": {
+                "de": "Blume / Blüte",
+                "en": "flower / blossom",
+                "tr": "çiçek",
+                "fa": "گل",
+                "fa_hawar": "gol"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "seyrangeh"
+              },
+              "translation": {
+                "de": "Picknickplatz / Ausflugsziel",
+                "en": "picnic spot",
+                "tr": "mesire alanı",
+                "fa": "تفرجگاه",
+                "fa_hawar": "tafarrocgâh"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "çira"
+              },
+              "translation": {
+                "de": "Licht / Lampe",
+                "en": "light / lamp",
+                "tr": "ışık / lamba",
+                "fa": "چراغ",
+                "fa_hawar": "çerâğ"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l1-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "de": "Der Frühling ist da",
+            "en": "Spring has arrived",
+            "tr": "Bahar geldi",
+            "fa": "بهار آمد",
+            "fa_hawar": "Bahâr âmad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Bihar hat“ = Der Frühling ist gekommen.",
+            "en": "“Bihar hat” = Spring has arrived.",
+            "tr": "“Bihar hat” = Bahar geldi.",
+            "fa": "این جمله به معنی «بهار آمد» است.",
+            "fa_hawar": "«Bihar hat» ya’nî bahâr âmad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Bihar",
+              "hat"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "zivistan",
+              "agir"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l01-v6"
+          ],
+          "promptText": {
+            "de": "Licht / Lampe",
+            "en": "light / lamp",
+            "tr": "ışık / lamba",
+            "fa": "چراغ",
+            "fa_hawar": "çerâğ"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„çira“ bedeutet „Licht / Lampe“.",
+            "en": "“çira” means “light / lamp”.",
+            "tr": "“çira” “ışık / lamba” demektir.",
+            "fa": "این واژه به معنی «چراغ» است.",
+            "fa_hawar": "«çira» be ma’nî-ye «çerâğ» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "çira"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u16-l2",
+      "unitId": "k-u16",
+      "order": 2,
+      "title": {
+        "de": "Wünsche & Redewendungen",
+        "en": "Wishes & Phrases",
+        "tr": "Dilekler ve İfadeler",
+        "fa": "آرزوها و تبریک‌ها",
+        "fa_hawar": "Ârezû-hâ va tabrîk-hâ"
+      },
+      "subtitle": {
+        "de": "şahî, hêvî, aştî, pîrozbahî",
+        "en": "şahî, hêvî, aştî, pîrozbahî",
+        "tr": "şahî, hêvî, aştî, pîrozbahî",
+        "fa": "شادی، امید، صلح، تبریک",
+        "fa_hawar": "şahî, hêvî, aştî, pîrozbahî"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u16-l02-v1",
+        "k-u16-l02-v2",
+        "k-u16-l02-v3",
+        "k-u16-l02-v4",
+        "k-u16-l02-v5",
+        "k-u16-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u16-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "Newroza we pîroz be"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„Newroza we pîroz be“ bedeutet „Frohes Newroz (euch)!“.",
+            "en": "“Newroza we pîroz be” means “Happy Newroz to you!”.",
+            "tr": "“Newroza we pîroz be” “Newrozunuz kutlu olsun!” demektir.",
+            "fa": "این واژه به معنی «نوروزتان پیروز باد!» است.",
+            "fa_hawar": "«Newroza we pîroz be» be ma’nî-ye «Nowrûzetân pîrûz bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Freude / Feststimmung",
+                "en": "joy / celebration",
+                "tr": "sevinç / şenlik",
+                "fa": "شادی",
+                "fa_hawar": "şâdî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Hoffnung",
+                "en": "hope",
+                "tr": "umut",
+                "fa": "امید",
+                "fa_hawar": "omîd"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l2-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "Newroza we pîroz be"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„Newroza we pîroz be“ bedeutet „Frohes Newroz (euch)!“.",
+            "en": "“Newroza we pîroz be” means “Happy Newroz to you!”.",
+            "tr": "“Newroza we pîroz be” “Newrozunuz kutlu olsun!” demektir.",
+            "fa": "این واژه به معنی «نوروزتان پیروز باد!» است.",
+            "fa_hawar": "«Newroza we pîroz be» be ma’nî-ye «Nowrûzetân pîrûz bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Freude / Feststimmung",
+                "en": "joy / celebration",
+                "tr": "sevinç / şenlik",
+                "fa": "شادی",
+                "fa_hawar": "şâdî"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Hoffnung",
+                "en": "hope",
+                "tr": "umut",
+                "fa": "امید",
+                "fa_hawar": "omîd"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l2-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l02_w02.mp3",
+            "ttsFallbackText": "şahî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "şahî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„şahî“ bedeutet „Freude / Feststimmung“.",
+            "en": "“şahî” means “joy / celebration”.",
+            "tr": "“şahî” “sevinç / şenlik” demektir.",
+            "fa": "این واژه به معنی «شادی» است.",
+            "fa_hawar": "«şahî» be ma’nî-ye «şâdî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "şahî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "hêvî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "aştî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l2-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l02-v1",
+            "k-u16-l02-v2",
+            "k-u16-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„Newroza we pîroz be“ bedeutet „Frohes Newroz (euch)!“.",
+            "en": "“Newroza we pîroz be” means “Happy Newroz to you!”.",
+            "tr": "“Newroza we pîroz be” “Newrozunuz kutlu olsun!” demektir.",
+            "fa": "این واژه به معنی «نوروزتان پیروز باد!» است.",
+            "fa_hawar": "«Newroza we pîroz be» be ma’nî-ye «Nowrûzetân pîrûz bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "Newroza we pîroz be"
+              },
+              "translation": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "şahî"
+              },
+              "translation": {
+                "de": "Freude / Feststimmung",
+                "en": "joy / celebration",
+                "tr": "sevinç / şenlik",
+                "fa": "شادی",
+                "fa_hawar": "şâdî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "hêvî"
+              },
+              "translation": {
+                "de": "Hoffnung",
+                "en": "hope",
+                "tr": "umut",
+                "fa": "امید",
+                "fa_hawar": "omîd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l2-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l02-v3"
+          ],
+          "promptText": {
+            "de": "Hoffnung",
+            "en": "hope",
+            "tr": "umut",
+            "fa": "امید",
+            "fa_hawar": "omîd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„hêvî“ bedeutet „Hoffnung“.",
+            "en": "“hêvî” means “hope”.",
+            "tr": "“hêvî” “umut” demektir.",
+            "fa": "این واژه به معنی «امید» است.",
+            "fa_hawar": "«hêvî» be ma’nî-ye «omîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "hêvî"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l2-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "aştî"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„aştî“ bedeutet „Frieden“.",
+            "en": "“aştî” means “peace”.",
+            "tr": "“aştî” “barış” demektir.",
+            "fa": "این واژه به معنی «آشتی» است.",
+            "fa_hawar": "«aştî» be ma’nî-ye «âştî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Glückwunsch",
+                "en": "congratulation",
+                "tr": "tebrik / kutlama",
+                "fa": "شادباش",
+                "fa_hawar": "şâdbâş"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Frieden",
+                "en": "peace",
+                "tr": "barış",
+                "fa": "آشتی",
+                "fa_hawar": "âştî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u16-l2-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l02_w05.mp3",
+            "ttsFallbackText": "pîrozbahî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "pîrozbahî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„pîrozbahî“ bedeutet „Glückwunsch“.",
+            "en": "“pîrozbahî” means “congratulation”.",
+            "tr": "“pîrozbahî” “tebrik / kutlama” demektir.",
+            "fa": "این واژه به معنی «شادباش» است.",
+            "fa_hawar": "«pîrozbahî» be ma’nî-ye «şâdbâş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "aştî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "bi hev re"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "pîrozbahî"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u16-l2-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l02-v4",
+            "k-u16-l02-v5",
+            "k-u16-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„pîrozbahî“ bedeutet „Glückwunsch“.",
+            "en": "“pîrozbahî” means “congratulation”.",
+            "tr": "“pîrozbahî” “tebrik / kutlama” demektir.",
+            "fa": "این واژه به معنی «شادباش» است.",
+            "fa_hawar": "«pîrozbahî» be ma’nî-ye «şâdbâş» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "aştî"
+              },
+              "translation": {
+                "de": "Frieden",
+                "en": "peace",
+                "tr": "barış",
+                "fa": "آشتی",
+                "fa_hawar": "âştî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "pîrozbahî"
+              },
+              "translation": {
+                "de": "Glückwunsch",
+                "en": "congratulation",
+                "tr": "tebrik / kutlama",
+                "fa": "شادباش",
+                "fa_hawar": "şâdbâş"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "bi hev re"
+              },
+              "translation": {
+                "de": "zusammen / gemeinsam",
+                "en": "together",
+                "tr": "birlikte",
+                "fa": "با هم",
+                "fa_hawar": "bâ ham"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l2-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wir wünschen euch ein frohes Fest",
+            "en": "Happy festival to you",
+            "tr": "Bayramınız kutlu olsun",
+            "fa": "جشن‌تان پیروز باد",
+            "fa_hawar": "Caşnetân pîrûz bâd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Cejna we pîroz be“ = Frohes Fest!",
+            "en": "“Cejna we pîroz be” = Happy festival!",
+            "tr": "“Cejna we pîroz be” = Bayramınız kutlu olsun!",
+            "fa": "این عبارت به معنی «جشن‌تان مبارک باد» است.",
+            "fa_hawar": "«Cejna we pîroz be» ya’nî caşnetân pîrûz bâd."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Cejna",
+              "we",
+              "pîroz",
+              "be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "duh",
+              "sar"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l02-v6"
+          ],
+          "promptText": {
+            "de": "zusammen / gemeinsam",
+            "en": "together",
+            "tr": "birlikte",
+            "fa": "با هم",
+            "fa_hawar": "bâ ham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„bi hev re“ bedeutet „zusammen / gemeinsam“.",
+            "en": "“bi hev re” means “together”.",
+            "tr": "“bi hev re” “birlikte” demektir.",
+            "fa": "این واژه به معنی «با هم» است.",
+            "fa_hawar": "«bi hev re» be ma’nî-ye «bâ ham» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "bi hev re",
+              "pev re"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u16-l3",
+      "unitId": "k-u16",
+      "order": 3,
+      "title": {
+        "de": "Kultur-Lektion: Frühlingsbeginn",
+        "en": "Culture Reading: Newroz Day",
+        "tr": "Kültür Dersi: Bahar Günü",
+        "fa": "درس فرهنگ: آغاز بهار",
+        "fa_hawar": "Dars-e farhang: Âğâz-e bahâr"
+      },
+      "subtitle": {
+        "de": "Nivîsa kurt û pirs",
+        "en": "Short reading & questions",
+        "tr": "Kısa metin ve sorular",
+        "fa": "متن کوتاه و پرسش‌ها",
+        "fa_hawar": "Matn-e kûtâh va porseş-hâ"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u16-l01-v1",
+        "k-u16-l01-v2",
+        "k-u16-l01-v3",
+        "k-u16-l02-v1",
+        "k-u16-l02-v2",
+        "k-u16-l02-v3"
+      ],
+      "reviewStatus": "unverified",
+      "readingText": {
+        "title": {
+          "de": "Am Tag des Newroz",
+          "en": "On Newroz Day",
+          "tr": "Newroz Gününde",
+          "fa": "در روز نوروز",
+          "fa_hawar": "Dar rûz-e Nowrûz"
+        },
+        "lines": [
+          {
+            "text": {
+              "hawar": "Bihar hat û hewa germ dibe."
+            },
+            "translation": {
+              "de": "Der Frühling ist da und das Wetter wird warm.",
+              "en": "Spring has arrived and the weather turns warm.",
+              "tr": "Bahar geldi ve hava ısınıyor.",
+              "fa": "بهار آمد و هوا گرم می‌شود.",
+              "fa_hawar": "Bahâr âmad va havâ garm mîşavad."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Li gelek deveran malbat bi hev re diçin seyrangehê."
+            },
+            "translation": {
+              "de": "An vielen Orten fahren Familien gemeinsam zum Ausflug.",
+              "en": "In many places families go out together into nature.",
+              "tr": "Birçok yerde aileler birlikte pikniğe gider.",
+              "fa": "در بسیاری از جاها خانواده‌ها با هم به تفرجگاه می‌روند.",
+              "fa_hawar": "Dar besyârî az câ-hâ xânevâde-hâ bâ ham be tafarrocgâh mîravand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Êvarê agir tê vêxistin û kulîlk şîn dibin."
+            },
+            "translation": {
+              "de": "Am Abend wird Feuer entzündet und Blumen sprießen.",
+              "en": "In the evening fires are lit and spring flowers bloom.",
+              "tr": "Akşam ateş yakılır ve çiçekler açar.",
+              "fa": "عصر آتش روشن می‌شود و گل‌ها می‌شکفند.",
+              "fa_hawar": "Asr âtaş rowşan mîşavad va gol-hâ mîşekofand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Hemû dibêjin: Newroza we pîroz be!"
+            },
+            "translation": {
+              "de": "Alle sagen: Frohes Newroz!",
+              "en": "Everyone says: Happy Newroz!",
+              "tr": "Herkes şöyle der: Newrozunuz kutlu olsun!",
+              "fa": "همه می‌گویند: نوروزتان پیروز باد!",
+              "fa_hawar": "Hame mîgûyand: Nowrûzetân pîrûz bâd!"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "k-u16-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "de": "Wie wird das Wetter im Text zu Newroz?",
+            "en": "What is the weather like in the reading?",
+            "tr": "Metinde hava nasıldır?",
+            "fa": "در متن هوا چگونه می‌شود؟",
+            "fa_hawar": "Dar matn havâ çegûne mîşavad?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Im Text steht: „Bihar hat û hewa germ dibe“.",
+            "en": "The text states: “Spring has arrived and the weather turns warm.”",
+            "tr": "Metinde baharın gelip havanın ısındığı belirtilir.",
+            "fa": "در متن آمده است که بهار آمد و هوا گرم می‌شود.",
+            "fa_hawar": "Dar matn âmade ke bahâr âmad va havâ garm mîşavad."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Es wird warm (germ dibe)",
+                "en": "It turns warm",
+                "tr": "Isınır",
+                "fa": "گرم می‌شود",
+                "fa_hawar": "Garm mîşavad"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Es schneit stark",
+                "en": "It snows heavily",
+                "tr": "Çok kar yağar",
+                "fa": "برف می‌بارد",
+                "fa_hawar": "Barf mîbârad"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l3-e2",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "de": "Was wünscht man sich im Text gegenseitig?",
+            "en": "What greeting do people share in the text?",
+            "tr": "Metinde insanlar birbirine ne diler?",
+            "fa": "مردم در متن چه تبریکی می‌گویند؟",
+            "fa_hawar": "Mardom dar matn çe tabrîkî mîgûyand?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Alle sagen: „Newroza we pîroz be!“",
+            "en": "Everyone says “Happy Newroz!”",
+            "tr": "Herkes “Newrozunuz kutlu olsun!” der.",
+            "fa": "همه می‌گویند «نوروزتان پیروز باد!».",
+            "fa_hawar": "Hame mîgûyand «Nowrûzetân pîrûz bâd!»."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Gute Nacht",
+                "en": "Good night",
+                "tr": "İyi geceler",
+                "fa": "شب بخیر",
+                "fa_hawar": "Şab bexeyr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Frohes Newroz!",
+                "en": "Happy Newroz!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u16-l3-e3",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "de": "Der Frühling ist da",
+            "en": "Spring has arrived",
+            "tr": "Bahar geldi",
+            "fa": "بهار آمد",
+            "fa_hawar": "Bahâr âmad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Bihar hat“ = Der Frühling ist gekommen.",
+            "en": "“Bihar hat” = Spring has arrived.",
+            "tr": "“Bihar hat” = Bahar geldi.",
+            "fa": "این جمله به معنی «بهار آمد» است.",
+            "fa_hawar": "«Bihar hat» ya’nî bahâr âmad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Bihar",
+              "hat"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "zivistan",
+              "agir"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l3-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l01-v1",
+            "k-u16-l01-v2",
+            "k-u16-l02-v1"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "agir"
+              },
+              "translation": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "Newroz"
+              },
+              "translation": {
+                "de": "Newroz (Frühlingsfest)",
+                "en": "Newroz (Spring festival)",
+                "tr": "Newroz (Bahar bayramı)",
+                "fa": "نوروز",
+                "fa_hawar": "Nowrûz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "Newroza we pîroz be"
+              },
+              "translation": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l3-e5",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l02_w02.mp3",
+            "ttsFallbackText": "şahî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "şahî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„şahî“ bedeutet „Freude / Feststimmung“.",
+            "en": "“şahî” means “joy / celebration”.",
+            "tr": "“şahî” “sevinç / şenlik” demektir.",
+            "fa": "این واژه به معنی «شادی» است.",
+            "fa_hawar": "«şahî» be ma’nî-ye «şâdî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "şahî"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "cejn"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "hêvî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l3-e6",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l01-v2"
+          ],
+          "promptText": {
+            "de": "Newroz (Frühlingsfest)",
+            "en": "Newroz (Spring festival)",
+            "tr": "Newroz (Bahar bayramı)",
+            "fa": "نوروز",
+            "fa_hawar": "Nowrûz"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„Newroz“ bedeutet „Newroz (Frühlingsfest)“.",
+            "en": "“Newroz” means “Newroz (Spring festival)”.",
+            "tr": "“Newroz” “Newroz (Bahar bayramı)” demektir.",
+            "fa": "این واژه به معنی «نوروز» است.",
+            "fa_hawar": "«Newroz» be ma’nî-ye «Nowrûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "Newroz"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l3-e7",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "de": "Familien sind gemeinsam zusammen",
+            "en": "Families are together",
+            "tr": "Aileler birlikte",
+            "fa": "خانواده‌ها با هم هستند",
+            "fa_hawar": "Xânevâde-hâ bâ ham hastand"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Malbat bi hev re ne“ = Die Familien sind zusammen.",
+            "en": "“Malbat bi hev re ne” = Families are together.",
+            "tr": "“Malbat bi hev re ne” = Aileler birlikte.",
+            "fa": "یعنی خانواده‌ها با هم هستند.",
+            "fa_hawar": "«Malbat bi hev re ne» ya’nî xânevâde-hâ bâ ham hastand."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Malbat",
+              "bi hev re",
+              "ne"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "berf",
+              "dûr"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l3-e8",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l01-v3"
+          ],
+          "promptText": {
+            "hawar": "cejn"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„cejn“ bedeutet „Fest / Feiertag“.",
+            "en": "“cejn” means “festival / celebration”.",
+            "tr": "“cejn” “bayram” demektir.",
+            "fa": "این واژه به معنی «جشن» است.",
+            "fa_hawar": "«cejn» be ma’nî-ye «caşn» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Hoffnung",
+                "en": "hope",
+                "tr": "umut",
+                "fa": "امید",
+                "fa_hawar": "omîd"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Fest / Feiertag",
+                "en": "festival / celebration",
+                "tr": "bayram",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u16-l3-e9",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l01-v3",
+            "k-u16-l02-v2",
+            "k-u16-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„hêvî“ bedeutet „Hoffnung“.",
+            "en": "“hêvî” means “hope”.",
+            "tr": "“hêvî” “umut” demektir.",
+            "fa": "این واژه به معنی «امید» است.",
+            "fa_hawar": "«hêvî» be ma’nî-ye «omîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "cejn"
+              },
+              "translation": {
+                "de": "Fest / Feiertag",
+                "en": "festival / celebration",
+                "tr": "bayram",
+                "fa": "جشن",
+                "fa_hawar": "caşn"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "şahî"
+              },
+              "translation": {
+                "de": "Freude / Feststimmung",
+                "en": "joy / celebration",
+                "tr": "sevinç / şenlik",
+                "fa": "شادی",
+                "fa_hawar": "şâdî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "hêvî"
+              },
+              "translation": {
+                "de": "Hoffnung",
+                "en": "hope",
+                "tr": "umut",
+                "fa": "امید",
+                "fa_hawar": "omîd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l02-v3"
+          ],
+          "promptText": {
+            "de": "Hoffnung",
+            "en": "hope",
+            "tr": "umut",
+            "fa": "امید",
+            "fa_hawar": "omîd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„hêvî“ bedeutet „Hoffnung“.",
+            "en": "“hêvî” means “hope”.",
+            "tr": "“hêvî” “umut” demektir.",
+            "fa": "این واژه به معنی «امید» است.",
+            "fa_hawar": "«hêvî» be ma’nî-ye «omîd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "hêvî"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u16-l4",
+      "unitId": "k-u16",
+      "order": 4,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Kultur- & Wortschatzwiederholung",
+        "en": "Mixed culture & vocabulary review",
+        "tr": "Karma kültür ve kelime tekrarı",
+        "fa": "مرور ترکیبی فرهنگ و واژگان",
+        "fa_hawar": "Morûr-e tarkîbî-ye farhang va vâjegân"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u16-l01-v1",
+        "k-u16-l01-v4",
+        "k-u16-l01-v6",
+        "k-u16-l02-v1",
+        "k-u16-l02-v4",
+        "k-u16-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u16-l4-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "agir"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Blume / Blüte",
+                "en": "flower / blossom",
+                "tr": "çiçek",
+                "fa": "گل",
+                "fa_hawar": "gol"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Licht / Lampe",
+                "en": "light / lamp",
+                "tr": "ışık / lamba",
+                "fa": "چراغ",
+                "fa_hawar": "çerâğ"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l4-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u16-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "agir"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "fire",
+              "label": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Blume / Blüte",
+                "en": "flower / blossom",
+                "tr": "çiçek",
+                "fa": "گل",
+                "fa_hawar": "gol"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Licht / Lampe",
+                "en": "light / lamp",
+                "tr": "ışık / lamba",
+                "fa": "چراغ",
+                "fa_hawar": "çerâğ"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l4-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l01-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l01_w04.mp3",
+            "ttsFallbackText": "kulîlk",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "kulîlk"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„kulîlk“ bedeutet „Blume / Blüte“.",
+            "en": "“kulîlk” means “flower / blossom”.",
+            "tr": "“kulîlk” “çiçek” demektir.",
+            "fa": "این واژه به معنی «گل» است.",
+            "fa_hawar": "«kulîlk» be ma’nî-ye «gol» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "kulîlk"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "çira"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "Newroza we pîroz be"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u16-l4-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l01-v1",
+            "k-u16-l01-v4",
+            "k-u16-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„agir“ bedeutet „Feuer“.",
+            "en": "“agir” means “fire”.",
+            "tr": "“agir” “ateş” demektir.",
+            "fa": "این واژه به معنی «آتش» است.",
+            "fa_hawar": "«agir» be ma’nî-ye «âtaş» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "agir"
+              },
+              "translation": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "kulîlk"
+              },
+              "translation": {
+                "de": "Blume / Blüte",
+                "en": "flower / blossom",
+                "tr": "çiçek",
+                "fa": "گل",
+                "fa_hawar": "gol"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "çira"
+              },
+              "translation": {
+                "de": "Licht / Lampe",
+                "en": "light / lamp",
+                "tr": "ışık / lamba",
+                "fa": "چراغ",
+                "fa_hawar": "çerâğ"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l4-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l01-v6"
+          ],
+          "promptText": {
+            "de": "Licht / Lampe",
+            "en": "light / lamp",
+            "tr": "ışık / lamba",
+            "fa": "چراغ",
+            "fa_hawar": "çerâğ"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„çira“ bedeutet „Licht / Lampe“.",
+            "en": "“çira” means “light / lamp”.",
+            "tr": "“çira” “ışık / lamba” demektir.",
+            "fa": "این واژه به معنی «چراغ» است.",
+            "fa_hawar": "«çira» be ma’nî-ye «çerâğ» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "çira"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l4-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "Newroza we pîroz be"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„Newroza we pîroz be“ bedeutet „Frohes Newroz (euch)!“.",
+            "en": "“Newroza we pîroz be” means “Happy Newroz to you!”.",
+            "tr": "“Newroza we pîroz be” “Newrozunuz kutlu olsun!” demektir.",
+            "fa": "این واژه به معنی «نوروزتان پیروز باد!» است.",
+            "fa_hawar": "«Newroza we pîroz be» be ma’nî-ye «Nowrûzetân pîrûz bâd!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Frieden",
+                "en": "peace",
+                "tr": "barış",
+                "fa": "آشتی",
+                "fa_hawar": "âştî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Feuer",
+                "en": "fire",
+                "tr": "ateş",
+                "fa": "آتش",
+                "fa_hawar": "âtaş"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u16-l4-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u16-l02-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u16_l02_w04.mp3",
+            "ttsFallbackText": "aştî",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "aştî"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„aştî“ bedeutet „Frieden“.",
+            "en": "“aştî” means “peace”.",
+            "tr": "“aştî” “barış” demektir.",
+            "fa": "این واژه به معنی «آشتی» است.",
+            "fa_hawar": "«aştî» be ma’nî-ye «âştî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "Newroza we pîroz be"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "bi hev re"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "aştî"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u16-l4-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u16-l02-v1",
+            "k-u16-l02-v4",
+            "k-u16-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„aştî“ bedeutet „Frieden“.",
+            "en": "“aştî” means “peace”.",
+            "tr": "“aştî” “barış” demektir.",
+            "fa": "این واژه به معنی «آشتی» است.",
+            "fa_hawar": "«aştî» be ma’nî-ye «âştî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "Newroza we pîroz be"
+              },
+              "translation": {
+                "de": "Frohes Newroz (euch)!",
+                "en": "Happy Newroz to you!",
+                "tr": "Newrozunuz kutlu olsun!",
+                "fa": "نوروزتان پیروز باد!",
+                "fa_hawar": "Nowrûzetân pîrûz bâd!"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "aştî"
+              },
+              "translation": {
+                "de": "Frieden",
+                "en": "peace",
+                "tr": "barış",
+                "fa": "آشتی",
+                "fa_hawar": "âştî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "bi hev re"
+              },
+              "translation": {
+                "de": "zusammen / gemeinsam",
+                "en": "together",
+                "tr": "birlikte",
+                "fa": "با هم",
+                "fa_hawar": "bâ ham"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u16-l4-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u16-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wir wünschen euch ein frohes Fest",
+            "en": "Happy festival to you",
+            "tr": "Bayramınız kutlu olsun",
+            "fa": "جشن‌تان پیروز باد",
+            "fa_hawar": "Caşnetân pîrûz bâd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Cejna we pîroz be“ = Frohes Fest!",
+            "en": "“Cejna we pîroz be” = Happy festival!",
+            "tr": "“Cejna we pîroz be” = Bayramınız kutlu olsun!",
+            "fa": "این عبارت به معنی «جشن‌تان مبارک باد» است.",
+            "fa_hawar": "«Cejna we pîroz be» ya’nî caşnetân pîrûz bâd."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Cejna",
+              "we",
+              "pîroz",
+              "be"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "duh",
+              "sar"
+            ]
+          }
+        },
+        {
+          "id": "k-u16-l4-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u16-l02-v6"
+          ],
+          "promptText": {
+            "de": "zusammen / gemeinsam",
+            "en": "together",
+            "tr": "birlikte",
+            "fa": "با هم",
+            "fa_hawar": "bâ ham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„bi hev re“ bedeutet „zusammen / gemeinsam“.",
+            "en": "“bi hev re” means “together”.",
+            "tr": "“bi hev re” “birlikte” demektir.",
+            "fa": "این واژه به معنی «با هم» است.",
+            "fa_hawar": "«bi hev re» be ma’nî-ye «bâ ham» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "bi hev re",
+              "pev re"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

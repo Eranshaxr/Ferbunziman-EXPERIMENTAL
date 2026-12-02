@@ -1,0 +1,1671 @@
+{
+  "id": "k-u7",
+  "courseId": "kurmanci-a1",
+  "order": 7,
+  "title": {
+    "de": "Uhrzeit & Tagesablauf",
+    "en": "Time & Daily Routine",
+    "tr": "Saat ve Günlük Rutin",
+    "fa": "ساعت و برنامه روزانه",
+    "fa_hawar": "Sâ’at va barnâme-ye rûzâne"
+  },
+  "description": {
+    "de": "Nach der Uhrzeit fragen und alltägliche Handlungen im Präsens (di-) bilden.",
+    "en": "Ask the time and express everyday actions in present tense (di-).",
+    "tr": "Saati sorma ve şimdiki zamanda (di-) günlük fiiller.",
+    "fa": "پرسیدن ساعت و بیان کارهای روزانه در زمان حال به کرمانجی.",
+    "fa_hawar": "Porsîdan-e sâ’at va bayân-e kâr-hâ-ye rûzâne dar zamân-e hâl be Kormancî."
+  },
+  "icon": "clock",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Gegenwart mit „di-“",
+      "en": "Grammar: Present Tense “di-”",
+      "tr": "Dilbilgisi: Şimdiki Zaman “di-”",
+      "fa": "نکته دستوری: زمان حال با پیشوند «دی-»",
+      "fa_hawar": "Nokte-ye dastûrî: Zamân-e hâl bâ «di-»"
+    },
+    "summary": {
+      "de": "Im Kurmanci trägt das Verb im Präsens das Präfix „di-“: „Ez diçim“ (ich gehe), „Ez dixebitim“ (ich arbeite).",
+      "en": "Kurmanji present verbs take the prefix “di-”: “Ez diçim” (I go), “Ez dixebitim” (I work).",
+      "tr": "Kurmanci’de şimdiki zaman “di-” önekiyle yapılır: “Ez diçim” (gidiyorum).",
+      "fa": "در کرمانجی فعل زمان حال با پیشوند «دی-» ساخته می‌شود.",
+      "fa_hawar": "Dar Kormancî fe’l-e zamân-e hâl bâ pîşvand-e «di-» sâxte mîşavad: «Ez diçim»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "k-u7-l1",
+      "unitId": "k-u7",
+      "order": 1,
+      "title": {
+        "de": "Uhrzeit & Tageszeiten",
+        "en": "Clock & Parts of the Day",
+        "tr": "Saat ve Günün Bölümleri",
+        "fa": "ساعت و بخش‌های روز",
+        "fa_hawar": "Sâ’at va baxş-hâ-ye rûz"
+      },
+      "subtitle": {
+        "de": "saet, deqîqe, niha, nîvro, êvar",
+        "en": "saet, deqîqe, niha, nîvro, êvar",
+        "tr": "saet, deqîqe, niha, nîvro, êvar",
+        "fa": "ساعت، دقیقه، اکنون، ظهر، عصر",
+        "fa_hawar": "saet, deqîqe, niha, nîvro, êvar"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u07-l01-v1",
+        "k-u07-l01-v2",
+        "k-u07-l01-v3",
+        "k-u07-l01-v4",
+        "k-u07-l01-v5",
+        "k-u07-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u7-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u07-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "saet"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„saet“ bedeutet „Stunde / Uhr“.",
+            "en": "“saet” means “hour / o’clock”.",
+            "tr": "“saet” “saat” demektir.",
+            "fa": "این واژه به معنی «ساعت» است.",
+            "fa_hawar": "«saet» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Minute",
+                "en": "minute",
+                "tr": "dakika",
+                "fa": "دقیقه",
+                "fa_hawar": "daqîqe"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u7-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u07-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u07_l01_w02.mp3",
+            "ttsFallbackText": "deqîqe",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "deqîqe"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„deqîqe“ bedeutet „Minute“.",
+            "en": "“deqîqe” means “minute”.",
+            "tr": "“deqîqe” “dakika” demektir.",
+            "fa": "این واژه به معنی «دقیقه» است.",
+            "fa_hawar": "«deqîqe» be ma’nî-ye «daqîqe» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "deqîqe"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "niha"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "nîvro"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u7-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u07-l01-v1",
+            "k-u07-l01-v2",
+            "k-u07-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„saet“ bedeutet „Stunde / Uhr“.",
+            "en": "“saet” means “hour / o’clock”.",
+            "tr": "“saet” “saat” demektir.",
+            "fa": "این واژه به معنی «ساعت» است.",
+            "fa_hawar": "«saet» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "saet"
+              },
+              "translation": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "deqîqe"
+              },
+              "translation": {
+                "de": "Minute",
+                "en": "minute",
+                "tr": "dakika",
+                "fa": "دقیقه",
+                "fa_hawar": "daqîqe"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "niha"
+              },
+              "translation": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u7-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l01-v3"
+          ],
+          "promptText": {
+            "de": "jetzt",
+            "en": "now",
+            "tr": "şimdi",
+            "fa": "اکنون",
+            "fa_hawar": "aknûn"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„niha“ bedeutet „jetzt“.",
+            "en": "“niha” means “now”.",
+            "tr": "“niha” “şimdi” demektir.",
+            "fa": "این واژه به معنی «اکنون» است.",
+            "fa_hawar": "«niha» be ma’nî-ye «aknûn» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "niha"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u07-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "nîvro"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„nîvro“ bedeutet „Mittag“.",
+            "en": "“nîvro” means “noon”.",
+            "tr": "“nîvro” “öğle” demektir.",
+            "fa": "این واژه به معنی «ظهر» است.",
+            "fa_hawar": "«nîvro» be ma’nî-ye «zohr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Abend",
+                "en": "evening",
+                "tr": "akşam",
+                "fa": "عصر",
+                "fa_hawar": "asr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Mittag",
+                "en": "noon",
+                "tr": "öğle",
+                "fa": "ظهر",
+                "fa_hawar": "zohr"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u7-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u07-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u07_l01_w05.mp3",
+            "ttsFallbackText": "êvar",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "êvar"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„êvar“ bedeutet „Abend“.",
+            "en": "“êvar” means “evening”.",
+            "tr": "“êvar” “akşam” demektir.",
+            "fa": "این واژه به معنی «عصر» است.",
+            "fa_hawar": "«êvar» be ma’nî-ye «asr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "nîvro"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "zû"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "êvar"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u7-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u07-l01-v4",
+            "k-u07-l01-v5",
+            "k-u07-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„êvar“ bedeutet „Abend“.",
+            "en": "“êvar” means “evening”.",
+            "tr": "“êvar” “akşam” demektir.",
+            "fa": "این واژه به معنی «عصر» است.",
+            "fa_hawar": "«êvar» be ma’nî-ye «asr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "nîvro"
+              },
+              "translation": {
+                "de": "Mittag",
+                "en": "noon",
+                "tr": "öğle",
+                "fa": "ظهر",
+                "fa_hawar": "zohr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "êvar"
+              },
+              "translation": {
+                "de": "Abend",
+                "en": "evening",
+                "tr": "akşam",
+                "fa": "عصر",
+                "fa_hawar": "asr"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "zû"
+              },
+              "translation": {
+                "de": "früh",
+                "en": "early",
+                "tr": "erken",
+                "fa": "زود",
+                "fa_hawar": "zûd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u7-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u07-l01-v1"
+          ],
+          "promptText": {
+            "de": "Wie spät ist es jetzt?",
+            "en": "What time is it now?",
+            "tr": "Şimdi saat kaç?",
+            "fa": "الان ساعت چند است؟",
+            "fa_hawar": "Al’ân sâ’at çand ast?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Niha saet çend e?“ = Wie spät ist es jetzt?",
+            "en": "“Niha saet çend e?” = What time is it now?",
+            "tr": "“Niha saet çend e?” = Şimdi saat kaç?",
+            "fa": "این پرسش یعنی «الان ساعت چند است؟».",
+            "fa_hawar": "«Niha saet çend e?» ya’nî al’ân sâ’at çand ast?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Niha",
+              "saet",
+              "çend",
+              "e"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "sibê",
+              "deqîqe"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l01-v6"
+          ],
+          "promptText": {
+            "de": "früh",
+            "en": "early",
+            "tr": "erken",
+            "fa": "زود",
+            "fa_hawar": "zûd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„zû“ bedeutet „früh“.",
+            "en": "“zû” means “early”.",
+            "tr": "“zû” “erken” demektir.",
+            "fa": "این واژه به معنی «زود» است.",
+            "fa_hawar": "«zû» be ma’nî-ye «zûd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "zû"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l01-v2"
+          ],
+          "promptText": {
+            "de": "Minute",
+            "en": "minute",
+            "tr": "dakika",
+            "fa": "دقیقه",
+            "fa_hawar": "daqîqe"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„deqîqe“ bedeutet „Minute“.",
+            "en": "“deqîqe” means “minute”.",
+            "tr": "“deqîqe” “dakika” demektir.",
+            "fa": "این واژه به معنی «دقیقه» است.",
+            "fa_hawar": "«deqîqe» be ma’nî-ye «daqîqe» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "deqîqe"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u7-l2",
+      "unitId": "k-u7",
+      "order": 2,
+      "title": {
+        "de": "Alltag & Verben",
+        "en": "Daily Actions",
+        "tr": "Günlük Fiiller",
+        "fa": "کارهای روزانه",
+        "fa_hawar": "Kâr-hâ-ye rûzâne"
+      },
+      "subtitle": {
+        "de": "dixebitim, fêr dibim, diçim, têm",
+        "en": "dixebitim, fêr dibim, diçim, têm",
+        "tr": "dixebitim, fêr dibim, diçim, têm",
+        "fa": "کار می‌کنم، یاد می‌گیرم، می‌روم",
+        "fa_hawar": "dixebitim, fêr dibim, diçim, têm"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u07-l02-v1",
+        "k-u07-l02-v2",
+        "k-u07-l02-v3",
+        "k-u07-l02-v4",
+        "k-u07-l02-v5",
+        "k-u07-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u7-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u07-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "ez dixebitim"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ez dixebitim“ bedeutet „ich arbeite“.",
+            "en": "“ez dixebitim” means “I work”.",
+            "tr": "“ez dixebitim” “çalışıyorum” demektir.",
+            "fa": "این واژه به معنی «کار می‌کنم» است.",
+            "fa_hawar": "«ez dixebitim» be ma’nî-ye «kâr mîkonam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "ich lerne",
+                "en": "I learn",
+                "tr": "öğreniyorum",
+                "fa": "یاد می‌گیرم",
+                "fa_hawar": "yâd mîgîram"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u7-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u07-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u07_l02_w02.mp3",
+            "ttsFallbackText": "ez fêr dibim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "ez fêr dibim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ez fêr dibim“ bedeutet „ich lerne“.",
+            "en": "“ez fêr dibim” means “I learn”.",
+            "tr": "“ez fêr dibim” “öğreniyorum” demektir.",
+            "fa": "این واژه به معنی «یاد می‌گیرم» است.",
+            "fa_hawar": "«ez fêr dibim» be ma’nî-ye «yâd mîgîram» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "ez fêr dibim"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "ez diçim"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "ez têm"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u7-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u07-l02-v1",
+            "k-u07-l02-v2",
+            "k-u07-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ez dixebitim“ bedeutet „ich arbeite“.",
+            "en": "“ez dixebitim” means “I work”.",
+            "tr": "“ez dixebitim” “çalışıyorum” demektir.",
+            "fa": "این واژه به معنی «کار می‌کنم» است.",
+            "fa_hawar": "«ez dixebitim» be ma’nî-ye «kâr mîkonam» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "ez dixebitim"
+              },
+              "translation": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "ez fêr dibim"
+              },
+              "translation": {
+                "de": "ich lerne",
+                "en": "I learn",
+                "tr": "öğreniyorum",
+                "fa": "یاد می‌گیرم",
+                "fa_hawar": "yâd mîgîram"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "ez diçim"
+              },
+              "translation": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u7-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l02-v3"
+          ],
+          "promptText": {
+            "de": "ich gehe",
+            "en": "I go",
+            "tr": "gidiyorum",
+            "fa": "می‌روم",
+            "fa_hawar": "mîravam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ez diçim“ bedeutet „ich gehe“.",
+            "en": "“ez diçim” means “I go”.",
+            "tr": "“ez diçim” “gidiyorum” demektir.",
+            "fa": "این واژه به معنی «می‌روم» است.",
+            "fa_hawar": "«ez diçim» be ma’nî-ye «mîravam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "ez diçim"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u07-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "ez têm"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ez têm“ bedeutet „ich komme“.",
+            "en": "“ez têm” means “I come”.",
+            "tr": "“ez têm” “geliyorum” demektir.",
+            "fa": "این واژه به معنی «می‌آیم» است.",
+            "fa_hawar": "«ez têm» be ma’nî-ye «mîâyam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich schlafe",
+                "en": "I sleep",
+                "tr": "uyuyorum",
+                "fa": "می‌خوابم",
+                "fa_hawar": "mîxâbam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "ich komme",
+                "en": "I come",
+                "tr": "geliyorum",
+                "fa": "می‌آیم",
+                "fa_hawar": "mîâyam"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u7-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u07-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u07_l02_w05.mp3",
+            "ttsFallbackText": "ez radizim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "ez radizim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ez radizim“ bedeutet „ich schlafe“.",
+            "en": "“ez radizim” means “I sleep”.",
+            "tr": "“ez radizim” “uyuyorum” demektir.",
+            "fa": "این واژه به معنی «می‌خوابم» است.",
+            "fa_hawar": "«ez radizim» be ma’nî-ye «mîxâbam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "ez têm"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "ez radibim"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "ez radizim"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u7-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u07-l02-v4",
+            "k-u07-l02-v5",
+            "k-u07-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ez radizim“ bedeutet „ich schlafe“.",
+            "en": "“ez radizim” means “I sleep”.",
+            "tr": "“ez radizim” “uyuyorum” demektir.",
+            "fa": "این واژه به معنی «می‌خوابم» است.",
+            "fa_hawar": "«ez radizim» be ma’nî-ye «mîxâbam» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "ez têm"
+              },
+              "translation": {
+                "de": "ich komme",
+                "en": "I come",
+                "tr": "geliyorum",
+                "fa": "می‌آیم",
+                "fa_hawar": "mîâyam"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "ez radizim"
+              },
+              "translation": {
+                "de": "ich schlafe",
+                "en": "I sleep",
+                "tr": "uyuyorum",
+                "fa": "می‌خوابم",
+                "fa_hawar": "mîxâbam"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "ez radibim"
+              },
+              "translation": {
+                "de": "ich stehe auf",
+                "en": "I wake up",
+                "tr": "kalkıyorum",
+                "fa": "بیدار می‌شوم",
+                "fa_hawar": "bîdâr mîşavam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u7-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u07-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich lerne jetzt Kurmanci",
+            "en": "I am learning Kurmanji now",
+            "tr": "Şimdi Kurmanci öğreniyorum",
+            "fa": "اکنون کرمانجی یاد می‌گیرم",
+            "fa_hawar": "Aknûn Kormancî yâd mîgîram"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Niha ez Kurmancî fêr dibim“ = Ich lerne jetzt Kurmanci.",
+            "en": "“Niha ez Kurmancî fêr dibim” = I am learning Kurmanji now.",
+            "tr": "“Niha ez Kurmancî fêr dibim” = Şimdi Kurmanci öğreniyorum.",
+            "fa": "این جمله یعنی «الان کرمانجی یاد می‌گیرم».",
+            "fa_hawar": "«Niha ez Kurmancî fêr dibim» ya’nî al’ân Kormancî yâd mîgîram."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Niha",
+              "ez",
+              "Kurmancî",
+              "fêr dibim"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "duh",
+              "diçim"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l02-v6"
+          ],
+          "promptText": {
+            "de": "ich stehe auf",
+            "en": "I wake up",
+            "tr": "kalkıyorum",
+            "fa": "بیدار می‌شوم",
+            "fa_hawar": "bîdâr mîşavam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ez radibim“ bedeutet „ich stehe auf“.",
+            "en": "“ez radibim” means “I wake up”.",
+            "tr": "“ez radibim” “kalkıyorum” demektir.",
+            "fa": "این واژه به معنی «بیدار می‌شوم» است.",
+            "fa_hawar": "«ez radibim» be ma’nî-ye «bîdâr mîşavam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "ez radibim"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l02-v2"
+          ],
+          "promptText": {
+            "de": "ich lerne",
+            "en": "I learn",
+            "tr": "öğreniyorum",
+            "fa": "یاد می‌گیرم",
+            "fa_hawar": "yâd mîgîram"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ez fêr dibim“ bedeutet „ich lerne“.",
+            "en": "“ez fêr dibim” means “I learn”.",
+            "tr": "“ez fêr dibim” “öğreniyorum” demektir.",
+            "fa": "این واژه به معنی «یاد می‌گیرم» است.",
+            "fa_hawar": "«ez fêr dibim» be ma’nî-ye «yâd mîgîram» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "ez fêr dibim"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u7-l3",
+      "unitId": "k-u7",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u07-l01-v1",
+        "k-u07-l01-v3",
+        "k-u07-l01-v6",
+        "k-u07-l02-v1",
+        "k-u07-l02-v3",
+        "k-u07-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u7-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u07-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "saet"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„saet“ bedeutet „Stunde / Uhr“.",
+            "en": "“saet” means “hour / o’clock”.",
+            "tr": "“saet” “saat” demektir.",
+            "fa": "این واژه به معنی «ساعت» است.",
+            "fa_hawar": "«saet» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "früh",
+                "en": "early",
+                "tr": "erken",
+                "fa": "زود",
+                "fa_hawar": "zûd"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u7-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u07-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u07_l01_w03.mp3",
+            "ttsFallbackText": "niha",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "niha"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„niha“ bedeutet „jetzt“.",
+            "en": "“niha” means “now”.",
+            "tr": "“niha” “şimdi” demektir.",
+            "fa": "این واژه به معنی «اکنون» است.",
+            "fa_hawar": "«niha» be ma’nî-ye «aknûn» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "niha"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "zû"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "ez dixebitim"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u7-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u07-l01-v1",
+            "k-u07-l01-v3",
+            "k-u07-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„saet“ bedeutet „Stunde / Uhr“.",
+            "en": "“saet” means “hour / o’clock”.",
+            "tr": "“saet” “saat” demektir.",
+            "fa": "این واژه به معنی «ساعت» است.",
+            "fa_hawar": "«saet» be ma’nî-ye «sâ’at» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "saet"
+              },
+              "translation": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "niha"
+              },
+              "translation": {
+                "de": "jetzt",
+                "en": "now",
+                "tr": "şimdi",
+                "fa": "اکنون",
+                "fa_hawar": "aknûn"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "zû"
+              },
+              "translation": {
+                "de": "früh",
+                "en": "early",
+                "tr": "erken",
+                "fa": "زود",
+                "fa_hawar": "zûd"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u7-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l01-v6"
+          ],
+          "promptText": {
+            "de": "früh",
+            "en": "early",
+            "tr": "erken",
+            "fa": "زود",
+            "fa_hawar": "zûd"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„zû“ bedeutet „früh“.",
+            "en": "“zû” means “early”.",
+            "tr": "“zû” “erken” demektir.",
+            "fa": "این واژه به معنی «زود» است.",
+            "fa_hawar": "«zû» be ma’nî-ye «zûd» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "zû"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u07-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "ez dixebitim"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ez dixebitim“ bedeutet „ich arbeite“.",
+            "en": "“ez dixebitim” means “I work”.",
+            "tr": "“ez dixebitim” “çalışıyorum” demektir.",
+            "fa": "این واژه به معنی «کار می‌کنم» است.",
+            "fa_hawar": "«ez dixebitim» be ma’nî-ye «kâr mîkonam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Stunde / Uhr",
+                "en": "hour / o’clock",
+                "tr": "saat",
+                "fa": "ساعت",
+                "fa_hawar": "sâ’at"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u7-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u07-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u07_l02_w03.mp3",
+            "ttsFallbackText": "ez diçim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "ez diçim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„ez diçim“ bedeutet „ich gehe“.",
+            "en": "“ez diçim” means “I go”.",
+            "tr": "“ez diçim” “gidiyorum” demektir.",
+            "fa": "این واژه به معنی «می‌روم» است.",
+            "fa_hawar": "«ez diçim» be ma’nî-ye «mîravam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "ez dixebitim"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "ez radizim"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "ez diçim"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u7-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u07-l02-v1",
+            "k-u07-l02-v3",
+            "k-u07-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ez diçim“ bedeutet „ich gehe“.",
+            "en": "“ez diçim” means “I go”.",
+            "tr": "“ez diçim” “gidiyorum” demektir.",
+            "fa": "این واژه به معنی «می‌روم» است.",
+            "fa_hawar": "«ez diçim» be ma’nî-ye «mîravam» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "ez dixebitim"
+              },
+              "translation": {
+                "de": "ich arbeite",
+                "en": "I work",
+                "tr": "çalışıyorum",
+                "fa": "کار می‌کنم",
+                "fa_hawar": "kâr mîkonam"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "ez diçim"
+              },
+              "translation": {
+                "de": "ich gehe",
+                "en": "I go",
+                "tr": "gidiyorum",
+                "fa": "می‌روم",
+                "fa_hawar": "mîravam"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "ez radizim"
+              },
+              "translation": {
+                "de": "ich schlafe",
+                "en": "I sleep",
+                "tr": "uyuyorum",
+                "fa": "می‌خوابم",
+                "fa_hawar": "mîxâbam"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u7-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u07-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich lerne jetzt Kurmanci",
+            "en": "I am learning Kurmanji now",
+            "tr": "Şimdi Kurmanci öğreniyorum",
+            "fa": "اکنون کرمانجی یاد می‌گیرم",
+            "fa_hawar": "Aknûn Kormancî yâd mîgîram"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Niha ez Kurmancî fêr dibim“ = Ich lerne jetzt Kurmanci.",
+            "en": "“Niha ez Kurmancî fêr dibim” = I am learning Kurmanji now.",
+            "tr": "“Niha ez Kurmancî fêr dibim” = Şimdi Kurmanci öğreniyorum.",
+            "fa": "این جمله یعنی «الان کرمانجی یاد می‌گیرم».",
+            "fa_hawar": "«Niha ez Kurmancî fêr dibim» ya’nî al’ân Kormancî yâd mîgîram."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Niha",
+              "ez",
+              "Kurmancî",
+              "fêr dibim"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "duh",
+              "diçim"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l02-v5"
+          ],
+          "promptText": {
+            "de": "ich schlafe",
+            "en": "I sleep",
+            "tr": "uyuyorum",
+            "fa": "می‌خوابم",
+            "fa_hawar": "mîxâbam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ez radizim“ bedeutet „ich schlafe“.",
+            "en": "“ez radizim” means “I sleep”.",
+            "tr": "“ez radizim” “uyuyorum” demektir.",
+            "fa": "این واژه به معنی «می‌خوابم» است.",
+            "fa_hawar": "«ez radizim» be ma’nî-ye «mîxâbam» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "ez radizim"
+            ]
+          }
+        },
+        {
+          "id": "k-u7-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u07-l01-v3"
+          ],
+          "promptText": {
+            "de": "jetzt",
+            "en": "now",
+            "tr": "şimdi",
+            "fa": "اکنون",
+            "fa_hawar": "aknûn"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„niha“ bedeutet „jetzt“.",
+            "en": "“niha” means “now”.",
+            "tr": "“niha” “şimdi” demektir.",
+            "fa": "این واژه به معنی «اکنون» است.",
+            "fa_hawar": "«niha» be ma’nî-ye «aknûn» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "niha"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1670 @@
+{
+  "id": "k-u15",
+  "courseId": "kurmanci-a1",
+  "order": 15,
+  "title": {
+    "de": "Beruf, Schule & Hobbys",
+    "en": "Jobs, School & Hobbies",
+    "tr": "Meslek, Okul ve Hobiler",
+    "fa": "شغل، آموزش و سرگرمی",
+    "fa_hawar": "Şoğl, âmûzeş va sargarmî"
+  },
+  "description": {
+    "de": "Über Schule, Berufe, Lesen/Schreiben und Hobbys sprechen – plus große A1→A2-Wiederholung.",
+    "en": "Talk about school, jobs, reading/writing, and hobbies — plus full A1→A2 review.",
+    "tr": "Okul, meslek, okuma/yazma, hobiler ve kapsamlı tekrar.",
+    "fa": "صحبت درباره مدرسه، شغل، خواندن، نوشتن و سرگرمی‌ها به کرمانجی.",
+    "fa_hawar": "Sohbat darbâre-ye madrese, şoğl, xândan va sargarmî-hâ be Kormancî."
+  },
+  "icon": "book",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: „Ez ji ... hez dikim“ (Ich mag …)",
+      "en": "Grammar: Saying “I like …”",
+      "tr": "Dilbilgisi: “Seviyorum”",
+      "fa": "نکته دستوری: دوست داشتن با «حەز کردن»",
+      "fa_hawar": "Nokte-ye dastûrî: Dûst dâştan bâ «hez dikim»"
+    },
+    "summary": {
+      "de": "„Ez ji mûzîkê hez dikim“ bedeutet „Ich mag Musik“. Berufe bildet man einfach mit „Ez mamoste me“ (Ich bin Lehrer).",
+      "en": "“Ez ji mûzîkê hez dikim” means “I like music”. State your job as “Ez mamoste me” (I am a teacher).",
+      "tr": "“Ez ji mûzîkê hez dikim” “Müziği seviyorum” demektir. Meslek için “Ez mamoste me” (öğretmenim) denir.",
+      "fa": "برای گفتن «دوست دارم» از «hez dikim» استفاده می‌کنیم.",
+      "fa_hawar": "«Ez ji mûzîkê hez dikim» ya’nî «man mûsîqî dûst dâram». «Ez mamoste me» ya’nî man âmûzegâr hastam."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "k-u15-l1",
+      "unitId": "k-u15",
+      "order": 1,
+      "title": {
+        "de": "Berufe & Lernen",
+        "en": "Jobs & Learning",
+        "tr": "Meslekler ve Öğrenme",
+        "fa": "شغل‌ها و آموزش",
+        "fa_hawar": "Şoğl-hâ va âmûzeş"
+      },
+      "subtitle": {
+        "de": "mamoste, xwendekar, pirtûk, xwendin, nivîsandin",
+        "en": "mamoste, xwendekar, pirtûk, xwendin, nivîsandin",
+        "tr": "mamoste, xwendekar, pirtûk, xwendin, nivîsandin",
+        "fa": "آموزگار، دانش‌آموز، کتاب، خواندن، نوشتن",
+        "fa_hawar": "mamoste, xwendekar, pirtûk, xwendin, nivîsandin"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u15-l01-v1",
+        "k-u15-l01-v2",
+        "k-u15-l01-v3",
+        "k-u15-l01-v4",
+        "k-u15-l01-v5",
+        "k-u15-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u15-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u15-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "mamoste"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„mamoste“ bedeutet „Lehrer/in“.",
+            "en": "“mamoste” means “teacher”.",
+            "tr": "“mamoste” “öğretmen” demektir.",
+            "fa": "این واژه به معنی «آموزگار» است.",
+            "fa_hawar": "«mamoste» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Schüler/in / Student/in",
+                "en": "student",
+                "tr": "öğrenci",
+                "fa": "دانش‌آموز",
+                "fa_hawar": "dâneşâmûz"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u15-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u15-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u15_l01_w02.mp3",
+            "ttsFallbackText": "xwendekar",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "xwendekar"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„xwendekar“ bedeutet „Schüler/in / Student/in“.",
+            "en": "“xwendekar” means “student”.",
+            "tr": "“xwendekar” “öğrenci” demektir.",
+            "fa": "این واژه به معنی «دانش‌آموز» است.",
+            "fa_hawar": "«xwendekar» be ma’nî-ye «dâneşâmûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "xwendekar"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "pirtûk"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "xwendin"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u15-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u15-l01-v1",
+            "k-u15-l01-v2",
+            "k-u15-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„mamoste“ bedeutet „Lehrer/in“.",
+            "en": "“mamoste” means “teacher”.",
+            "tr": "“mamoste” “öğretmen” demektir.",
+            "fa": "این واژه به معنی «آموزگار» است.",
+            "fa_hawar": "«mamoste» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mamoste"
+              },
+              "translation": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "xwendekar"
+              },
+              "translation": {
+                "de": "Schüler/in / Student/in",
+                "en": "student",
+                "tr": "öğrenci",
+                "fa": "دانش‌آموز",
+                "fa_hawar": "dâneşâmûz"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "pirtûk"
+              },
+              "translation": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u15-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l01-v3"
+          ],
+          "promptText": {
+            "de": "Buch",
+            "en": "book",
+            "tr": "kitap",
+            "fa": "کتاب",
+            "fa_hawar": "ketâb"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„pirtûk“ bedeutet „Buch“.",
+            "en": "“pirtûk” means “book”.",
+            "tr": "“pirtûk” “kitap” demektir.",
+            "fa": "این واژه به معنی «کتاب» است.",
+            "fa_hawar": "«pirtûk» be ma’nî-ye «ketâb» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "pirtûk"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u15-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "xwendin"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„xwendin“ bedeutet „lesen / studieren“.",
+            "en": "“xwendin” means “to read / study”.",
+            "tr": "“xwendin” “okumak” demektir.",
+            "fa": "این واژه به معنی «خواندن» است.",
+            "fa_hawar": "«xwendin» be ma’nî-ye «xândan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "schreiben",
+                "en": "to write",
+                "tr": "yazmak",
+                "fa": "نوشتن",
+                "fa_hawar": "neveştan"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "lesen / studieren",
+                "en": "to read / study",
+                "tr": "okumak",
+                "fa": "خواندن",
+                "fa_hawar": "xândan"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u15-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u15-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u15_l01_w05.mp3",
+            "ttsFallbackText": "nivîsandin",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "nivîsandin"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„nivîsandin“ bedeutet „schreiben“.",
+            "en": "“nivîsandin” means “to write”.",
+            "tr": "“nivîsandin” “yazmak” demektir.",
+            "fa": "این واژه به معنی «نوشتن» است.",
+            "fa_hawar": "«nivîsandin» be ma’nî-ye «neveştan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "xwendin"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "kar"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "nivîsandin"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u15-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u15-l01-v4",
+            "k-u15-l01-v5",
+            "k-u15-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„nivîsandin“ bedeutet „schreiben“.",
+            "en": "“nivîsandin” means “to write”.",
+            "tr": "“nivîsandin” “yazmak” demektir.",
+            "fa": "این واژه به معنی «نوشتن» است.",
+            "fa_hawar": "«nivîsandin» be ma’nî-ye «neveştan» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "xwendin"
+              },
+              "translation": {
+                "de": "lesen / studieren",
+                "en": "to read / study",
+                "tr": "okumak",
+                "fa": "خواندن",
+                "fa_hawar": "xândan"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "nivîsandin"
+              },
+              "translation": {
+                "de": "schreiben",
+                "en": "to write",
+                "tr": "yazmak",
+                "fa": "نوشتن",
+                "fa_hawar": "neveştan"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "kar"
+              },
+              "translation": {
+                "de": "Arbeit / Beruf",
+                "en": "work / job",
+                "tr": "iş / meslek",
+                "fa": "کار",
+                "fa_hawar": "kâr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u15-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u15-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich bin Lehrer",
+            "en": "I am a teacher",
+            "tr": "Ben öğretmenim",
+            "fa": "من آموزگار هستم",
+            "fa_hawar": "Man âmûzegâr hastam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez mamoste me“ = Ich bin Lehrer/in.",
+            "en": "“Ez mamoste me” = I am a teacher.",
+            "tr": "“Ez mamoste me” = Ben öğretmenim.",
+            "fa": "این جمله یعنی «من آموزگار هستم».",
+            "fa_hawar": "«Ez mamoste me» ya’nî man âmûzegâr hastam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "mamoste",
+              "me"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "pirtûk",
+              "nivîsandin"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l01-v6"
+          ],
+          "promptText": {
+            "de": "Arbeit / Beruf",
+            "en": "work / job",
+            "tr": "iş / meslek",
+            "fa": "کار",
+            "fa_hawar": "kâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kar“ bedeutet „Arbeit / Beruf“.",
+            "en": "“kar” means “work / job”.",
+            "tr": "“kar” “iş / meslek” demektir.",
+            "fa": "این واژه به معنی «کار» است.",
+            "fa_hawar": "«kar» be ma’nî-ye «kâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kar"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l01-v2"
+          ],
+          "promptText": {
+            "de": "Schüler/in / Student/in",
+            "en": "student",
+            "tr": "öğrenci",
+            "fa": "دانش‌آموز",
+            "fa_hawar": "dâneşâmûz"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„xwendekar“ bedeutet „Schüler/in / Student/in“.",
+            "en": "“xwendekar” means “student”.",
+            "tr": "“xwendekar” “öğrenci” demektir.",
+            "fa": "این واژه به معنی «دانش‌آموز» است.",
+            "fa_hawar": "«xwendekar» be ma’nî-ye «dâneşâmûz» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "xwendekar"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u15-l2",
+      "unitId": "k-u15",
+      "order": 2,
+      "title": {
+        "de": "Freizeit & Hobbys",
+        "en": "Free time & Hobbies",
+        "tr": "Boş Zaman ve Hobiler",
+        "fa": "اوقات فراغت و سرگرمی",
+        "fa_hawar": "Owqât-e ferâğat va sargarmî"
+      },
+      "subtitle": {
+        "de": "mûzîk, werzîş, heval, axaftin",
+        "en": "mûzîk, werzîş, heval, axaftin",
+        "tr": "mûzîk, werzîş, heval, axaftin",
+        "fa": "موسیقی، ورزش، دوست، گفتگو",
+        "fa_hawar": "mûzîk, werzîş, heval, axaftin"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u15-l02-v1",
+        "k-u15-l02-v2",
+        "k-u15-l02-v3",
+        "k-u15-l02-v4",
+        "k-u15-l02-v5",
+        "k-u15-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u15-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u15-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "mûzîk"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„mûzîk“ bedeutet „Musik“.",
+            "en": "“mûzîk” means “music”.",
+            "tr": "“mûzîk” “müzik” demektir.",
+            "fa": "این واژه به معنی «موسیقی» است.",
+            "fa_hawar": "«mûzîk» be ma’nî-ye «mûsîqî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Sport",
+                "en": "sport",
+                "tr": "spor",
+                "fa": "ورزش",
+                "fa_hawar": "varzeş"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u15-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u15-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u15_l02_w02.mp3",
+            "ttsFallbackText": "werzîş",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "werzîş"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„werzîş“ bedeutet „Sport“.",
+            "en": "“werzîş” means “sport”.",
+            "tr": "“werzîş” “spor” demektir.",
+            "fa": "این واژه به معنی «ورزش» است.",
+            "fa_hawar": "«werzîş» be ma’nî-ye «varzeş» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "werzîş"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "heval"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "axaftin"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u15-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u15-l02-v1",
+            "k-u15-l02-v2",
+            "k-u15-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„mûzîk“ bedeutet „Musik“.",
+            "en": "“mûzîk” means “music”.",
+            "tr": "“mûzîk” “müzik” demektir.",
+            "fa": "این واژه به معنی «موسیقی» است.",
+            "fa_hawar": "«mûzîk» be ma’nî-ye «mûsîqî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mûzîk"
+              },
+              "translation": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "werzîş"
+              },
+              "translation": {
+                "de": "Sport",
+                "en": "sport",
+                "tr": "spor",
+                "fa": "ورزش",
+                "fa_hawar": "varzeş"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "heval"
+              },
+              "translation": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u15-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l02-v3"
+          ],
+          "promptText": {
+            "de": "Freund/in",
+            "en": "friend",
+            "tr": "arkadaş",
+            "fa": "دوست",
+            "fa_hawar": "dûst"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„heval“ bedeutet „Freund/in“.",
+            "en": "“heval” means “friend”.",
+            "tr": "“heval” “arkadaş” demektir.",
+            "fa": "این واژه به معنی «دوست» است.",
+            "fa_hawar": "«heval» be ma’nî-ye «dûst» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "heval"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u15-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "axaftin"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„axaftin“ bedeutet „sprechen / reden“.",
+            "en": "“axaftin” means “to speak / talk”.",
+            "tr": "“axaftin” “konuşmak” demektir.",
+            "fa": "این واژه به معنی «گفتگو کردن» است.",
+            "fa_hawar": "«axaftin» be ma’nî-ye «goftegû kardan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "kochen / zubereiten",
+                "en": "to cook / make",
+                "tr": "pişirmek / yapmak",
+                "fa": "آشپزی",
+                "fa_hawar": "âşpazî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "sprechen / reden",
+                "en": "to speak / talk",
+                "tr": "konuşmak",
+                "fa": "گفتگو کردن",
+                "fa_hawar": "goftegû kardan"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u15-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u15-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u15_l02_w05.mp3",
+            "ttsFallbackText": "çêkirin",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "çêkirin"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„çêkirin“ bedeutet „kochen / zubereiten“.",
+            "en": "“çêkirin” means “to cook / make”.",
+            "tr": "“çêkirin” “pişirmek / yapmak” demektir.",
+            "fa": "این واژه به معنی «آشپزی» است.",
+            "fa_hawar": "«çêkirin» be ma’nî-ye «âşpazî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "axaftin"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "gelek baş"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "çêkirin"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u15-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u15-l02-v4",
+            "k-u15-l02-v5",
+            "k-u15-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„çêkirin“ bedeutet „kochen / zubereiten“.",
+            "en": "“çêkirin” means “to cook / make”.",
+            "tr": "“çêkirin” “pişirmek / yapmak” demektir.",
+            "fa": "این واژه به معنی «آشپزی» است.",
+            "fa_hawar": "«çêkirin» be ma’nî-ye «âşpazî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "axaftin"
+              },
+              "translation": {
+                "de": "sprechen / reden",
+                "en": "to speak / talk",
+                "tr": "konuşmak",
+                "fa": "گفتگو کردن",
+                "fa_hawar": "goftegû kardan"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "çêkirin"
+              },
+              "translation": {
+                "de": "kochen / zubereiten",
+                "en": "to cook / make",
+                "tr": "pişirmek / yapmak",
+                "fa": "آشپزی",
+                "fa_hawar": "âşpazî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "gelek baş"
+              },
+              "translation": {
+                "de": "sehr gut",
+                "en": "very good",
+                "tr": "çok iyi",
+                "fa": "بسیار خوب",
+                "fa_hawar": "besyâr xûb"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u15-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u15-l02-v1"
+          ],
+          "promptText": {
+            "de": "Mein Freund spricht Kurmanci",
+            "en": "My friend speaks Kurmanji",
+            "tr": "Arkadaşım Kurmanci konuşuyor",
+            "fa": "دوستم کرمانجی صحبت می‌کند",
+            "fa_hawar": "Dûstam Kormancî sohbat mîkonad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Hevalê min bi Kurmancî diaxive“ = Mein Freund spricht Kurmanci.",
+            "en": "“Hevalê min bi Kurmancî diaxive” = My friend speaks Kurmanji.",
+            "tr": "“Hevalê min bi Kurmancî diaxive” = Arkadaşım Kurmanci konuşuyor.",
+            "fa": "این جمله یعنی «دوستم به کرمانجی صحبت می‌کند».",
+            "fa_hawar": "«Hevalê min bi Kurmancî diaxive» ya’nî dûstam be Kormancî sohbat mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Hevalê",
+              "min",
+              "bi Kurmancî",
+              "diaxive"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "werzîş",
+              "mûzîk"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l02-v6"
+          ],
+          "promptText": {
+            "de": "sehr gut",
+            "en": "very good",
+            "tr": "çok iyi",
+            "fa": "بسیار خوب",
+            "fa_hawar": "besyâr xûb"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„gelek baş“ bedeutet „sehr gut“.",
+            "en": "“gelek baş” means “very good”.",
+            "tr": "“gelek baş” “çok iyi” demektir.",
+            "fa": "این واژه به معنی «بسیار خوب» است.",
+            "fa_hawar": "«gelek baş» be ma’nî-ye «besyâr xûb» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "gelek baş"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l02-v2"
+          ],
+          "promptText": {
+            "de": "Sport",
+            "en": "sport",
+            "tr": "spor",
+            "fa": "ورزش",
+            "fa_hawar": "varzeş"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„werzîş“ bedeutet „Sport“.",
+            "en": "“werzîş” means “sport”.",
+            "tr": "“werzîş” “spor” demektir.",
+            "fa": "این واژه به معنی «ورزش» است.",
+            "fa_hawar": "«werzîş» be ma’nî-ye «varzeş» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "werzîş"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u15-l3",
+      "unitId": "k-u15",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u15-l01-v1",
+        "k-u15-l01-v3",
+        "k-u15-l01-v6",
+        "k-u15-l02-v1",
+        "k-u15-l02-v3",
+        "k-u15-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u15-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u15-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "mamoste"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„mamoste“ bedeutet „Lehrer/in“.",
+            "en": "“mamoste” means “teacher”.",
+            "tr": "“mamoste” “öğretmen” demektir.",
+            "fa": "این واژه به معنی «آموزگار» است.",
+            "fa_hawar": "«mamoste» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Arbeit / Beruf",
+                "en": "work / job",
+                "tr": "iş / meslek",
+                "fa": "کار",
+                "fa_hawar": "kâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u15-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "k-u15-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u15_l01_w03.mp3",
+            "ttsFallbackText": "pirtûk",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "pirtûk"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„pirtûk“ bedeutet „Buch“.",
+            "en": "“pirtûk” means “book”.",
+            "tr": "“pirtûk” “kitap” demektir.",
+            "fa": "این واژه به معنی «کتاب» است.",
+            "fa_hawar": "«pirtûk» be ma’nî-ye «ketâb» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "pirtûk"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "kar"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "mûzîk"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u15-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u15-l01-v1",
+            "k-u15-l01-v3",
+            "k-u15-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„mamoste“ bedeutet „Lehrer/in“.",
+            "en": "“mamoste” means “teacher”.",
+            "tr": "“mamoste” “öğretmen” demektir.",
+            "fa": "این واژه به معنی «آموزگار» است.",
+            "fa_hawar": "«mamoste» be ma’nî-ye «âmûzegâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mamoste"
+              },
+              "translation": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "pirtûk"
+              },
+              "translation": {
+                "de": "Buch",
+                "en": "book",
+                "tr": "kitap",
+                "fa": "کتاب",
+                "fa_hawar": "ketâb"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "kar"
+              },
+              "translation": {
+                "de": "Arbeit / Beruf",
+                "en": "work / job",
+                "tr": "iş / meslek",
+                "fa": "کار",
+                "fa_hawar": "kâr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u15-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l01-v6"
+          ],
+          "promptText": {
+            "de": "Arbeit / Beruf",
+            "en": "work / job",
+            "tr": "iş / meslek",
+            "fa": "کار",
+            "fa_hawar": "kâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kar“ bedeutet „Arbeit / Beruf“.",
+            "en": "“kar” means “work / job”.",
+            "tr": "“kar” “iş / meslek” demektir.",
+            "fa": "این واژه به معنی «کار» است.",
+            "fa_hawar": "«kar» be ma’nî-ye «kâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kar"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u15-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "mûzîk"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„mûzîk“ bedeutet „Musik“.",
+            "en": "“mûzîk” means “music”.",
+            "tr": "“mûzîk” “müzik” demektir.",
+            "fa": "این واژه به معنی «موسیقی» است.",
+            "fa_hawar": "«mûzîk» be ma’nî-ye «mûsîqî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Lehrer/in",
+                "en": "teacher",
+                "tr": "öğretmen",
+                "fa": "آموزگار",
+                "fa_hawar": "âmûzegâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u15-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "k-u15-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u15_l02_w03.mp3",
+            "ttsFallbackText": "heval",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Hawar A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "heval"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„heval“ bedeutet „Freund/in“.",
+            "en": "“heval” means “friend”.",
+            "tr": "“heval” “arkadaş” demektir.",
+            "fa": "این واژه به معنی «دوست» است.",
+            "fa_hawar": "«heval» be ma’nî-ye «dûst» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "mûzîk"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "çêkirin"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "heval"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u15-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u15-l02-v1",
+            "k-u15-l02-v3",
+            "k-u15-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„heval“ bedeutet „Freund/in“.",
+            "en": "“heval” means “friend”.",
+            "tr": "“heval” “arkadaş” demektir.",
+            "fa": "این واژه به معنی «دوست» است.",
+            "fa_hawar": "«heval» be ma’nî-ye «dûst» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "mûzîk"
+              },
+              "translation": {
+                "de": "Musik",
+                "en": "music",
+                "tr": "müzik",
+                "fa": "موسیقی",
+                "fa_hawar": "mûsîqî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "heval"
+              },
+              "translation": {
+                "de": "Freund/in",
+                "en": "friend",
+                "tr": "arkadaş",
+                "fa": "دوست",
+                "fa_hawar": "dûst"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "çêkirin"
+              },
+              "translation": {
+                "de": "kochen / zubereiten",
+                "en": "to cook / make",
+                "tr": "pişirmek / yapmak",
+                "fa": "آشپزی",
+                "fa_hawar": "âşpazî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u15-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u15-l02-v1"
+          ],
+          "promptText": {
+            "de": "Mein Freund spricht Kurmanci",
+            "en": "My friend speaks Kurmanji",
+            "tr": "Arkadaşım Kurmanci konuşuyor",
+            "fa": "دوستم کرمانجی صحبت می‌کند",
+            "fa_hawar": "Dûstam Kormancî sohbat mîkonad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Hevalê min bi Kurmancî diaxive“ = Mein Freund spricht Kurmanci.",
+            "en": "“Hevalê min bi Kurmancî diaxive” = My friend speaks Kurmanji.",
+            "tr": "“Hevalê min bi Kurmancî diaxive” = Arkadaşım Kurmanci konuşuyor.",
+            "fa": "این جمله یعنی «دوستم به کرمانجی صحبت می‌کند».",
+            "fa_hawar": "«Hevalê min bi Kurmancî diaxive» ya’nî dûstam be Kormancî sohbat mîkonad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Hevalê",
+              "min",
+              "bi Kurmancî",
+              "diaxive"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "werzîş",
+              "mûzîk"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l02-v5"
+          ],
+          "promptText": {
+            "de": "kochen / zubereiten",
+            "en": "to cook / make",
+            "tr": "pişirmek / yapmak",
+            "fa": "آشپزی",
+            "fa_hawar": "âşpazî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„çêkirin“ bedeutet „kochen / zubereiten“.",
+            "en": "“çêkirin” means “to cook / make”.",
+            "tr": "“çêkirin” “pişirmek / yapmak” demektir.",
+            "fa": "این واژه به معنی «آشپزی» است.",
+            "fa_hawar": "«çêkirin» be ma’nî-ye «âşpazî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "çêkirin"
+            ]
+          }
+        },
+        {
+          "id": "k-u15-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u15-l01-v3"
+          ],
+          "promptText": {
+            "de": "Buch",
+            "en": "book",
+            "tr": "kitap",
+            "fa": "کتاب",
+            "fa_hawar": "ketâb"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„pirtûk“ bedeutet „Buch“.",
+            "en": "“pirtûk” means “book”.",
+            "tr": "“pirtûk” “kitap” demektir.",
+            "fa": "این واژه به معنی «کتاب» است.",
+            "fa_hawar": "«pirtûk» be ma’nî-ye «ketâb» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "pirtûk"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

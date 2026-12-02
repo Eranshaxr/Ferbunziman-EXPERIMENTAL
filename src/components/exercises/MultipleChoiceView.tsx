@@ -1,6 +1,7 @@
+import { useAppStore } from '../../store/useAppStore';
 import React from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { getTextDirection, selectKurdishText } from '../../engine/unicode';
+import { getTextDirection, selectKurdishText , getLocalizedText } from '../../engine/unicode';
 import {
   DialectId,
   KurdishText,
@@ -9,12 +10,8 @@ import {
   ScriptType,
   SourceLanguage,
 } from '../../types/content';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../../theme/dialects';
+import { getDialectTheme, getKurdishFontFamily, getLatinFontFamily } from '../../theme/dialects';
+import { useAppTheme } from '../../theme/useTheme';
 
 interface Props {
   exercise: MultipleChoiceExercise;
@@ -37,20 +34,22 @@ export const MultipleChoiceView: React.FC<Props> = ({
   locked,
   onSelect,
 }) => {
-  const theme = DIALECT_THEMES[dialect];
+  const persianScript = useAppStore((s) => s.persianScript ?? 'arabic');
+  const { tokens } = useAppTheme();
+  const theme = getDialectTheme(dialect, tokens);
   const kurdishDir = getTextDirection(dialect, soraniScript);
 
   const promptDisplay = exercise.promptIsKurdish
     ? selectKurdishText(exercise.promptText as KurdishText, dialect, soraniScript)
-    : (exercise.promptText as LocalizedText)[sourceLanguage];
+    : getLocalizedText(exercise.promptText as LocalizedText, sourceLanguage, persianScript);
 
   return (
     <View style={styles.container}>
-      <Text style={[styles.instruction, { fontSize: 16 * fontScale }]}>
-        {exercise.instruction[sourceLanguage]}
+      <Text style={[styles.instruction, { color: tokens.textPrimary, fontSize: 16 * fontScale }]}>
+        {getLocalizedText(exercise.instruction, sourceLanguage, persianScript)}
       </Text>
 
-      <View style={[styles.promptCard, { borderColor: theme.primaryLight, backgroundColor: theme.surfaceTint }]}>
+      <View style={[styles.promptCard, { borderColor: tokens.border, backgroundColor: tokens.surface }]}>
         <Text
           style={[
             styles.promptText,
@@ -61,6 +60,7 @@ export const MultipleChoiceView: React.FC<Props> = ({
                 : getLatinFontFamily(true),
               writingDirection: exercise.promptIsKurdish ? kurdishDir : 'ltr',
               textAlign: 'center',
+              color: tokens.textPrimary,
             },
           ]}
         >
@@ -73,7 +73,7 @@ export const MultipleChoiceView: React.FC<Props> = ({
           const isSelected = selectedChoiceId === choice.id;
           const label = choice.isKurdish
             ? selectKurdishText(choice.text as KurdishText, dialect, soraniScript)
-            : (choice.text as LocalizedText)[sourceLanguage];
+            : getLocalizedText(choice.text as LocalizedText, sourceLanguage, persianScript);
 
           return (
             <Pressable
@@ -83,9 +83,9 @@ export const MultipleChoiceView: React.FC<Props> = ({
               accessibilityRole="button"
               style={[
                 styles.choiceButton,
-                isSelected && {
-                  borderColor: theme.primary,
-                  backgroundColor: theme.surfaceTint,
+                {
+                  backgroundColor: isSelected ? tokens.greenContainer : tokens.surface,
+                  borderColor: isSelected ? tokens.green : tokens.border,
                 },
               ]}
             >
@@ -99,7 +99,7 @@ export const MultipleChoiceView: React.FC<Props> = ({
                       : getLatinFontFamily(isSelected),
                     writingDirection: choice.isKurdish ? kurdishDir : 'ltr',
                     textAlign: choice.isKurdish && kurdishDir === 'rtl' ? 'right' : 'left',
-                    color: isSelected ? theme.primaryDark : UI_COLORS.text,
+                    color: isSelected ? tokens.green : tokens.textPrimary,
                   },
                 ]}
               >
@@ -116,9 +116,7 @@ export const MultipleChoiceView: React.FC<Props> = ({
 const styles = StyleSheet.create({
   container: { gap: 18 },
   instruction: {
-    fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-  },
+    fontFamily: getLatinFontFamily(true),  },
   promptCard: {
     borderWidth: 2,
     borderRadius: 18,
@@ -126,21 +124,17 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
   },
   promptText: {
-    color: UI_COLORS.text,
-  },
+      },
   choicesList: {
     gap: 12,
   },
   choiceButton: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderBottomWidth: 4,
-    borderColor: UI_COLORS.border,
-    borderRadius: 16,
+        borderRadius: 16,
     paddingVertical: 16,
     paddingHorizontal: 18,
   },
   choiceText: {
-    color: UI_COLORS.text,
-  },
+      },
 });

@@ -1,0 +1,1766 @@
+{
+  "id": "s-u14",
+  "courseId": "sorani-a1",
+  "order": 14,
+  "title": {
+    "de": "Reisen & Verkehr",
+    "en": "Travel & Transport",
+    "tr": "Seyahat ve Ulaşım",
+    "fa": "سفر و رفت‌وآمد",
+    "fa_hawar": "Safar va raft-o-âmad"
+  },
+  "description": {
+    "de": "Verkehrsmittel benennen, ein Ticket kaufen und nach dem Hotel fragen.",
+    "en": "Name transport modes, buy a ticket, and ask about your hotel.",
+    "tr": "Ulaşım araçlarını söyleme, bilet alma ve otel sorma.",
+    "fa": "وسایل نقلیه، خرید بلیت و پرسش درباره هتل به سورانی.",
+    "fa_hawar": "Vasâyel-e naqlîye, xarîd-e belît va porseş darbâre-ye hotel be Sorânî."
+  },
+  "icon": "plane",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Zielangabe mit „بۆ“ (bo = nach / für)",
+      "en": "Grammar: Destination with “بۆ”",
+      "tr": "Dilbilgisi: “بۆ” (-e doğru / için)",
+      "fa": "نکته دستوری: «بۆ» (به / برای)",
+      "fa_hawar": "Nokte-ye dastûrî: «bo» (be / barâye)"
+    },
+    "summary": {
+      "de": "„بۆ فڕۆکەخانە دەچم“ bedeutet „Ich fahre zum Flughafen“. „بۆ“ steht vor dem Ziel.",
+      "en": "“بۆ فڕۆکەخانە دەچم” means “I am going to the airport” — place “بۆ” before destinations.",
+      "tr": "“بۆ فڕۆکەخانە دەچم” “Havaalanına gidiyorum” demektir — “بۆ” yönelme bildirir.",
+      "fa": "«بۆ فڕۆکەخانە دەچم» یعنی «به فرودگاه می‌روم»؛ واژه «بۆ» پیش از مقصد می‌آید.",
+      "fa_hawar": "«Bo firokexane deçim» ya’nî «be forûdgâh mîravam»; «bo» pîş az maqsad mîâyad."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u14-l1",
+      "unitId": "s-u14",
+      "order": 1,
+      "title": {
+        "de": "Verkehrsmittel",
+        "en": "Transport",
+        "tr": "Ulaşım araçları",
+        "fa": "وسایل نقلیه",
+        "fa_hawar": "Vasâyel-e naqlîye"
+      },
+      "subtitle": {
+        "de": "ئۆتۆمبێل، پاس، شەمەندەفەر، فڕۆکەخانە",
+        "en": "otombîl, pas, şemendefer, firokexane",
+        "tr": "otombîl, pas, şemendefer, firokexane",
+        "fa": "ئۆتۆمبێل، پاس، شەمەندەفەر، فڕۆکەخانە",
+        "fa_hawar": "otombîl, pas, şemendefer, firokexane"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u14-l01-v1",
+        "s-u14-l01-v2",
+        "s-u14-l01-v3",
+        "s-u14-l01-v4",
+        "s-u14-l01-v5",
+        "s-u14-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u14-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u14-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "ئۆتۆمبێل",
+            "hawar": "otombîl"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ئۆتۆمبێل“ (otombîl) bedeutet „Auto“.",
+            "en": "“ئۆتۆمبێل” (otombîl) means “car”.",
+            "tr": "“ئۆتۆمبێل” (otombîl) “araba / otomobil” demektir.",
+            "fa": "«ئۆتۆمبێل» به معنی «خودرو» است.",
+            "fa_hawar": "«otombîl» be ma’nî-ye «xodrow» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Auto",
+                "en": "car",
+                "tr": "araba / otomobil",
+                "fa": "خودرو",
+                "fa_hawar": "xodrow"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Bus",
+                "en": "bus",
+                "tr": "otobüs",
+                "fa": "اتوبوس",
+                "fa_hawar": "otobûs"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Zug",
+                "en": "train",
+                "tr": "tren",
+                "fa": "قطار",
+                "fa_hawar": "qatâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u14-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u14-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u14_l01_w02.mp3",
+            "ttsFallbackText": "pas",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "پاس",
+            "hawar": "pas"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„پاس“ (pas) bedeutet „Bus“.",
+            "en": "“پاس” (pas) means “bus”.",
+            "tr": "“پاس” (pas) “otobüs” demektir.",
+            "fa": "«پاس» به معنی «اتوبوس» است.",
+            "fa_hawar": "«pas» be ma’nî-ye «otobûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "پاس",
+                "hawar": "pas"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "شەمەندەفەر",
+                "hawar": "şemendefer"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "فڕۆکەخانە",
+                "hawar": "firokexane"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u14-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u14-l01-v1",
+            "s-u14-l01-v2",
+            "s-u14-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ئۆتۆمبێل“ (otombîl) bedeutet „Auto“.",
+            "en": "“ئۆتۆمبێل” (otombîl) means “car”.",
+            "tr": "“ئۆتۆمبێل” (otombîl) “araba / otomobil” demektir.",
+            "fa": "«ئۆتۆمبێل» به معنی «خودرو» است.",
+            "fa_hawar": "«otombîl» be ma’nî-ye «xodrow» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "ئۆتۆمبێل",
+                "hawar": "otombîl"
+              },
+              "translation": {
+                "de": "Auto",
+                "en": "car",
+                "tr": "araba / otomobil",
+                "fa": "خودرو",
+                "fa_hawar": "xodrow"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "پاس",
+                "hawar": "pas"
+              },
+              "translation": {
+                "de": "Bus",
+                "en": "bus",
+                "tr": "otobüs",
+                "fa": "اتوبوس",
+                "fa_hawar": "otobûs"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "شەمەندەفەر",
+                "hawar": "şemendefer"
+              },
+              "translation": {
+                "de": "Zug",
+                "en": "train",
+                "tr": "tren",
+                "fa": "قطار",
+                "fa_hawar": "qatâr"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u14-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l01-v3"
+          ],
+          "promptText": {
+            "de": "Zug",
+            "en": "train",
+            "tr": "tren",
+            "fa": "قطار",
+            "fa_hawar": "qatâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„شەمەندەفەر“ (şemendefer) bedeutet „Zug“.",
+            "en": "“شەمەندەفەر” (şemendefer) means “train”.",
+            "tr": "“شەمەندەفەر” (şemendefer) “tren” demektir.",
+            "fa": "«شەمەندەفەر» به معنی «قطار» است.",
+            "fa_hawar": "«şemendefer» be ma’nî-ye «qatâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "شەمەندەفەر"
+            ],
+            "hawar": [
+              "şemendefer"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u14-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "فڕۆکەخانە",
+            "hawar": "firokexane"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„فڕۆکەخانە“ (firokexane) bedeutet „Flughafen“.",
+            "en": "“فڕۆکەخانە” (firokexane) means “airport”.",
+            "tr": "“فڕۆکەخانە” (firokexane) “havaalanı” demektir.",
+            "fa": "«فڕۆکەخانە» به معنی «فرودگاه» است.",
+            "fa_hawar": "«firokexane» be ma’nî-ye «forûdgâh» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Ticket / Fahrkarte",
+                "en": "ticket",
+                "tr": "bilet",
+                "fa": "بلیت",
+                "fa_hawar": "belît"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Flughafen",
+                "en": "airport",
+                "tr": "havaalanı",
+                "fa": "فرودگاه",
+                "fa_hawar": "forûdgâh"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Auto",
+                "en": "car",
+                "tr": "araba / otomobil",
+                "fa": "خودرو",
+                "fa_hawar": "xodrow"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u14-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u14-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u14_l01_w05.mp3",
+            "ttsFallbackText": "bilet",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "بلیت",
+            "hawar": "bilet"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„بلیت“ (bilet) bedeutet „Ticket / Fahrkarte“.",
+            "en": "“بلیت” (bilet) means “ticket”.",
+            "tr": "“بلیت” (bilet) “bilet” demektir.",
+            "fa": "«بلیت» به معنی «بلیت» است.",
+            "fa_hawar": "«bilet» be ma’nî-ye «belît» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "فڕۆکەخانە",
+                "hawar": "firokexane"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "ڕێگا",
+                "hawar": "rêga"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "بلیت",
+                "hawar": "bilet"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u14-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u14-l01-v4",
+            "s-u14-l01-v5",
+            "s-u14-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بلیت“ (bilet) bedeutet „Ticket / Fahrkarte“.",
+            "en": "“بلیت” (bilet) means “ticket”.",
+            "tr": "“بلیت” (bilet) “bilet” demektir.",
+            "fa": "«بلیت» به معنی «بلیت» است.",
+            "fa_hawar": "«bilet» be ma’nî-ye «belît» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "فڕۆکەخانە",
+                "hawar": "firokexane"
+              },
+              "translation": {
+                "de": "Flughafen",
+                "en": "airport",
+                "tr": "havaalanı",
+                "fa": "فرودگاه",
+                "fa_hawar": "forûdgâh"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "بلیت",
+                "hawar": "bilet"
+              },
+              "translation": {
+                "de": "Ticket / Fahrkarte",
+                "en": "ticket",
+                "tr": "bilet",
+                "fa": "بلیت",
+                "fa_hawar": "belît"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "ڕێگا",
+                "hawar": "rêga"
+              },
+              "translation": {
+                "de": "Straße / Weg",
+                "en": "road / way",
+                "tr": "yol",
+                "fa": "راه",
+                "fa_hawar": "râh"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u14-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u14-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich gehe zum Flughafen",
+            "en": "I am going to the airport",
+            "tr": "Havaalanına gidiyorum",
+            "fa": "به فرودگاه می‌روم",
+            "fa_hawar": "Be forûdgâh mîravam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„بۆ فڕۆکەخانە دەچم“ = Ich fahre/gehe zum Flughafen.",
+            "en": "“بۆ فڕۆکەخانە دەچم” = I am going to the airport.",
+            "tr": "“بۆ فڕۆکەخانە دەچم” = Havaalanına gidiyorum.",
+            "fa": "«بۆ فڕۆکەخانە دەچم» یعنی به فرودگاه می‌روم.",
+            "fa_hawar": "«Bo firokexane deçim» ya’nî be forûdgâh mîravam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "بۆ",
+              "فڕۆکەخانە",
+              "دەچم"
+            ],
+            "hawar": [
+              "Bo",
+              "firokexane",
+              "deçim"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "بلیت",
+              "پاس"
+            ],
+            "hawar": [
+              "bilet",
+              "pas"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l01-v6"
+          ],
+          "promptText": {
+            "de": "Straße / Weg",
+            "en": "road / way",
+            "tr": "yol",
+            "fa": "راه",
+            "fa_hawar": "râh"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ڕێگا“ (rêga) bedeutet „Straße / Weg“.",
+            "en": "“ڕێگا” (rêga) means “road / way”.",
+            "tr": "“ڕێگا” (rêga) “yol” demektir.",
+            "fa": "«ڕێگا» به معنی «راه» است.",
+            "fa_hawar": "«rêga» be ma’nî-ye «râh» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "ڕێگا"
+            ],
+            "hawar": [
+              "rêga"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l01-v2"
+          ],
+          "promptText": {
+            "de": "Bus",
+            "en": "bus",
+            "tr": "otobüs",
+            "fa": "اتوبوس",
+            "fa_hawar": "otobûs"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„پاس“ (pas) bedeutet „Bus“.",
+            "en": "“پاس” (pas) means “bus”.",
+            "tr": "“پاس” (pas) “otobüs” demektir.",
+            "fa": "«پاس» به معنی «اتوبوس» است.",
+            "fa_hawar": "«pas» be ma’nî-ye «otobûs» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "پاس"
+            ],
+            "hawar": [
+              "pas"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u14-l2",
+      "unitId": "s-u14",
+      "order": 2,
+      "title": {
+        "de": "Unterwegs & Hotel",
+        "en": "On the trip & Hotel",
+        "tr": "Yolculuk ve Otel",
+        "fa": "در سفر و هتل",
+        "fa_hawar": "Dar safar va hotel"
+      },
+      "subtitle": {
+        "de": "گەشت، هۆتێل، جانتا، پاسپۆرت",
+        "en": "geşt, hotêl, canta, pasport",
+        "tr": "geşt, hotêl, canta, pasport",
+        "fa": "گەشت، هۆتێل، جانتا، پاسپۆرت",
+        "fa_hawar": "geşt, hotêl, canta, pasport"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u14-l02-v1",
+        "s-u14-l02-v2",
+        "s-u14-l02-v3",
+        "s-u14-l02-v4",
+        "s-u14-l02-v5",
+        "s-u14-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u14-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u14-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "گەشت",
+            "hawar": "geşt"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„گەشت“ (geşt) bedeutet „Reise / Ausflug“.",
+            "en": "“گەشت” (geşt) means “trip / journey”.",
+            "tr": "“گەشت” (geşt) “seyahat / gezi” demektir.",
+            "fa": "«گەشت» به معنی «سفر» است.",
+            "fa_hawar": "«geşt» be ma’nî-ye «safar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Reise / Ausflug",
+                "en": "trip / journey",
+                "tr": "seyahat / gezi",
+                "fa": "سفر",
+                "fa_hawar": "safar"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Hotel",
+                "en": "hotel",
+                "tr": "otel",
+                "fa": "هتل",
+                "fa_hawar": "hotel"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Tasche / Koffer",
+                "en": "bag / suitcase",
+                "tr": "çanta / bavul",
+                "fa": "چمدان",
+                "fa_hawar": "çamedân"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u14-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u14-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u14_l02_w02.mp3",
+            "ttsFallbackText": "hotêl",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "هۆتێل",
+            "hawar": "hotêl"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„هۆتێل“ (hotêl) bedeutet „Hotel“.",
+            "en": "“هۆتێل” (hotêl) means “hotel”.",
+            "tr": "“هۆتێل” (hotêl) “otel” demektir.",
+            "fa": "«هۆتێل» به معنی «هتل» است.",
+            "fa_hawar": "«hotêl» be ma’nî-ye «hotel» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "هۆتێل",
+                "hawar": "hotêl"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "جانتا",
+                "hawar": "canta"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "پاسپۆرت",
+                "hawar": "pasport"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u14-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u14-l02-v1",
+            "s-u14-l02-v2",
+            "s-u14-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„گەشت“ (geşt) bedeutet „Reise / Ausflug“.",
+            "en": "“گەشت” (geşt) means “trip / journey”.",
+            "tr": "“گەشت” (geşt) “seyahat / gezi” demektir.",
+            "fa": "«گەشت» به معنی «سفر» است.",
+            "fa_hawar": "«geşt» be ma’nî-ye «safar» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "گەشت",
+                "hawar": "geşt"
+              },
+              "translation": {
+                "de": "Reise / Ausflug",
+                "en": "trip / journey",
+                "tr": "seyahat / gezi",
+                "fa": "سفر",
+                "fa_hawar": "safar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "هۆتێل",
+                "hawar": "hotêl"
+              },
+              "translation": {
+                "de": "Hotel",
+                "en": "hotel",
+                "tr": "otel",
+                "fa": "هتل",
+                "fa_hawar": "hotel"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "جانتا",
+                "hawar": "canta"
+              },
+              "translation": {
+                "de": "Tasche / Koffer",
+                "en": "bag / suitcase",
+                "tr": "çanta / bavul",
+                "fa": "چمدان",
+                "fa_hawar": "çamedân"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u14-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l02-v3"
+          ],
+          "promptText": {
+            "de": "Tasche / Koffer",
+            "en": "bag / suitcase",
+            "tr": "çanta / bavul",
+            "fa": "چمدان",
+            "fa_hawar": "çamedân"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„جانتا“ (canta) bedeutet „Tasche / Koffer“.",
+            "en": "“جانتا” (canta) means “bag / suitcase”.",
+            "tr": "“جانتا” (canta) “çanta / bavul” demektir.",
+            "fa": "«جانتا» به معنی «چمدان» است.",
+            "fa_hawar": "«canta» be ma’nî-ye «çamedân» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "جانتا"
+            ],
+            "hawar": [
+              "canta"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u14-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "پاسپۆرت",
+            "hawar": "pasport"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„پاسپۆرت“ (pasport) bedeutet „Reisepass“.",
+            "en": "“پاسپۆرت” (pasport) means “passport”.",
+            "tr": "“پاسپۆرت” (pasport) “pasaport” demektir.",
+            "fa": "«پاسپۆرت» به معنی «گذرنامه» است.",
+            "fa_hawar": "«pasport» be ma’nî-ye «gozarnâme» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ankommen",
+                "en": "to arrive",
+                "tr": "varmak",
+                "fa": "رسیدن",
+                "fa_hawar": "resîdan"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Reisepass",
+                "en": "passport",
+                "tr": "pasaport",
+                "fa": "گذرنامه",
+                "fa_hawar": "gozarnâme"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Reise / Ausflug",
+                "en": "trip / journey",
+                "tr": "seyahat / gezi",
+                "fa": "سفر",
+                "fa_hawar": "safar"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u14-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u14-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u14_l02_w05.mp3",
+            "ttsFallbackText": "geyîştin",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "گەیشتن",
+            "hawar": "geyîştin"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„گەیشتن“ (geyîştin) bedeutet „ankommen“.",
+            "en": "“گەیشتن” (geyîştin) means “to arrive”.",
+            "tr": "“گەیشتن” (geyîştin) “varmak” demektir.",
+            "fa": "«گەیشتن» به معنی «رسیدن» است.",
+            "fa_hawar": "«geyîştin» be ma’nî-ye «resîdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "پاسپۆرت",
+                "hawar": "pasport"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دوورە",
+                "hawar": "dûre"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "گەیشتن",
+                "hawar": "geyîştin"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u14-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u14-l02-v4",
+            "s-u14-l02-v5",
+            "s-u14-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„گەیشتن“ (geyîştin) bedeutet „ankommen“.",
+            "en": "“گەیشتن” (geyîştin) means “to arrive”.",
+            "tr": "“گەیشتن” (geyîştin) “varmak” demektir.",
+            "fa": "«گەیشتن» به معنی «رسیدن» است.",
+            "fa_hawar": "«geyîştin» be ma’nî-ye «resîdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "پاسپۆرت",
+                "hawar": "pasport"
+              },
+              "translation": {
+                "de": "Reisepass",
+                "en": "passport",
+                "tr": "pasaport",
+                "fa": "گذرنامه",
+                "fa_hawar": "gozarnâme"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "گەیشتن",
+                "hawar": "geyîştin"
+              },
+              "translation": {
+                "de": "ankommen",
+                "en": "to arrive",
+                "tr": "varmak",
+                "fa": "رسیدن",
+                "fa_hawar": "resîdan"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دوورە",
+                "hawar": "dûre"
+              },
+              "translation": {
+                "de": "es ist weit",
+                "en": "it is far",
+                "tr": "uzak",
+                "fa": "دور است",
+                "fa_hawar": "dûr ast"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u14-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u14-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wo ist das Hotel?",
+            "en": "Where is the hotel?",
+            "tr": "Otel nerede?",
+            "fa": "هتل کجاست؟",
+            "fa_hawar": "Hotel kocâst?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„هۆتێل لە کوێیە؟“ = Wo ist das Hotel?",
+            "en": "“هۆتێل لە کوێیە؟” = Where is the hotel?",
+            "tr": "“هۆتێل لە کوێیە؟” = Otel nerede?",
+            "fa": "«هۆتێل لە کوێیە؟» یعنی هتل کجاست؟",
+            "fa_hawar": "«Hotêl le kwêye?» ya’nî hotel kocâst?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "هۆتێل",
+              "لە کوێیە"
+            ],
+            "hawar": [
+              "Hotêl",
+              "le kwêye"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "جانتا",
+              "گەشت"
+            ],
+            "hawar": [
+              "canta",
+              "geşt"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l02-v6"
+          ],
+          "promptText": {
+            "de": "es ist weit",
+            "en": "it is far",
+            "tr": "uzak",
+            "fa": "دور است",
+            "fa_hawar": "dûr ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دوورە“ (dûre) bedeutet „es ist weit“.",
+            "en": "“دوورە” (dûre) means “it is far”.",
+            "tr": "“دوورە” (dûre) “uzak” demektir.",
+            "fa": "«دوورە» به معنی «دور است» است.",
+            "fa_hawar": "«dûre» be ma’nî-ye «dûr ast» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دوورە"
+            ],
+            "hawar": [
+              "dûre"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l02-v2"
+          ],
+          "promptText": {
+            "de": "Hotel",
+            "en": "hotel",
+            "tr": "otel",
+            "fa": "هتل",
+            "fa_hawar": "hotel"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„هۆتێل“ (hotêl) bedeutet „Hotel“.",
+            "en": "“هۆتێل” (hotêl) means “hotel”.",
+            "tr": "“هۆتێل” (hotêl) “otel” demektir.",
+            "fa": "«هۆتێل» به معنی «هتل» است.",
+            "fa_hawar": "«hotêl» be ma’nî-ye «hotel» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "هۆتێل"
+            ],
+            "hawar": [
+              "hotêl"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u14-l3",
+      "unitId": "s-u14",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u14-l01-v1",
+        "s-u14-l01-v3",
+        "s-u14-l01-v6",
+        "s-u14-l02-v1",
+        "s-u14-l02-v3",
+        "s-u14-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u14-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u14-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "ئۆتۆمبێل",
+            "hawar": "otombîl"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„ئۆتۆمبێل“ (otombîl) bedeutet „Auto“.",
+            "en": "“ئۆتۆمبێل” (otombîl) means “car”.",
+            "tr": "“ئۆتۆمبێل” (otombîl) “araba / otomobil” demektir.",
+            "fa": "«ئۆتۆمبێل» به معنی «خودرو» است.",
+            "fa_hawar": "«otombîl» be ma’nî-ye «xodrow» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Auto",
+                "en": "car",
+                "tr": "araba / otomobil",
+                "fa": "خودرو",
+                "fa_hawar": "xodrow"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Zug",
+                "en": "train",
+                "tr": "tren",
+                "fa": "قطار",
+                "fa_hawar": "qatâr"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Straße / Weg",
+                "en": "road / way",
+                "tr": "yol",
+                "fa": "راه",
+                "fa_hawar": "râh"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u14-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u14-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u14_l01_w03.mp3",
+            "ttsFallbackText": "şemendefer",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "شەمەندەفەر",
+            "hawar": "şemendefer"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„شەمەندەفەر“ (şemendefer) bedeutet „Zug“.",
+            "en": "“شەمەندەفەر” (şemendefer) means “train”.",
+            "tr": "“شەمەندەفەر” (şemendefer) “tren” demektir.",
+            "fa": "«شەمەندەفەر» به معنی «قطار» است.",
+            "fa_hawar": "«şemendefer» be ma’nî-ye «qatâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "شەمەندەفەر",
+                "hawar": "şemendefer"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "ڕێگا",
+                "hawar": "rêga"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "گەشت",
+                "hawar": "geşt"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u14-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u14-l01-v1",
+            "s-u14-l01-v3",
+            "s-u14-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„ئۆتۆمبێل“ (otombîl) bedeutet „Auto“.",
+            "en": "“ئۆتۆمبێل” (otombîl) means “car”.",
+            "tr": "“ئۆتۆمبێل” (otombîl) “araba / otomobil” demektir.",
+            "fa": "«ئۆتۆمبێل» به معنی «خودرو» است.",
+            "fa_hawar": "«otombîl» be ma’nî-ye «xodrow» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "ئۆتۆمبێل",
+                "hawar": "otombîl"
+              },
+              "translation": {
+                "de": "Auto",
+                "en": "car",
+                "tr": "araba / otomobil",
+                "fa": "خودرو",
+                "fa_hawar": "xodrow"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "شەمەندەفەر",
+                "hawar": "şemendefer"
+              },
+              "translation": {
+                "de": "Zug",
+                "en": "train",
+                "tr": "tren",
+                "fa": "قطار",
+                "fa_hawar": "qatâr"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "ڕێگا",
+                "hawar": "rêga"
+              },
+              "translation": {
+                "de": "Straße / Weg",
+                "en": "road / way",
+                "tr": "yol",
+                "fa": "راه",
+                "fa_hawar": "râh"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u14-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l01-v6"
+          ],
+          "promptText": {
+            "de": "Straße / Weg",
+            "en": "road / way",
+            "tr": "yol",
+            "fa": "راه",
+            "fa_hawar": "râh"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„ڕێگا“ (rêga) bedeutet „Straße / Weg“.",
+            "en": "“ڕێگا” (rêga) means “road / way”.",
+            "tr": "“ڕێگا” (rêga) “yol” demektir.",
+            "fa": "«ڕێگا» به معنی «راه» است.",
+            "fa_hawar": "«rêga» be ma’nî-ye «râh» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "ڕێگا"
+            ],
+            "hawar": [
+              "rêga"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u14-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "گەشت",
+            "hawar": "geşt"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„گەشت“ (geşt) bedeutet „Reise / Ausflug“.",
+            "en": "“گەشت” (geşt) means “trip / journey”.",
+            "tr": "“گەشت” (geşt) “seyahat / gezi” demektir.",
+            "fa": "«گەشت» به معنی «سفر» است.",
+            "fa_hawar": "«geşt» be ma’nî-ye «safar» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Tasche / Koffer",
+                "en": "bag / suitcase",
+                "tr": "çanta / bavul",
+                "fa": "چمدان",
+                "fa_hawar": "çamedân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Reise / Ausflug",
+                "en": "trip / journey",
+                "tr": "seyahat / gezi",
+                "fa": "سفر",
+                "fa_hawar": "safar"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Auto",
+                "en": "car",
+                "tr": "araba / otomobil",
+                "fa": "خودرو",
+                "fa_hawar": "xodrow"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u14-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u14-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u14_l02_w03.mp3",
+            "ttsFallbackText": "canta",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "جانتا",
+            "hawar": "canta"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„جانتا“ (canta) bedeutet „Tasche / Koffer“.",
+            "en": "“جانتا” (canta) means “bag / suitcase”.",
+            "tr": "“جانتا” (canta) “çanta / bavul” demektir.",
+            "fa": "«جانتا» به معنی «چمدان» است.",
+            "fa_hawar": "«canta» be ma’nî-ye «çamedân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "گەشت",
+                "hawar": "geşt"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "گەیشتن",
+                "hawar": "geyîştin"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "جانتا",
+                "hawar": "canta"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u14-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u14-l02-v1",
+            "s-u14-l02-v3",
+            "s-u14-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„جانتا“ (canta) bedeutet „Tasche / Koffer“.",
+            "en": "“جانتا” (canta) means “bag / suitcase”.",
+            "tr": "“جانتا” (canta) “çanta / bavul” demektir.",
+            "fa": "«جانتا» به معنی «چمدان» است.",
+            "fa_hawar": "«canta» be ma’nî-ye «çamedân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "گەشت",
+                "hawar": "geşt"
+              },
+              "translation": {
+                "de": "Reise / Ausflug",
+                "en": "trip / journey",
+                "tr": "seyahat / gezi",
+                "fa": "سفر",
+                "fa_hawar": "safar"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "جانتا",
+                "hawar": "canta"
+              },
+              "translation": {
+                "de": "Tasche / Koffer",
+                "en": "bag / suitcase",
+                "tr": "çanta / bavul",
+                "fa": "چمدان",
+                "fa_hawar": "çamedân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "گەیشتن",
+                "hawar": "geyîştin"
+              },
+              "translation": {
+                "de": "ankommen",
+                "en": "to arrive",
+                "tr": "varmak",
+                "fa": "رسیدن",
+                "fa_hawar": "resîdan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u14-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u14-l02-v1"
+          ],
+          "promptText": {
+            "de": "Wo ist das Hotel?",
+            "en": "Where is the hotel?",
+            "tr": "Otel nerede?",
+            "fa": "هتل کجاست؟",
+            "fa_hawar": "Hotel kocâst?"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„هۆتێل لە کوێیە؟“ = Wo ist das Hotel?",
+            "en": "“هۆتێل لە کوێیە؟” = Where is the hotel?",
+            "tr": "“هۆتێل لە کوێیە؟” = Otel nerede?",
+            "fa": "«هۆتێل لە کوێیە؟» یعنی هتل کجاست؟",
+            "fa_hawar": "«Hotêl le kwêye?» ya’nî hotel kocâst?"
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "هۆتێل",
+              "لە کوێیە"
+            ],
+            "hawar": [
+              "Hotêl",
+              "le kwêye"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "جانتا",
+              "گەشت"
+            ],
+            "hawar": [
+              "canta",
+              "geşt"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l02-v5"
+          ],
+          "promptText": {
+            "de": "ankommen",
+            "en": "to arrive",
+            "tr": "varmak",
+            "fa": "رسیدن",
+            "fa_hawar": "resîdan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„گەیشتن“ (geyîştin) bedeutet „ankommen“.",
+            "en": "“گەیشتن” (geyîştin) means “to arrive”.",
+            "tr": "“گەیشتن” (geyîştin) “varmak” demektir.",
+            "fa": "«گەیشتن» به معنی «رسیدن» است.",
+            "fa_hawar": "«geyîştin» be ma’nî-ye «resîdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "گەیشتن"
+            ],
+            "hawar": [
+              "geyîştin"
+            ]
+          }
+        },
+        {
+          "id": "s-u14-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u14-l01-v3"
+          ],
+          "promptText": {
+            "de": "Zug",
+            "en": "train",
+            "tr": "tren",
+            "fa": "قطار",
+            "fa_hawar": "qatâr"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„شەمەندەفەر“ (şemendefer) bedeutet „Zug“.",
+            "en": "“شەمەندەفەر” (şemendefer) means “train”.",
+            "tr": "“شەمەندەفەر” (şemendefer) “tren” demektir.",
+            "fa": "«شەمەندەفەر» به معنی «قطار» است.",
+            "fa_hawar": "«şemendefer» be ma’nî-ye «qatâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "شەمەندەفەر"
+            ],
+            "hawar": [
+              "şemendefer"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

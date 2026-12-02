@@ -1,3 +1,4 @@
+import { SoundManager } from '../services/soundManager';
 import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
@@ -8,15 +9,18 @@ import { MultipleChoiceView } from '../components/exercises/MultipleChoiceView';
 import { PairMatchView } from '../components/exercises/PairMatchView';
 import { WordTilesView } from '../components/exercises/WordTilesView';
 import { EvaluationResult, UserExerciseSubmission, evaluateExercise } from '../engine/evaluator';
-import { getTextDirection, isRtlScript } from '../engine/unicode';
+import {
+  getTextDirection,
+  isRtlScript,
+  getLocalizedText,
+  selectKurdishText,
+  getSourceDirection,
+  isSourceRtl,
+} from '../engine/unicode';
 import { stopKurdishAudio } from '../services/audioPlayer';
 import { useAppStore } from '../store/useAppStore';
-import {
-  DIALECT_THEMES,
-  UI_COLORS,
-  getKurdishFontFamily,
-  getLatinFontFamily,
-} from '../theme/dialects';
+import { getKurdishFontFamily, getLatinFontFamily } from '../theme/dialects';
+import { useAppTheme } from '../theme/useTheme';
 import { Exercise, Lesson } from '../types/content';
 
 interface LessonPlayerScreenProps {
@@ -30,6 +34,7 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
     activeDialect,
     soraniScript,
     sourceLanguage,
+    persianScript,
     fontScale,
     hearts,
     loseHeart,
@@ -37,7 +42,7 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
     completeLesson,
   } = useAppStore();
 
-  const theme = DIALECT_THEMES[activeDialect];
+  const { tokens } = useAppTheme();
 
   const [queue, setQueue] = useState<Exercise[]>(() => [...lesson.exercises]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -54,6 +59,11 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
 
   const [evalResult, setEvalResult] = useState<EvaluationResult | null>(null);
   const [isFinished, setIsFinished] = useState(false);
+  const [showReadingTranslation, setShowReadingTranslation] = useState(false);
+
+  const srcRtl = isSourceRtl(sourceLanguage, persianScript);
+  const srcDir = getSourceDirection(sourceLanguage, persianScript);
+  const kurdishDir = getTextDirection(activeDialect, soraniScript);
 
   const currentExercise = queue[currentIndex];
 
@@ -108,9 +118,13 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
       dialect: activeDialect,
       soraniScript,
       sourceLanguage,
+      persianScript,
     });
 
     const isFirstAttempt = !answeredIds.includes(currentExercise.id);
+    if (result.isCorrect) {
+      SoundManager.playCorrect().catch(() => {});
+    }
     if (isFirstAttempt) {
       setAnsweredIds((prev) => [...prev, currentExercise.id]);
       if (result.isCorrect) {
@@ -119,6 +133,7 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
     }
 
     if (!result.isCorrect) {
+      SoundManager.playIncorrect().catch(() => {});
       loseHeart();
       recordExerciseMistake(currentExercise.vocabIds, activeDialect);
       if (!requeuedIds.includes(currentExercise.id)) {
@@ -162,24 +177,24 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
       (firstPassCorrectCount / Math.max(1, lesson.exercises.length)) * 100
     );
     return (
-      <View style={styles.summaryWrapper}>
-        <View style={[styles.summaryCard, { borderColor: theme.primary }]}>
+      <View style={[styles.summaryWrapper, { backgroundColor: tokens.background }]}>
+        <View style={[styles.summaryCard, { backgroundColor: tokens.surface, borderColor: tokens.green }]}>
           <Text style={styles.summaryEmoji}>🎉</Text>
-          <Text style={[styles.summaryTitle, { fontSize: 24 * fontScale }]}>
+          <Text style={[styles.summaryTitle, { color: tokens.textPrimary, fontSize: 24 * fontScale }]}>
             {t('lesson.completedTitle')}
           </Text>
-          <Text style={[styles.summarySub, { fontSize: 15 * fontScale }]}>
+          <Text style={[styles.summarySub, { color: tokens.textSecondary, fontSize: 15 * fontScale }]}>
             {t('lesson.completedSubtitle')}
           </Text>
 
           <View style={styles.summaryStats}>
-            <View style={[styles.statPill, { backgroundColor: UI_COLORS.warningBg }]}>
-              <Text style={[styles.statPillText, { color: UI_COLORS.xp }]}>
+            <View style={[styles.statPill, { backgroundColor: tokens.goldContainer }]}>
+              <Text style={[styles.statPillText, { color: tokens.gold }]}>
                 {t('lesson.earnedXp', { xp: lesson.xpReward })}
               </Text>
             </View>
-            <View style={[styles.statPill, { backgroundColor: UI_COLORS.successBg }]}>
-              <Text style={[styles.statPillText, { color: UI_COLORS.success }]}>
+            <View style={[styles.statPill, { backgroundColor: tokens.greenContainer }]}>
+              <Text style={[styles.statPillText, { color: tokens.green }]}>
                 {t('lesson.accuracy', { percent: accuracy })}
               </Text>
             </View>
@@ -187,9 +202,9 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
 
           <Pressable
             onPress={onExit}
-            style={[styles.primaryBtn, { backgroundColor: theme.primary }]}
+            style={[styles.primaryBtn, { backgroundColor: tokens.green, borderBottomWidth: 3, borderBottomColor: tokens.greenPressed }]}
           >
-            <Text style={styles.primaryBtnText}>{t('lesson.backToPath')}</Text>
+            <Text style={[styles.primaryBtnText, { color: tokens.onGreen }]}>{t('lesson.backToPath')}</Text>
           </Pressable>
         </View>
       </View>
@@ -205,8 +220,8 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
     isRtlScript(activeDialect, soraniScript);
 
   return (
-    <View style={styles.screen}>
-      <View style={styles.header}>
+    <View style={[styles.screen, { backgroundColor: tokens.background }]}>
+      <View style={[styles.header, { backgroundColor: tokens.surface, borderBottomColor: tokens.border, borderBottomWidth: 1 }]}>
         <Pressable
           onPress={() => {
             stopKurdishAudio();
@@ -214,28 +229,87 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
           }}
           style={styles.quitBtn}
         >
-          <Text style={styles.quitBtnText}>✕</Text>
+          <Text style={[styles.quitBtnText, { color: tokens.textSecondary }]}>✕</Text>
         </Pressable>
 
-        <View style={styles.progressTrack}>
+        <View style={[styles.progressTrack, { backgroundColor: tokens.surfaceElevated }]}>
           <View
             style={[
               styles.progressFill,
-              { width: `${Math.round(progressRatio * 100)}%`, backgroundColor: theme.primary },
+              { width: `${Math.round(progressRatio * 100)}%`, backgroundColor: tokens.green },
             ]}
           />
         </View>
 
-        <Text style={styles.heartsText}>♥ {hearts}</Text>
+        <Text style={[styles.heartsText, { color: tokens.redText }]}>♥ {hearts}</Text>
       </View>
 
       {isRetryItem && (
-        <View style={styles.retryBanner}>
-          <Text style={styles.retryBannerText}>↻ {t('lesson.retryMistakesIntro')}</Text>
+        <View style={[styles.retryBanner, { backgroundColor: tokens.goldContainer }]}>
+          <Text style={[styles.retryBannerText, { color: tokens.gold }]}>↻ {t('lesson.retryMistakesIntro')}</Text>
         </View>
       )}
 
       <ScrollView contentContainerStyle={styles.body} keyboardShouldPersistTaps="handled">
+        {lesson.readingText && (
+          <View
+            style={[
+              styles.readingCard,
+              { backgroundColor: tokens.surface, borderColor: tokens.gold },
+            ]}
+          >
+            <View style={styles.readingHeader}>
+              <Text
+                style={[
+                  styles.readingTitle,
+                  { color: tokens.gold, fontSize: 14 * fontScale, writingDirection: srcDir },
+                ]}
+              >
+                📖{' '}
+                {lesson.readingText.title
+                  ? getLocalizedText(lesson.readingText.title, sourceLanguage, persianScript)
+                  : 'Kultur-Lesetext'}
+              </Text>
+              <Pressable
+                onPress={() => setShowReadingTranslation((v) => !v)}
+                style={[styles.toggleTransBtn, { backgroundColor: tokens.surfaceElevated, borderColor: tokens.border }]}
+              >
+                <Text style={{ color: tokens.textSecondary, fontSize: 11 * fontScale, fontFamily: getLatinFontFamily(true) }}>
+                  {showReadingTranslation ? '▲' : '▼ Übersetzung'}
+                </Text>
+              </Pressable>
+            </View>
+            {lesson.readingText.lines.map((line, i) => (
+              <View key={i} style={styles.readingLineBlock}>
+                <Text
+                  style={{
+                    color: tokens.textPrimary,
+                    fontSize: (kurdishDir === 'rtl' ? 19 : 16) * fontScale,
+                    fontFamily: getKurdishFontFamily(activeDialect, soraniScript, false),
+                    writingDirection: kurdishDir,
+                    textAlign: kurdishDir === 'rtl' ? 'right' : 'left',
+                  }}
+                >
+                  {selectKurdishText(line.text, activeDialect, soraniScript)}
+                </Text>
+                {showReadingTranslation && (
+                  <Text
+                    style={{
+                      color: tokens.textSecondary,
+                      fontSize: 13 * fontScale,
+                      fontFamily: getLatinFontFamily(false),
+                      writingDirection: srcDir,
+                      textAlign: srcRtl ? 'right' : 'left',
+                    }}
+                  >
+                    {getLocalizedText(line.translation, sourceLanguage, persianScript)}
+                  </Text>
+                )}
+              </View>
+            ))}
+          </View>
+        )}
+
         {currentExercise?.type === 'multiple_choice' && (
           <MultipleChoiceView
             exercise={currentExercise}
@@ -321,8 +395,9 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
       <View
         style={[
           styles.footer,
-          evalResult?.isCorrect === true && { backgroundColor: UI_COLORS.successBg },
-          evalResult?.isCorrect === false && { backgroundColor: UI_COLORS.errorBg },
+          { backgroundColor: tokens.surface, borderTopColor: tokens.border },
+          evalResult?.isCorrect === true && { backgroundColor: tokens.greenContainer },
+          evalResult?.isCorrect === false && { backgroundColor: tokens.redContainer },
         ]}
       >
         {evalResult && currentExercise && (
@@ -331,7 +406,7 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
               style={[
                 styles.feedbackTitle,
                 {
-                  color: evalResult.isCorrect ? UI_COLORS.success : UI_COLORS.error,
+                  color: evalResult.isCorrect ? tokens.green : tokens.redText,
                   fontSize: 17 * fontScale,
                 },
               ]}
@@ -340,13 +415,13 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
             </Text>
 
             {!evalResult.isCorrect && evalResult.almostMatchHint === 'diacritics' && (
-              <Text style={[styles.hintNote, { fontSize: 13 * fontScale }]}>
+              <Text style={[styles.hintNote, { color: tokens.gold, fontSize: 13 * fontScale }]}>
                 {t('lesson.almostDiacritics')}
               </Text>
             )}
 
             {!evalResult.isCorrect && evalResult.expectedAnswerDisplay !== '' && (
-              <Text style={[styles.solutionText, { fontSize: 14 * fontScale }]}>
+              <Text style={[styles.solutionText, { color: tokens.textPrimary, fontSize: 14 * fontScale }]}>
                 {t('lesson.correctSolution')}{' '}
                 <Text
                   style={{
@@ -361,8 +436,8 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
               </Text>
             )}
 
-            <Text style={[styles.explanationText, { fontSize: 13 * fontScale }]}>
-              {currentExercise.explanation[sourceLanguage]}
+            <Text style={[styles.explanationText, { color: tokens.textSecondary, fontSize: 13 * fontScale }]}>
+              {getLocalizedText(currentExercise.explanation, sourceLanguage, persianScript)}
             </Text>
           </View>
         )}
@@ -373,10 +448,14 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
             onPress={handleCheck}
             style={[
               styles.primaryBtn,
-              { backgroundColor: canCheck ? theme.primary : UI_COLORS.locked },
+              {
+                backgroundColor: canCheck ? tokens.green : tokens.surfaceElevated,
+                borderBottomWidth: canCheck ? 3 : 0,
+                borderBottomColor: tokens.greenPressed,
+              },
             ]}
           >
-            <Text style={styles.primaryBtnText}>{t('lesson.check')}</Text>
+            <Text style={[styles.primaryBtnText, { color: canCheck ? tokens.onGreen : tokens.textDisabled }]}>{t('lesson.check')}</Text>
           </Pressable>
         ) : (
           <Pressable
@@ -384,11 +463,13 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
             style={[
               styles.primaryBtn,
               {
-                backgroundColor: evalResult.isCorrect ? UI_COLORS.success : UI_COLORS.error,
+                backgroundColor: evalResult.isCorrect ? tokens.green : tokens.red,
+                borderBottomWidth: 3,
+                borderBottomColor: evalResult.isCorrect ? tokens.greenPressed : tokens.redPressed,
               },
             ]}
           >
-            <Text style={styles.primaryBtnText}>{t('lesson.continue')}</Text>
+            <Text style={[styles.primaryBtnText, { color: evalResult.isCorrect ? tokens.onGreen : tokens.onRed }]}>{t('lesson.continue')}</Text>
           </Pressable>
         )}
       </View>
@@ -399,30 +480,26 @@ export const LessonPlayerScreen: React.FC<LessonPlayerScreenProps> = ({ lesson, 
 const styles = StyleSheet.create({
   screen: {
     flex: 1,
-    backgroundColor: UI_COLORS.bg,
-  },
+      },
   header: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 12,
     paddingHorizontal: 16,
     paddingVertical: 14,
-    backgroundColor: UI_COLORS.card,
-  },
+      },
   quitBtn: {
     padding: 6,
   },
   quitBtnText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 18,
-    color: UI_COLORS.textMuted,
-  },
+      },
   progressTrack: {
     flex: 1,
     height: 12,
     borderRadius: 999,
-    backgroundColor: UI_COLORS.lockedBg,
-    overflow: 'hidden',
+        overflow: 'hidden',
   },
   progressFill: {
     height: '100%',
@@ -431,27 +508,48 @@ const styles = StyleSheet.create({
   heartsText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 16,
-    color: UI_COLORS.heart,
-  },
+      },
   retryBanner: {
-    backgroundColor: UI_COLORS.warningBg,
-    paddingHorizontal: 16,
+        paddingHorizontal: 16,
     paddingVertical: 8,
   },
   retryBannerText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 12,
-    color: UI_COLORS.warning,
-  },
+      },
   body: {
     padding: 18,
     paddingBottom: 28,
+    gap: 14,
+  },
+  readingCard: {
+    borderWidth: 1.5,
+    borderRadius: 16,
+    padding: 14,
+    gap: 8,
+  },
+  readingHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: 8,
+  },
+  readingTitle: {
+    fontFamily: getLatinFontFamily(true),
+    flex: 1,
+  },
+  toggleTransBtn: {
+    borderWidth: 1,
+    borderRadius: 8,
+    paddingHorizontal: 8,
+    paddingVertical: 4,
+  },
+  readingLineBlock: {
+    gap: 2,
   },
   footer: {
-    backgroundColor: UI_COLORS.card,
-    borderTopWidth: 1,
-    borderTopColor: UI_COLORS.border,
-    padding: 16,
+        borderTopWidth: 1,
+        padding: 16,
     gap: 12,
   },
   feedbackBlock: {
@@ -462,16 +560,13 @@ const styles = StyleSheet.create({
   },
   hintNote: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.warning,
-  },
+      },
   solutionText: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.text,
-  },
+      },
   explanationText: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
-  },
+      },
   primaryBtn: {
     borderRadius: 16,
     paddingVertical: 15,
@@ -480,16 +575,14 @@ const styles = StyleSheet.create({
   primaryBtnText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 16,
-    color: '#FFFFFF',
-  },
+      },
   summaryWrapper: {
     flex: 1,
     justifyContent: 'center',
     padding: 20,
   },
   summaryCard: {
-    backgroundColor: UI_COLORS.card,
-    borderWidth: 2,
+        borderWidth: 2,
     borderRadius: 24,
     padding: 24,
     alignItems: 'center',
@@ -500,13 +593,11 @@ const styles = StyleSheet.create({
   },
   summaryTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
-    textAlign: 'center',
+        textAlign: 'center',
   },
   summarySub: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
-    textAlign: 'center',
+        textAlign: 'center',
   },
   summaryStats: {
     flexDirection: 'row',
@@ -523,3 +614,4 @@ const styles = StyleSheet.create({
     fontSize: 15,
   },
 });
+

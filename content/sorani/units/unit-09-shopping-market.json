@@ -1,0 +1,1770 @@
+{
+  "id": "s-u9",
+  "courseId": "sorani-a1",
+  "order": 9,
+  "title": {
+    "de": "Einkaufen & Markt",
+    "en": "Shopping & Market",
+    "tr": "Alışveriş ve Pazar",
+    "fa": "خرید و بازار",
+    "fa_hawar": "Xarîd va bâzâr"
+  },
+  "description": {
+    "de": "Auf dem Basar einkaufen, Obst & Gemüse benennen und Wünsche äußern.",
+    "en": "Shop at the market, name fruit & vegetables, and state what you want.",
+    "tr": "Pazarda alışveriş yapma, meyve ve sebze isimleri, istek belirtme.",
+    "fa": "خرید در بازار، نام میوه‌ها و سبزیجات و گفتن خواسته‌ها به سورانی.",
+    "fa_hawar": "Xarîd dar bâzâr, nâm-e mîve-hâ va goftan-e xâste-hâ be Sorânî."
+  },
+  "icon": "basket",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: „دەمەوێ“ (ich möchte) & Verneinung „نا-“",
+      "en": "Grammar: “I want” & Negation",
+      "tr": "Dilbilgisi: İstemek ve Olumsuzluk",
+      "fa": "نکته دستوری: «دەمەوێ» و نفی با «نا-»",
+      "fa_hawar": "Nokte-ye dastûrî: «demewê» va nafy bâ «nâ-»"
+    },
+    "summary": {
+      "de": "„دەمەوێ“ bedeutet „ich möchte / ich will“, die Verneinung lautet „نامەوێ“ (ich möchte nicht). „تکایە“ (tikaye) heißt „bitte“.",
+      "en": "“دەمەوێ” means “I want”; negated it becomes “نامەوێ” (I do not want). Always add “تکایە” for “please”.",
+      "tr": "“دەمەوێ” “istiyorum”, olumsuz hali “نامەوێ” “istemiyorum” demektir. “تکایە” “lütfen” anlamındadır.",
+      "fa": "«دەمەوێ» یعنی «می‌خواهم» و صورت منفی آن «نامەوێ» است. «تکایە» یعنی «لطفاً».",
+      "fa_hawar": "«Demewê» ya’nî «mîxâham» va manfî-ye ân «namewê» ast. «Tikaye» ya’nî «lotfan»."
+    },
+    "reviewStatus": "unverified"
+  },
+  "lessons": [
+    {
+      "id": "s-u9-l1",
+      "unitId": "s-u9",
+      "order": 1,
+      "title": {
+        "de": "Auf dem Markt",
+        "en": "At the market",
+        "tr": "Pazarda",
+        "fa": "در بازار",
+        "fa_hawar": "Dar bâzâr"
+      },
+      "subtitle": {
+        "de": "بازاڕ، دوکان، کڕین، هەرزان، گران",
+        "en": "bazar, dukan, kirrîn, erzan, gran",
+        "tr": "bazar, dukan, kirrîn, erzan, gran",
+        "fa": "بازاڕ، دوکان، کڕین، هەرزان، گران",
+        "fa_hawar": "bazar, dukan, kirrîn, erzan, gran"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u09-l01-v1",
+        "s-u09-l01-v2",
+        "s-u09-l01-v3",
+        "s-u09-l01-v4",
+        "s-u09-l01-v5",
+        "s-u09-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u9-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u09-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "بازاڕ",
+            "hawar": "bazar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„بازاڕ“ (bazar) bedeutet „Markt / Basar“.",
+            "en": "“بازاڕ” (bazar) means “market / bazaar”.",
+            "tr": "“بازاڕ” (bazar) “pazar / çarşı” demektir.",
+            "fa": "«بازاڕ» به معنی «بازار» است.",
+            "fa_hawar": "«bazar» be ma’nî-ye «bâzâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Markt / Basar",
+                "en": "market / bazaar",
+                "tr": "pazar / çarşı",
+                "fa": "بازار",
+                "fa_hawar": "bâzâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Laden / Geschäft",
+                "en": "shop / store",
+                "tr": "dükkân / mağaza",
+                "fa": "مغازه",
+                "fa_hawar": "maqâze"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "kaufen",
+                "en": "to buy",
+                "tr": "satın almak",
+                "fa": "خریدن",
+                "fa_hawar": "xarîdan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u9-l1-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u09-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u09_l01_w02.mp3",
+            "ttsFallbackText": "dukan",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دوکان",
+            "hawar": "dukan"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دوکان“ (dukan) bedeutet „Laden / Geschäft“.",
+            "en": "“دوکان” (dukan) means “shop / store”.",
+            "tr": "“دوکان” (dukan) “dükkân / mağaza” demektir.",
+            "fa": "«دوکان» به معنی «مغازه» است.",
+            "fa_hawar": "«dukan» be ma’nî-ye «maqâze» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "دوکان",
+                "hawar": "dukan"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "کڕین",
+                "hawar": "kirrîn"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "هەرزان",
+                "hawar": "erzan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u9-l1-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u09-l01-v1",
+            "s-u09-l01-v2",
+            "s-u09-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بازاڕ“ (bazar) bedeutet „Markt / Basar“.",
+            "en": "“بازاڕ” (bazar) means “market / bazaar”.",
+            "tr": "“بازاڕ” (bazar) “pazar / çarşı” demektir.",
+            "fa": "«بازاڕ» به معنی «بازار» است.",
+            "fa_hawar": "«bazar» be ma’nî-ye «bâzâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بازاڕ",
+                "hawar": "bazar"
+              },
+              "translation": {
+                "de": "Markt / Basar",
+                "en": "market / bazaar",
+                "tr": "pazar / çarşı",
+                "fa": "بازار",
+                "fa_hawar": "bâzâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دوکان",
+                "hawar": "dukan"
+              },
+              "translation": {
+                "de": "Laden / Geschäft",
+                "en": "shop / store",
+                "tr": "dükkân / mağaza",
+                "fa": "مغازه",
+                "fa_hawar": "maqâze"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "کڕین",
+                "hawar": "kirrîn"
+              },
+              "translation": {
+                "de": "kaufen",
+                "en": "to buy",
+                "tr": "satın almak",
+                "fa": "خریدن",
+                "fa_hawar": "xarîdan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u9-l1-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l01-v3"
+          ],
+          "promptText": {
+            "de": "kaufen",
+            "en": "to buy",
+            "tr": "satın almak",
+            "fa": "خریدن",
+            "fa_hawar": "xarîdan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„کڕین“ (kirrîn) bedeutet „kaufen“.",
+            "en": "“کڕین” (kirrîn) means “to buy”.",
+            "tr": "“کڕین” (kirrîn) “satın almak” demektir.",
+            "fa": "«کڕین» به معنی «خریدن» است.",
+            "fa_hawar": "«kirrîn» be ma’nî-ye «xarîdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "کڕین"
+            ],
+            "hawar": [
+              "kirrîn"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l1-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u09-l01-v4"
+          ],
+          "promptText": {
+            "arabic": "هەرزان",
+            "hawar": "erzan"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„هەرزان“ (erzan) bedeutet „billig / günstig“.",
+            "en": "“هەرزان” (erzan) means “cheap”.",
+            "tr": "“هەرزان” (erzan) “ucuz” demektir.",
+            "fa": "«هەرزان» به معنی «ارزان» است.",
+            "fa_hawar": "«erzan» be ma’nî-ye «arzân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "teuer",
+                "en": "expensive",
+                "tr": "pahalı",
+                "fa": "گران",
+                "fa_hawar": "gerân"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "billig / günstig",
+                "en": "cheap",
+                "tr": "ucuz",
+                "fa": "ارزان",
+                "fa_hawar": "arzân"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Markt / Basar",
+                "en": "market / bazaar",
+                "tr": "pazar / çarşı",
+                "fa": "بازار",
+                "fa_hawar": "bâzâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u9-l1-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u09-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u09_l01_w05.mp3",
+            "ttsFallbackText": "gran",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "گران",
+            "hawar": "gran"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„گران“ (gran) bedeutet „teuer“.",
+            "en": "“گران” (gran) means “expensive”.",
+            "tr": "“گران” (gran) “pahalı” demektir.",
+            "fa": "«گران» به معنی «گران» است.",
+            "fa_hawar": "«gran» be ma’nî-ye «gerân» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "هەرزان",
+                "hawar": "erzan"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "تکایە",
+                "hawar": "tikaye"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "گران",
+                "hawar": "gran"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u9-l1-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u09-l01-v4",
+            "s-u09-l01-v5",
+            "s-u09-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„گران“ (gran) bedeutet „teuer“.",
+            "en": "“گران” (gran) means “expensive”.",
+            "tr": "“گران” (gran) “pahalı” demektir.",
+            "fa": "«گران» به معنی «گران» است.",
+            "fa_hawar": "«gran» be ma’nî-ye «gerân» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "هەرزان",
+                "hawar": "erzan"
+              },
+              "translation": {
+                "de": "billig / günstig",
+                "en": "cheap",
+                "tr": "ucuz",
+                "fa": "ارزان",
+                "fa_hawar": "arzân"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "گران",
+                "hawar": "gran"
+              },
+              "translation": {
+                "de": "teuer",
+                "en": "expensive",
+                "tr": "pahalı",
+                "fa": "گران",
+                "fa_hawar": "gerân"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "تکایە",
+                "hawar": "tikaye"
+              },
+              "translation": {
+                "de": "bitte",
+                "en": "please",
+                "tr": "lütfen",
+                "fa": "لطفاً",
+                "fa_hawar": "lotfan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u9-l1-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u09-l01-v1"
+          ],
+          "promptText": {
+            "de": "Dieser Laden ist günstig",
+            "en": "This shop is cheap",
+            "tr": "Bu dükkân ucuz",
+            "fa": "این مغازه ارزان است",
+            "fa_hawar": "În maqâze arzân ast"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„ئەم دوکانە هەرزانە“ = Dieser Laden ist günstig.",
+            "en": "“ئەم دوکانە هەرزانە” = This shop is cheap.",
+            "tr": "“ئەم دوکانە هەرزانە” = Bu dükkân ucuz.",
+            "fa": "«ئەم دوکانە هەرزانە» یعنی این مغازه ارزان است.",
+            "fa_hawar": "«Em dukane erzane» ya’nî în maqâze arzân ast."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "ئەم",
+              "دوکانە",
+              "هەرزانە"
+            ],
+            "hawar": [
+              "Em",
+              "dukane",
+              "erzane"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "گران",
+              "بازاڕ"
+            ],
+            "hawar": [
+              "gran",
+              "bazar"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l1-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l01-v6"
+          ],
+          "promptText": {
+            "de": "bitte",
+            "en": "please",
+            "tr": "lütfen",
+            "fa": "لطفاً",
+            "fa_hawar": "lotfan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„تکایە“ (tikaye) bedeutet „bitte“.",
+            "en": "“تکایە” (tikaye) means “please”.",
+            "tr": "“تکایە” (tikaye) “lütfen” demektir.",
+            "fa": "«تکایە» به معنی «لطفاً» است.",
+            "fa_hawar": "«tikaye» be ma’nî-ye «lotfan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "تکایە"
+            ],
+            "hawar": [
+              "tikaye"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l01-v2"
+          ],
+          "promptText": {
+            "de": "Laden / Geschäft",
+            "en": "shop / store",
+            "tr": "dükkân / mağaza",
+            "fa": "مغازه",
+            "fa_hawar": "maqâze"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دوکان“ (dukan) bedeutet „Laden / Geschäft“.",
+            "en": "“دوکان” (dukan) means “shop / store”.",
+            "tr": "“دوکان” (dukan) “dükkân / mağaza” demektir.",
+            "fa": "«دوکان» به معنی «مغازه» است.",
+            "fa_hawar": "«dukan» be ma’nî-ye «maqâze» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دوکان"
+            ],
+            "hawar": [
+              "dukan"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u9-l2",
+      "unitId": "s-u9",
+      "order": 2,
+      "title": {
+        "de": "Obst, Gemüse & Wünsche",
+        "en": "Fruit, Veggies & Wishes",
+        "tr": "Meyve, Sebze ve İstek",
+        "fa": "میوه، سبزی و خواسته",
+        "fa_hawar": "Mîve, sabzî va xâste"
+      },
+      "subtitle": {
+        "de": "میوە، تەماتە، گۆشت، دەمەوێ",
+        "en": "mîwe, temate, goşt, demewê",
+        "tr": "mîwe, temate, goşt, demewê",
+        "fa": "میوە، تەماتە، گۆشت، دەمەوێ",
+        "fa_hawar": "mîwe, temate, goşt, demewê"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "s-u09-l02-v1",
+        "s-u09-l02-v2",
+        "s-u09-l02-v3",
+        "s-u09-l02-v4",
+        "s-u09-l02-v5",
+        "s-u09-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u9-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u09-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "میوە",
+            "hawar": "mîwe"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„میوە“ (mîwe) bedeutet „Obst“.",
+            "en": "“میوە” (mîwe) means “fruit”.",
+            "tr": "“میوە” (mîwe) “meyve” demektir.",
+            "fa": "«میوە» به معنی «میوه» است.",
+            "fa_hawar": "«mîwe» be ma’nî-ye «mîve» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Obst",
+                "en": "fruit",
+                "tr": "meyve",
+                "fa": "میوه",
+                "fa_hawar": "mîve"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Gemüse",
+                "en": "vegetables",
+                "tr": "sebze",
+                "fa": "سبزیجات",
+                "fa_hawar": "sabzîcât"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Tomate",
+                "en": "tomato",
+                "tr": "domates",
+                "fa": "گوجه‌فرنگی",
+                "fa_hawar": "gocefarangî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u9-l2-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u09-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u09_l02_w02.mp3",
+            "ttsFallbackText": "sewze",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "سەوزە",
+            "hawar": "sewze"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„سەوزە“ (sewze) bedeutet „Gemüse“.",
+            "en": "“سەوزە” (sewze) means “vegetables”.",
+            "tr": "“سەوزە” (sewze) “sebze” demektir.",
+            "fa": "«سەوزە» به معنی «سبزیجات» است.",
+            "fa_hawar": "«sewze» be ma’nî-ye «sabzîcât» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "سەوزە",
+                "hawar": "sewze"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "تەماتە",
+                "hawar": "temate"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "گۆشت",
+                "hawar": "goşt"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u9-l2-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u09-l02-v1",
+            "s-u09-l02-v2",
+            "s-u09-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„میوە“ (mîwe) bedeutet „Obst“.",
+            "en": "“میوە” (mîwe) means “fruit”.",
+            "tr": "“میوە” (mîwe) “meyve” demektir.",
+            "fa": "«میوە» به معنی «میوه» است.",
+            "fa_hawar": "«mîwe» be ma’nî-ye «mîve» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "میوە",
+                "hawar": "mîwe"
+              },
+              "translation": {
+                "de": "Obst",
+                "en": "fruit",
+                "tr": "meyve",
+                "fa": "میوه",
+                "fa_hawar": "mîve"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "سەوزە",
+                "hawar": "sewze"
+              },
+              "translation": {
+                "de": "Gemüse",
+                "en": "vegetables",
+                "tr": "sebze",
+                "fa": "سبزیجات",
+                "fa_hawar": "sabzîcât"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "تەماتە",
+                "hawar": "temate"
+              },
+              "translation": {
+                "de": "Tomate",
+                "en": "tomato",
+                "tr": "domates",
+                "fa": "گوجه‌فرنگی",
+                "fa_hawar": "gocefarangî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u9-l2-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l02-v3"
+          ],
+          "promptText": {
+            "de": "Tomate",
+            "en": "tomato",
+            "tr": "domates",
+            "fa": "گوجه‌فرنگی",
+            "fa_hawar": "gocefarangî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„تەماتە“ (temate) bedeutet „Tomate“.",
+            "en": "“تەماتە” (temate) means “tomato”.",
+            "tr": "“تەماتە” (temate) “domates” demektir.",
+            "fa": "«تەماتە» به معنی «گوجه‌فرنگی» است.",
+            "fa_hawar": "«temate» be ma’nî-ye «gocefarangî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "تەماتە"
+            ],
+            "hawar": [
+              "temate"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l2-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u09-l02-v4"
+          ],
+          "promptText": {
+            "arabic": "گۆشت",
+            "hawar": "goşt"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„گۆشت“ (goşt) bedeutet „Fleisch“.",
+            "en": "“گۆشت” (goşt) means “meat”.",
+            "tr": "“گۆشت” (goşt) “et” demektir.",
+            "fa": "«گۆشت» به معنی «گوشت» است.",
+            "fa_hawar": "«goşt» be ma’nî-ye «gûşt» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "ich möchte",
+                "en": "I want",
+                "tr": "istiyorum",
+                "fa": "می‌خواهم",
+                "fa_hawar": "mîxâham"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Fleisch",
+                "en": "meat",
+                "tr": "et",
+                "fa": "گوشت",
+                "fa_hawar": "gûşt"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Obst",
+                "en": "fruit",
+                "tr": "meyve",
+                "fa": "میوه",
+                "fa_hawar": "mîve"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u9-l2-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u09-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u09_l02_w05.mp3",
+            "ttsFallbackText": "demewê",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "دەمەوێ",
+            "hawar": "demewê"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„دەمەوێ“ (demewê) bedeutet „ich möchte“.",
+            "en": "“دەمەوێ” (demewê) means “I want”.",
+            "tr": "“دەمەوێ” (demewê) “istiyorum” demektir.",
+            "fa": "«دەمەوێ» به معنی «می‌خواهم» است.",
+            "fa_hawar": "«demewê» be ma’nî-ye «mîxâham» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "گۆشت",
+                "hawar": "goşt"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "نامەوێ",
+                "hawar": "namewê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "دەمەوێ",
+                "hawar": "demewê"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u9-l2-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u09-l02-v4",
+            "s-u09-l02-v5",
+            "s-u09-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„دەمەوێ“ (demewê) bedeutet „ich möchte“.",
+            "en": "“دەمەوێ” (demewê) means “I want”.",
+            "tr": "“دەمەوێ” (demewê) “istiyorum” demektir.",
+            "fa": "«دەمەوێ» به معنی «می‌خواهم» است.",
+            "fa_hawar": "«demewê» be ma’nî-ye «mîxâham» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "گۆشت",
+                "hawar": "goşt"
+              },
+              "translation": {
+                "de": "Fleisch",
+                "en": "meat",
+                "tr": "et",
+                "fa": "گوشت",
+                "fa_hawar": "gûşt"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "دەمەوێ",
+                "hawar": "demewê"
+              },
+              "translation": {
+                "de": "ich möchte",
+                "en": "I want",
+                "tr": "istiyorum",
+                "fa": "می‌خواهم",
+                "fa_hawar": "mîxâham"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "نامەوێ",
+                "hawar": "namewê"
+              },
+              "translation": {
+                "de": "ich möchte nicht",
+                "en": "I do not want",
+                "tr": "istemiyorum",
+                "fa": "نمی‌خواهم",
+                "fa_hawar": "nemîxâham"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u9-l2-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u09-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich möchte Obst, bitte",
+            "en": "I want fruit, please",
+            "tr": "Meyve istiyorum, lütfen",
+            "fa": "لطفاً میوه می‌خواهم",
+            "fa_hawar": "Lotfan mîve mîxâham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„میوەم دەوێ، تکایە“ = Ich möchte Obst, bitte.",
+            "en": "“میوەم دەوێ، تکایە” = I want fruit, please.",
+            "tr": "“میوەم دەوێ، تکایە” = Lütfen meyve istiyorum.",
+            "fa": "«میوەم دەوێ، تکایە» یعنی لطفاً میوه می‌خواهم.",
+            "fa_hawar": "«Mîwem dewê, tikaye» ya’nî lotfan mîve mîxâham."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "میوەم",
+              "دەوێ،",
+              "تکایە"
+            ],
+            "hawar": [
+              "Mîwem",
+              "dewê,",
+              "tikaye"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "نامەوێ",
+              "گۆشت"
+            ],
+            "hawar": [
+              "namewê",
+              "goşt"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l2-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l02-v6"
+          ],
+          "promptText": {
+            "de": "ich möchte nicht",
+            "en": "I do not want",
+            "tr": "istemiyorum",
+            "fa": "نمی‌خواهم",
+            "fa_hawar": "nemîxâham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„نامەوێ“ (namewê) bedeutet „ich möchte nicht“.",
+            "en": "“نامەوێ” (namewê) means “I do not want”.",
+            "tr": "“نامەوێ” (namewê) “istemiyorum” demektir.",
+            "fa": "«نامەوێ» به معنی «نمی‌خواهم» است.",
+            "fa_hawar": "«namewê» be ma’nî-ye «nemîxâham» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "نامەوێ"
+            ],
+            "hawar": [
+              "namewê"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l02-v2"
+          ],
+          "promptText": {
+            "de": "Gemüse",
+            "en": "vegetables",
+            "tr": "sebze",
+            "fa": "سبزیجات",
+            "fa_hawar": "sabzîcât"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„سەوزە“ (sewze) bedeutet „Gemüse“.",
+            "en": "“سەوزە” (sewze) means “vegetables”.",
+            "tr": "“سەوزە” (sewze) “sebze” demektir.",
+            "fa": "«سەوزە» به معنی «سبزیجات» است.",
+            "fa_hawar": "«sewze» be ma’nî-ye «sabzîcât» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "سەوزە"
+            ],
+            "hawar": [
+              "sewze"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-u9-l3",
+      "unitId": "s-u9",
+      "order": 3,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Übungen zu allen Wörtern der Einheit",
+        "en": "Mixed practice with all words from this unit",
+        "tr": "Bu bölümdeki tüm kelimelerle karma alıştırma",
+        "fa": "تمرین ترکیبی همه واژه‌های این بخش",
+        "fa_hawar": "Tamrîn-e tarkîbî-ye hame-ye vâje-hâ-ye în baxş"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "s-u09-l01-v1",
+        "s-u09-l01-v3",
+        "s-u09-l01-v6",
+        "s-u09-l02-v1",
+        "s-u09-l02-v3",
+        "s-u09-l02-v5"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "s-u9-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u09-l01-v1"
+          ],
+          "promptText": {
+            "arabic": "بازاڕ",
+            "hawar": "bazar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„بازاڕ“ (bazar) bedeutet „Markt / Basar“.",
+            "en": "“بازاڕ” (bazar) means “market / bazaar”.",
+            "tr": "“بازاڕ” (bazar) “pazar / çarşı” demektir.",
+            "fa": "«بازاڕ» به معنی «بازار» است.",
+            "fa_hawar": "«bazar» be ma’nî-ye «bâzâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Markt / Basar",
+                "en": "market / bazaar",
+                "tr": "pazar / çarşı",
+                "fa": "بازار",
+                "fa_hawar": "bâzâr"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "kaufen",
+                "en": "to buy",
+                "tr": "satın almak",
+                "fa": "خریدن",
+                "fa_hawar": "xarîdan"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "bitte",
+                "en": "please",
+                "tr": "lütfen",
+                "fa": "لطفاً",
+                "fa_hawar": "lotfan"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u9-l3-e2",
+          "type": "listening",
+          "vocabIds": [
+            "s-u09-l01-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u09_l01_w03.mp3",
+            "ttsFallbackText": "kirrîn",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "کڕین",
+            "hawar": "kirrîn"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„کڕین“ (kirrîn) bedeutet „kaufen“.",
+            "en": "“کڕین” (kirrîn) means “to buy”.",
+            "tr": "“کڕین” (kirrîn) “satın almak” demektir.",
+            "fa": "«کڕین» به معنی «خریدن» است.",
+            "fa_hawar": "«kirrîn» be ma’nî-ye «xarîdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "کڕین",
+                "hawar": "kirrîn"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "تکایە",
+                "hawar": "tikaye"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "میوە",
+                "hawar": "mîwe"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "s-u9-l3-e3",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u09-l01-v1",
+            "s-u09-l01-v3",
+            "s-u09-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„بازاڕ“ (bazar) bedeutet „Markt / Basar“.",
+            "en": "“بازاڕ” (bazar) means “market / bazaar”.",
+            "tr": "“بازاڕ” (bazar) “pazar / çarşı” demektir.",
+            "fa": "«بازاڕ» به معنی «بازار» است.",
+            "fa_hawar": "«bazar» be ma’nî-ye «bâzâr» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "بازاڕ",
+                "hawar": "bazar"
+              },
+              "translation": {
+                "de": "Markt / Basar",
+                "en": "market / bazaar",
+                "tr": "pazar / çarşı",
+                "fa": "بازار",
+                "fa_hawar": "bâzâr"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "کڕین",
+                "hawar": "kirrîn"
+              },
+              "translation": {
+                "de": "kaufen",
+                "en": "to buy",
+                "tr": "satın almak",
+                "fa": "خریدن",
+                "fa_hawar": "xarîdan"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "تکایە",
+                "hawar": "tikaye"
+              },
+              "translation": {
+                "de": "bitte",
+                "en": "please",
+                "tr": "lütfen",
+                "fa": "لطفاً",
+                "fa_hawar": "lotfan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u9-l3-e4",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l01-v6"
+          ],
+          "promptText": {
+            "de": "bitte",
+            "en": "please",
+            "tr": "lütfen",
+            "fa": "لطفاً",
+            "fa_hawar": "lotfan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„تکایە“ (tikaye) bedeutet „bitte“.",
+            "en": "“تکایە” (tikaye) means “please”.",
+            "tr": "“تکایە” (tikaye) “lütfen” demektir.",
+            "fa": "«تکایە» به معنی «لطفاً» است.",
+            "fa_hawar": "«tikaye» be ma’nî-ye «lotfan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "تکایە"
+            ],
+            "hawar": [
+              "tikaye"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l3-e5",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "s-u09-l02-v1"
+          ],
+          "promptText": {
+            "arabic": "میوە",
+            "hawar": "mîwe"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„میوە“ (mîwe) bedeutet „Obst“.",
+            "en": "“میوە” (mîwe) means “fruit”.",
+            "tr": "“میوە” (mîwe) “meyve” demektir.",
+            "fa": "«میوە» به معنی «میوه» است.",
+            "fa_hawar": "«mîwe» be ma’nî-ye «mîve» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Tomate",
+                "en": "tomato",
+                "tr": "domates",
+                "fa": "گوجه‌فرنگی",
+                "fa_hawar": "gocefarangî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Obst",
+                "en": "fruit",
+                "tr": "meyve",
+                "fa": "میوه",
+                "fa_hawar": "mîve"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Markt / Basar",
+                "en": "market / bazaar",
+                "tr": "pazar / çarşı",
+                "fa": "بازار",
+                "fa_hawar": "bâzâr"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "s-u9-l3-e6",
+          "type": "listening",
+          "vocabIds": [
+            "s-u09-l02-v3"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "ckb_u09_l02_w03.mp3",
+            "ttsFallbackText": "temate",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Sorani (A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "arabic": "تەماتە",
+            "hawar": "temate"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„تەماتە“ (temate) bedeutet „Tomate“.",
+            "en": "“تەماتە” (temate) means “tomato”.",
+            "tr": "“تەماتە” (temate) “domates” demektir.",
+            "fa": "«تەماتە» به معنی «گوجه‌فرنگی» است.",
+            "fa_hawar": "«temate» be ma’nî-ye «gocefarangî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "arabic": "میوە",
+                "hawar": "mîwe"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "arabic": "دەمەوێ",
+                "hawar": "demewê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "arabic": "تەماتە",
+                "hawar": "temate"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "s-u9-l3-e7",
+          "type": "pair_match",
+          "vocabIds": [
+            "s-u09-l02-v1",
+            "s-u09-l02-v3",
+            "s-u09-l02-v5"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„تەماتە“ (temate) bedeutet „Tomate“.",
+            "en": "“تەماتە” (temate) means “tomato”.",
+            "tr": "“تەماتە” (temate) “domates” demektir.",
+            "fa": "«تەماتە» به معنی «گوجه‌فرنگی» است.",
+            "fa_hawar": "«temate» be ma’nî-ye «gocefarangî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "arabic": "میوە",
+                "hawar": "mîwe"
+              },
+              "translation": {
+                "de": "Obst",
+                "en": "fruit",
+                "tr": "meyve",
+                "fa": "میوه",
+                "fa_hawar": "mîve"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "arabic": "تەماتە",
+                "hawar": "temate"
+              },
+              "translation": {
+                "de": "Tomate",
+                "en": "tomato",
+                "tr": "domates",
+                "fa": "گوجه‌فرنگی",
+                "fa_hawar": "gocefarangî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "arabic": "دەمەوێ",
+                "hawar": "demewê"
+              },
+              "translation": {
+                "de": "ich möchte",
+                "en": "I want",
+                "tr": "istiyorum",
+                "fa": "می‌خواهم",
+                "fa_hawar": "mîxâham"
+              }
+            }
+          ]
+        },
+        {
+          "id": "s-u9-l3-e8",
+          "type": "word_tiles",
+          "vocabIds": [
+            "s-u09-l02-v1"
+          ],
+          "promptText": {
+            "de": "Ich möchte Obst, bitte",
+            "en": "I want fruit, please",
+            "tr": "Meyve istiyorum, lütfen",
+            "fa": "لطفاً میوه می‌خواهم",
+            "fa_hawar": "Lotfan mîve mîxâham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„میوەم دەوێ، تکایە“ = Ich möchte Obst, bitte.",
+            "en": "“میوەم دەوێ، تکایە” = I want fruit, please.",
+            "tr": "“میوەم دەوێ، تکایە” = Lütfen meyve istiyorum.",
+            "fa": "«میوەم دەوێ، تکایە» یعنی لطفاً میوه می‌خواهم.",
+            "fa_hawar": "«Mîwem dewê, tikaye» ya’nî lotfan mîve mîxâham."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "arabic": [
+              "میوەم",
+              "دەوێ،",
+              "تکایە"
+            ],
+            "hawar": [
+              "Mîwem",
+              "dewê,",
+              "tikaye"
+            ]
+          },
+          "distractorTokens": {
+            "arabic": [
+              "نامەوێ",
+              "گۆشت"
+            ],
+            "hawar": [
+              "namewê",
+              "goşt"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l3-e9",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l02-v5"
+          ],
+          "promptText": {
+            "de": "ich möchte",
+            "en": "I want",
+            "tr": "istiyorum",
+            "fa": "می‌خواهم",
+            "fa_hawar": "mîxâham"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„دەمەوێ“ (demewê) bedeutet „ich möchte“.",
+            "en": "“دەمەوێ” (demewê) means “I want”.",
+            "tr": "“دەمەوێ” (demewê) “istiyorum” demektir.",
+            "fa": "«دەمەوێ» به معنی «می‌خواهم» است.",
+            "fa_hawar": "«demewê» be ma’nî-ye «mîxâham» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "دەمەوێ"
+            ],
+            "hawar": [
+              "demewê"
+            ]
+          }
+        },
+        {
+          "id": "s-u9-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "s-u09-l01-v3"
+          ],
+          "promptText": {
+            "de": "kaufen",
+            "en": "to buy",
+            "tr": "satın almak",
+            "fa": "خریدن",
+            "fa_hawar": "xarîdan"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Sorani:",
+            "en": "Type in Sorani:",
+            "tr": "Sorani yaz:",
+            "fa": "به سورانی بنویسید:",
+            "fa_hawar": "Be Sorânî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„کڕین“ (kirrîn) bedeutet „kaufen“.",
+            "en": "“کڕین” (kirrîn) means “to buy”.",
+            "tr": "“کڕین” (kirrîn) “satın almak” demektir.",
+            "fa": "«کڕین» به معنی «خریدن» است.",
+            "fa_hawar": "«kirrîn» be ma’nî-ye «xarîdan» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "arabic": [
+              "کڕین"
+            ],
+            "hawar": [
+              "kirrîn"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

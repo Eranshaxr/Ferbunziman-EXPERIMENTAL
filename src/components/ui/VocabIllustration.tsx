@@ -110,6 +110,42 @@ export const VocabIllustration: React.FC<Props> = ({ illustrationKey, size = 64 
         </Svg>
       );
 
+    case 'fire':
+      return (
+        <Svg width={size} height={size} viewBox="0 0 64 64">
+          <Path
+            d="M32 8 C40 20, 48 28, 48 39 C48 49, 41 56, 32 56 C23 56, 16 49, 16 39 C16 30, 22 23, 27 17 C28 22, 31 23, 32 8 Z"
+            fill="#E5252F"
+          />
+          <Path
+            d="M32 24 C37 31, 40 36, 40 42 C40 48, 36 52, 32 52 C28 52, 24 48, 24 42 C24 36, 28 31, 32 24 Z"
+            fill="#FDBD11"
+          />
+        </Svg>
+      );
+
+    case 'drum':
+      return (
+        <Svg width={size} height={size} viewBox="0 0 64 64">
+          <Rect x="14" y="20" width="36" height="26" rx="6" fill="#C9920A" stroke="#78350F" strokeWidth="2.5" />
+          <Ellipse cx="32" cy="20" rx="18" ry="6" fill="#FEF3C7" stroke="#78350F" strokeWidth="2" />
+          <Path d="M18 24 L26 44 M32 25 L32 46 M46 24 L38 44" stroke="#FDBD11" strokeWidth="2.5" />
+        </Svg>
+      );
+
+    case 'cloth':
+      return (
+        <Svg width={size} height={size} viewBox="0 0 64 64">
+          <Path
+            d="M16 14 L26 12 L32 18 L38 12 L48 14 L54 26 L46 30 L44 22 L44 52 L20 52 L20 22 L18 30 L10 26 Z"
+            fill="#3DBE6E"
+            stroke="#1F8A45"
+            strokeWidth="2"
+          />
+          <Rect x="20" y="32" width="24" height="5" fill="#FDBD11" />
+        </Svg>
+      );
+
     case 'number':
     default:
       return (

@@ -1,0 +1,2379 @@
+{
+  "id": "k-u17",
+  "courseId": "kurmanci-a1",
+  "order": 17,
+  "chapter": "culture",
+  "title": {
+    "de": "Traditionelle Kleidung",
+    "en": "Traditional Clothing",
+    "tr": "Geleneksel Kıyafetler",
+    "fa": "پوشاک سنتی",
+    "fa_hawar": "Pûşâk-e sonnatî"
+  },
+  "description": {
+    "de": "Traditionelle Kleidungsstücke (Şelwar, Kiras û Fîstan, Kember), Stoffe und Komplimente.",
+    "en": "Traditional garments (Şelwar, Kiras û Fîstan, Kember), fabrics, and compliments.",
+    "tr": "Geleneksel kıyafetler (Şelwar, Kiras û Fîstan, Kember), kumaşlar ve övgü ifadeleri.",
+    "fa": "پوشاک سنتی (شلوار، لباس، کمربند)، پارچه و تعریف کردن به کرمانجی.",
+    "fa_hawar": "Pûşâk-e sonnatî, pârçe va ta’rîf kardan be Kormancî."
+  },
+  "icon": "cloth",
+  "grammarNote": {
+    "title": {
+      "de": "Hinweis: Tragen („li xwe kirin“)",
+      "en": "Grammar: “To wear” (li xwe kirin)",
+      "tr": "Dilbilgisi: “Giymek”",
+      "fa": "نکته دستوری: فعل «پوشیدن»",
+      "fa_hawar": "Nokte-ye dastûrî: Fe’l-e «pûşîdan»"
+    },
+    "summary": {
+      "de": "„Ez cilên kurdî li xwe dikim“ bedeutet „Ich trage kurdische Kleidung“. Adjektive folgen mit Ezafe: „cilên rengîn“ (bunte Kleidung).",
+      "en": "“li xwe dikim” means “I wear”; adjectives follow nouns with ezafe “-ên/-a/-ê”, e.g. “cilên rengîn” (colorful clothes).",
+      "tr": "“li xwe dikim” “giyiyorum” demektir; sıfatlar isim tamlaması ekiyle eklenir.",
+      "fa": "«لی خوە دکم» یعنی «می‌پوشم» و صفت پس از نام با نشانه اضافه می‌آید.",
+      "fa_hawar": "«Li xwe dikim» ya’nî «mîpûşam» va sefat pas az nâm bâ ezâfe mîâyad."
+    },
+    "reviewStatus": "unverified"
+  },
+  "cultureCard": {
+    "title": {
+      "de": "Wusstest du? Vielfältige Trachten",
+      "en": "Did you know? Regional Styles",
+      "tr": "Biliyor muydunuz? Yöresel Kıyafetler",
+      "fa": "آیا می‌دانستید؟ گوناگونی پوشاک محلی",
+      "fa_hawar": "Âyâ mîdânestîd? Gûnâgûnî-ye pûşâk"
+    },
+    "body": {
+      "de": "Kurdische Trachten unterscheiden sich je nach Region in Schnitt und Namen: Im Kurmanci-Raum trägt man oft „Şelwar“ bzw. „Şal û Şapik“ sowie „Kiras û Fîstan“ mit „Kember“ – besonders bei Festen und Hochzeiten.",
+      "en": "Traditional clothing varies across Kurmanji-speaking regions in cut and naming: “Şelwar” or “Şal û Şapik” as well as “Kiras û Fîstan” with a “Kember” sash are commonly worn at weddings and festivals.",
+      "tr": "Geleneksel kıyafetler yöreye göre farklı kesim ve isimlere sahiptir; Kurmanci bölgelerinde şenlik ve düğünlerde “Şelwar”, “Şal û Şapik” veya renkli “Kiras û Fîstan” sıkça giyilir.",
+      "fa": "پوشاک سنتی کردی در هر منطقه طرح و نام ویژه خود را دارد؛ در مناطق کرمانجی‌زبان هنگام جشن‌ها و عروسی‌ها شلوار گشاد، کمربند پارچه‌ای و پیراهن‌های رنگارنگ بسیار رایج است.",
+      "fa_hawar": "Pûşâk-e sonnatî dar har mantaqe tarh va nâm-e vîje dârad; dar hangâm-e caşn-hâ va arûsî-hâ pûşâk-e rangârang râyec ast."
+    },
+    "reviewStatus": "unverified",
+    "factCheckNote": "Quelle prüfen – regionale Begriffe für Trachten"
+  },
+  "lessons": [
+    {
+      "id": "k-u17-l1",
+      "unitId": "k-u17",
+      "order": 1,
+      "title": {
+        "de": "Traditionelle Kleidungsstücke",
+        "en": "Traditional garments",
+        "tr": "Geleneksel parçalar",
+        "fa": "پوشاک سنتی",
+        "fa_hawar": "Pûşâk-e sonnatî"
+      },
+      "subtitle": {
+        "de": "şelwar, kiras û fîstan, kember, destmal",
+        "en": "şelwar, kiras û fîstan, kember, destmal",
+        "tr": "şelwar, kiras û fîstan, kember, destmal",
+        "fa": "شلوار گشاد، پیراهن سنتی، کمربند، دستمال",
+        "fa_hawar": "şelwar, kiras û fîstan, kember, destmal"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u17-l01-v1",
+        "k-u17-l01-v2",
+        "k-u17-l01-v3",
+        "k-u17-l01-v4",
+        "k-u17-l01-v5",
+        "k-u17-l01-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u17-l1-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "şelwar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "traditionelles Ober- und Unterkleid",
+                "en": "traditional layered dress",
+                "tr": "geleneksel elbise",
+                "fa": "پیراهن سنتی",
+                "fa_hawar": "pîrâhan-e sonnatî"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Gürtel / Schärpe",
+                "en": "belt / sash",
+                "tr": "kuşak / kemer",
+                "fa": "کمربند / شال کمر",
+                "fa_hawar": "kamarband / şâl"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l1-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "şelwar"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "cloth",
+              "label": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "traditionelles Ober- und Unterkleid",
+                "en": "traditional layered dress",
+                "tr": "geleneksel elbise",
+                "fa": "پیراهن سنتی",
+                "fa_hawar": "pîrâhan-e sonnatî"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Gürtel / Schärpe",
+                "en": "belt / sash",
+                "tr": "kuşak / kemer",
+                "fa": "کمربند / شال کمر",
+                "fa_hawar": "kamarband / şâl"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l1-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l01-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l01_w02.mp3",
+            "ttsFallbackText": "kiras û fîstan",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "kiras û fîstan"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„kiras û fîstan“ bedeutet „traditionelles Ober- und Unterkleid“.",
+            "en": "“kiras û fîstan” means “traditional layered dress”.",
+            "tr": "“kiras û fîstan” “geleneksel elbise” demektir.",
+            "fa": "این واژه به معنی «پیراهن سنتی» است.",
+            "fa_hawar": "«kiras û fîstan» be ma’nî-ye «pîrâhan-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "kiras û fîstan"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "kember"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "destmal"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l1-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l01-v1",
+            "k-u17-l01-v2",
+            "k-u17-l01-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "şelwar"
+              },
+              "translation": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "kiras û fîstan"
+              },
+              "translation": {
+                "de": "traditionelles Ober- und Unterkleid",
+                "en": "traditional layered dress",
+                "tr": "geleneksel elbise",
+                "fa": "پیراهن سنتی",
+                "fa_hawar": "pîrâhan-e sonnatî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "kember"
+              },
+              "translation": {
+                "de": "Gürtel / Schärpe",
+                "en": "belt / sash",
+                "tr": "kuşak / kemer",
+                "fa": "کمربند / شال کمر",
+                "fa_hawar": "kamarband / şâl"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l1-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l01-v3"
+          ],
+          "promptText": {
+            "de": "Gürtel / Schärpe",
+            "en": "belt / sash",
+            "tr": "kuşak / kemer",
+            "fa": "کمربند / شال کمر",
+            "fa_hawar": "kamarband / şâl"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kember“ bedeutet „Gürtel / Schärpe“.",
+            "en": "“kember” means “belt / sash”.",
+            "tr": "“kember” “kuşak / kemer” demektir.",
+            "fa": "این واژه به معنی «کمربند / شال کمر» است.",
+            "fa_hawar": "«kember» be ma’nî-ye «kamarband / şâl» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kember",
+              "piştbend",
+              "piştwên"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l1-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l01-v4"
+          ],
+          "promptText": {
+            "hawar": "destmal"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„destmal“ bedeutet „Tuch / Tanztuch“.",
+            "en": "“destmal” means “scarf / handkerchief”.",
+            "tr": "“destmal” “mendil / halay mendili” demektir.",
+            "fa": "این واژه به معنی «دستمال» است.",
+            "fa_hawar": "«destmal» be ma’nî-ye «dastmâl» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "traditioneller Zweiteiler (Jacke & Hose)",
+                "en": "traditional two-piece suit",
+                "tr": "şal u şapik takımı",
+                "fa": "پوشاک سنتی دو تکه",
+                "fa_hawar": "pûşâk-e do tekke"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Tuch / Tanztuch",
+                "en": "scarf / handkerchief",
+                "tr": "mendil / halay mendili",
+                "fa": "دستمال",
+                "fa_hawar": "dastmâl"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u17-l1-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l01-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l01_w05.mp3",
+            "ttsFallbackText": "şal û şapik",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "şal û şapik"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„şal û şapik“ bedeutet „traditioneller Zweiteiler (Jacke & Hose)“.",
+            "en": "“şal û şapik” means “traditional two-piece suit”.",
+            "tr": "“şal û şapik” “şal u şapik takımı” demektir.",
+            "fa": "این واژه به معنی «پوشاک سنتی دو تکه» است.",
+            "fa_hawar": "«şal û şapik» be ma’nî-ye «pûşâk-e do tekke» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "destmal"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "cilên kurdî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "şal û şapik"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u17-l1-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l01-v4",
+            "k-u17-l01-v5",
+            "k-u17-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„şal û şapik“ bedeutet „traditioneller Zweiteiler (Jacke & Hose)“.",
+            "en": "“şal û şapik” means “traditional two-piece suit”.",
+            "tr": "“şal û şapik” “şal u şapik takımı” demektir.",
+            "fa": "این واژه به معنی «پوشاک سنتی دو تکه» است.",
+            "fa_hawar": "«şal û şapik» be ma’nî-ye «pûşâk-e do tekke» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "destmal"
+              },
+              "translation": {
+                "de": "Tuch / Tanztuch",
+                "en": "scarf / handkerchief",
+                "tr": "mendil / halay mendili",
+                "fa": "دستمال",
+                "fa_hawar": "dastmâl"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "şal û şapik"
+              },
+              "translation": {
+                "de": "traditioneller Zweiteiler (Jacke & Hose)",
+                "en": "traditional two-piece suit",
+                "tr": "şal u şapik takımı",
+                "fa": "پوشاک سنتی دو تکه",
+                "fa_hawar": "pûşâk-e do tekke"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "cilên kurdî"
+              },
+              "translation": {
+                "de": "kurdische Kleidung",
+                "en": "Kurdish attire",
+                "tr": "Kürt kıyafeti",
+                "fa": "پوشاک کردی",
+                "fa_hawar": "pûşâk-e kordî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l1-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich trage kurdische Kleidung",
+            "en": "I wear Kurdish clothes",
+            "tr": "Kürt kıyafeti giyiyorum",
+            "fa": "پوشاک کردی می‌پوشم",
+            "fa_hawar": "Pûşâk-e kordî mîpûşam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez cilên kurdî li xwe dikim“ = Ich trage kurdische Kleidung.",
+            "en": "“Ez cilên kurdî li xwe dikim” = I wear Kurdish attire.",
+            "tr": "“Ez cilên kurdî li xwe dikim” = Kürt kıyafeti giyiyorum.",
+            "fa": "یعنی «پوشاک کردی می‌پوشم».",
+            "fa_hawar": "«Ez cilên kurdî li xwe dikim» ya’nî pûşâk-e kordî mîpûşam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "cilên kurdî",
+              "li xwe dikim"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "pêlav",
+              "razêm"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l1-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l01-v6"
+          ],
+          "promptText": {
+            "de": "kurdische Kleidung",
+            "en": "Kurdish attire",
+            "tr": "Kürt kıyafeti",
+            "fa": "پوشاک کردی",
+            "fa_hawar": "pûşâk-e kordî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„cilên kurdî“ bedeutet „kurdische Kleidung“.",
+            "en": "“cilên kurdî” means “Kurdish attire”.",
+            "tr": "“cilên kurdî” “Kürt kıyafeti” demektir.",
+            "fa": "این واژه به معنی «پوشاک کردی» است.",
+            "fa_hawar": "«cilên kurdî» be ma’nî-ye «pûşâk-e kordî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "cilên kurdî",
+              "kincên kurdî",
+              "cilê kurdî"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u17-l2",
+      "unitId": "k-u17",
+      "order": 2,
+      "title": {
+        "de": "Stoffe & Komplimente",
+        "en": "Fabrics & Compliments",
+        "tr": "Kumaşlar ve Övgüler",
+        "fa": "پارچه‌ها و تعریف‌ها",
+        "fa_hawar": "Pârçe-hâ va ta’rîf-hâ"
+      },
+      "subtitle": {
+        "de": "rengîn, hevrîşim, hirî, gelek xweşik e",
+        "en": "rengîn, hevrîşim, hirî, gelek xweşik e",
+        "tr": "rengîn, hevrîşim, hirî, gelek xweşik e",
+        "fa": "رنگارنگ، ابریشم، پشم، بسیار زیباست",
+        "fa_hawar": "rengîn, hevrîşim, hirî, gelek xweşik e"
+      },
+      "xpReward": 20,
+      "vocabIds": [
+        "k-u17-l02-v1",
+        "k-u17-l02-v2",
+        "k-u17-l02-v3",
+        "k-u17-l02-v4",
+        "k-u17-l02-v5",
+        "k-u17-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u17-l2-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "rengîn"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„rengîn“ bedeutet „bunt / farbenfroh“.",
+            "en": "“rengîn” means “colorful”.",
+            "tr": "“rengîn” “rengârenk” demektir.",
+            "fa": "این واژه به معنی «رنگارنگ» است.",
+            "fa_hawar": "«rengîn» be ma’nî-ye «rangârang» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Seide",
+                "en": "silk",
+                "tr": "ipek",
+                "fa": "ابریشم",
+                "fa_hawar": "abrîşam"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "Wolle",
+                "en": "wool",
+                "tr": "yün",
+                "fa": "پشم",
+                "fa_hawar": "paşm"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l2-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "rengîn"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„rengîn“ bedeutet „bunt / farbenfroh“.",
+            "en": "“rengîn” means “colorful”.",
+            "tr": "“rengîn” “rengârenk” demektir.",
+            "fa": "این واژه به معنی «رنگارنگ» است.",
+            "fa_hawar": "«rengîn» be ma’nî-ye «rangârang» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "cloth",
+              "label": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Seide",
+                "en": "silk",
+                "tr": "ipek",
+                "fa": "ابریشم",
+                "fa_hawar": "abrîşam"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "Wolle",
+                "en": "wool",
+                "tr": "yün",
+                "fa": "پشم",
+                "fa_hawar": "paşm"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l2-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l02_w02.mp3",
+            "ttsFallbackText": "hevrîşim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Also herîr"
+          },
+          "transcript": {
+            "hawar": "hevrîşim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„hevrîşim“ bedeutet „Seide“.",
+            "en": "“hevrîşim” means “silk”.",
+            "tr": "“hevrîşim” “ipek” demektir.",
+            "fa": "این واژه به معنی «ابریشم» است.",
+            "fa_hawar": "«hevrîşim» be ma’nî-ye «abrîşam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "hevrîşim"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "hirî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "xweşik"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l2-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l02-v1",
+            "k-u17-l02-v2",
+            "k-u17-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„rengîn“ bedeutet „bunt / farbenfroh“.",
+            "en": "“rengîn” means “colorful”.",
+            "tr": "“rengîn” “rengârenk” demektir.",
+            "fa": "این واژه به معنی «رنگارنگ» است.",
+            "fa_hawar": "«rengîn» be ma’nî-ye «rangârang» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "rengîn"
+              },
+              "translation": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "hevrîşim"
+              },
+              "translation": {
+                "de": "Seide",
+                "en": "silk",
+                "tr": "ipek",
+                "fa": "ابریشم",
+                "fa_hawar": "abrîşam"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "hirî"
+              },
+              "translation": {
+                "de": "Wolle",
+                "en": "wool",
+                "tr": "yün",
+                "fa": "پشم",
+                "fa_hawar": "paşm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l2-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l02-v3"
+          ],
+          "promptText": {
+            "de": "Wolle",
+            "en": "wool",
+            "tr": "yün",
+            "fa": "پشم",
+            "fa_hawar": "paşm"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„hirî“ bedeutet „Wolle“.",
+            "en": "“hirî” means “wool”.",
+            "tr": "“hirî” “yün” demektir.",
+            "fa": "این واژه به معنی «پشم» است.",
+            "fa_hawar": "«hirî» be ma’nî-ye «paşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "hirî"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l2-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l02-v4"
+          ],
+          "promptText": {
+            "hawar": "xweşik"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„xweşik“ bedeutet „schön / hübsch“.",
+            "en": "“xweşik” means “beautiful”.",
+            "tr": "“xweşik” “güzel” demektir.",
+            "fa": "این واژه به معنی «زیبا» است.",
+            "fa_hawar": "«xweşik» be ma’nî-ye «zîbâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Das ist sehr schön!",
+                "en": "That is very beautiful!",
+                "tr": "Çok güzel!",
+                "fa": "بسیار زیباست!",
+                "fa_hawar": "Besyâr zîbâst!"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "schön / hübsch",
+                "en": "beautiful",
+                "tr": "güzel",
+                "fa": "زیبا",
+                "fa_hawar": "zîbâ"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u17-l2-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l02-v5"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l02_w05.mp3",
+            "ttsFallbackText": "gelek xweşik e",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "gelek xweşik e"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„gelek xweşik e“ bedeutet „Das ist sehr schön!“.",
+            "en": "“gelek xweşik e” means “That is very beautiful!”.",
+            "tr": "“gelek xweşik e” “Çok güzel!” demektir.",
+            "fa": "این واژه به معنی «بسیار زیباست!» است.",
+            "fa_hawar": "«gelek xweşik e» be ma’nî-ye «Besyâr zîbâst!» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "xweşik"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "li te tê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "gelek xweşik e"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u17-l2-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l02-v4",
+            "k-u17-l02-v5",
+            "k-u17-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„gelek xweşik e“ bedeutet „Das ist sehr schön!“.",
+            "en": "“gelek xweşik e” means “That is very beautiful!”.",
+            "tr": "“gelek xweşik e” “Çok güzel!” demektir.",
+            "fa": "این واژه به معنی «بسیار زیباست!» است.",
+            "fa_hawar": "«gelek xweşik e» be ma’nî-ye «Besyâr zîbâst!» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "xweşik"
+              },
+              "translation": {
+                "de": "schön / hübsch",
+                "en": "beautiful",
+                "tr": "güzel",
+                "fa": "زیبا",
+                "fa_hawar": "zîbâ"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "gelek xweşik e"
+              },
+              "translation": {
+                "de": "Das ist sehr schön!",
+                "en": "That is very beautiful!",
+                "tr": "Çok güzel!",
+                "fa": "بسیار زیباست!",
+                "fa_hawar": "Besyâr zîbâst!"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "li te tê"
+              },
+              "translation": {
+                "de": "Das steht dir gut!",
+                "en": "It suits you well!",
+                "tr": "Sana çok yakışmış!",
+                "fa": "به شما می‌آید!",
+                "fa_hawar": "Be şomâ mîâyad!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l2-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "de": "Deine Kleidung ist bunt und schön",
+            "en": "Your clothes are colorful and pretty",
+            "tr": "Kıyafetin renkli ve güzel",
+            "fa": "لباس شما رنگارنگ و زیباست",
+            "fa_hawar": "Lebâs-e şomâ rangârang va zîbâst"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Cilê te rengîn û xweşik e“ = Deine Kleidung ist bunt und schön.",
+            "en": "“Cilê te rengîn û xweşik e” = Your clothes are colorful and pretty.",
+            "tr": "“Cilê te rengîn û xweşik e” = Kıyafetin renkli ve güzel.",
+            "fa": "یعنی لباست رنگارنگ و زیباست.",
+            "fa_hawar": "«Cilê te rengîn û xweşik e» ya’nî lebâset rangârang va zîbâst."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Cilê te",
+              "rengîn",
+              "û",
+              "xweşik e"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "kevn",
+              "sar"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l2-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l02-v6"
+          ],
+          "promptText": {
+            "de": "Das steht dir gut!",
+            "en": "It suits you well!",
+            "tr": "Sana çok yakışmış!",
+            "fa": "به شما می‌آید!",
+            "fa_hawar": "Be şomâ mîâyad!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„li te tê“ bedeutet „Das steht dir gut!“.",
+            "en": "“li te tê” means “It suits you well!”.",
+            "tr": "“li te tê” “Sana çok yakışmış!” demektir.",
+            "fa": "این واژه به معنی «به شما می‌آید!» است.",
+            "fa_hawar": "«li te tê» be ma’nî-ye «Be şomâ mîâyad!» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "li te tê",
+              "gelek li te tê"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u17-l3",
+      "unitId": "k-u17",
+      "order": 3,
+      "title": {
+        "de": "Kultur-Lektion: Festkleidung",
+        "en": "Culture Reading: Festive Dress",
+        "tr": "Kültür Dersi: Bayramlıklar",
+        "fa": "درس فرهنگ: پوشاک جشن",
+        "fa_hawar": "Dars-e farhang: Pûşâk-e caşn"
+      },
+      "subtitle": {
+        "de": "Nivîsa kurt û pirs",
+        "en": "Short reading & questions",
+        "tr": "Kısa metin ve sorular",
+        "fa": "متن کوتاه و پرسش‌ها",
+        "fa_hawar": "Matn-e kûtâh va porseş-hâ"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u17-l01-v1",
+        "k-u17-l01-v2",
+        "k-u17-l01-v3",
+        "k-u17-l02-v1",
+        "k-u17-l02-v2",
+        "k-u17-l02-v3"
+      ],
+      "reviewStatus": "unverified",
+      "readingText": {
+        "title": {
+          "de": "Bunte Festkleidung",
+          "en": "Colorful Festive Attire",
+          "tr": "Renkli Bayram Kıyafetleri",
+          "fa": "پوشاک رنگارنگ جشن",
+          "fa_hawar": "Pûşâk-e rangârang-e caşn"
+        },
+        "lines": [
+          {
+            "text": {
+              "hawar": "Di cejnan de gelek kes cilên kurdî li xwe dikin."
+            },
+            "translation": {
+              "de": "An Festtagen tragen viele Menschen kurdische Tracht.",
+              "en": "On festival days many people wear Kurdish attire.",
+              "tr": "Bayramlarda birçok kişi Kürt kıyafeti giyer.",
+              "fa": "در روزهای جشن بسیاری پوشاک کردی می‌پوشند.",
+              "fa_hawar": "Dar rûz-hâ-ye caşn besyârî pûşâk-e kordî mîpûşand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Kiras û fîstan rengîn in û ji hevrîşimê ne."
+            },
+            "translation": {
+              "de": "Die Kleider sind bunt und aus Seide.",
+              "en": "The dresses are colorful and made of silk.",
+              "tr": "Elbiseler rengârenk ve ipektendir.",
+              "fa": "پیراهن‌ها رنگارنگ و از ابریشم هستند.",
+              "fa_hawar": "Pîrâhan-hâ rangârang va az abrîşam hastand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Şelwar û kemberên spî û reş gelek xweşik in."
+            },
+            "translation": {
+              "de": "Weite Hosen und Schärpen in Weiß und Schwarz sind sehr schön.",
+              "en": "Wide trousers and sashes in white and black look handsome.",
+              "tr": "Beyaz ve siyah şalvar ile kemerler çok güzeldir.",
+              "fa": "شلوار سنتی و شال کمر به رنگ سپید و سیاه بسیار زیبا هستند.",
+              "fa_hawar": "Şalvâr-e sonnatî va şâl-e kamar be rang-e sepîd va sîyâh zîbâ hastand."
+            }
+          },
+          {
+            "text": {
+              "hawar": "Heval dibêjin: Ev cil gelek li te tê!"
+            },
+            "translation": {
+              "de": "Freunde sagen: Dieses Gewand steht dir sehr gut!",
+              "en": "Friends say: This outfit suits you very well!",
+              "tr": "Arkadaşlar der ki: Bu kıyafet sana çok yakışmış!",
+              "fa": "دوستان می‌گویند: این لباس بسیار به شما می‌آید!",
+              "fa_hawar": "Dûstân mîgûyand: În lebâs besyâr be şomâ mîâyad!"
+            }
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "id": "k-u17-l3-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "de": "Woraus sind die bunten Kleider im Text?",
+            "en": "What are the colorful dresses made of in the text?",
+            "tr": "Metindeki renkli elbiseler neyden yapılmıştır?",
+            "fa": "پیراهن‌های رنگارنگ در متن از چه هستند؟",
+            "fa_hawar": "Pîrâhan-hâ-ye rangârang dar matn az çe hastand?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "Im Text steht: „ji hevrîşimê ne“ (aus Seide).",
+            "en": "The text states the dresses are made of silk.",
+            "tr": "Metinde elbiselerin ipekten olduğu yazıyor.",
+            "fa": "در متن آمده که پیراهن‌ها از ابریشم هستند.",
+            "fa_hawar": "Dar matn âmade ke pîrâhan-hâ az abrîşam hastand."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Aus Seide (hevrîşim)",
+                "en": "Made of silk",
+                "tr": "İpekten",
+                "fa": "از ابریشم",
+                "fa_hawar": "Az abrîşam"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Aus Papier",
+                "en": "Made of paper",
+                "tr": "Kâğıttan",
+                "fa": "از کاغذ",
+                "fa_hawar": "Az kâğaz"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l3-e2",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "de": "Welches Kompliment machen Freunde im Text?",
+            "en": "What compliment do friends give in the text?",
+            "tr": "Metinde arkadaşlar nasıl iltifat eder?",
+            "fa": "دوستان در متن چه تعریفی می‌کنند؟",
+            "fa_hawar": "Dûstân dar matn çe ta’rîfî mîkonand?"
+          },
+          "promptIsKurdish": false,
+          "instruction": {
+            "de": "Frage zum Lesetext:",
+            "en": "Reading comprehension:",
+            "tr": "Okuma sorusu:",
+            "fa": "پرسش درباره متن:",
+            "fa_hawar": "Porseş darbâre-ye matn:"
+          },
+          "explanation": {
+            "de": "„Gelek li te tê“ = Das steht dir sehr gut!",
+            "en": "“Gelek li te tê” = It suits you very well!",
+            "tr": "“Gelek li te tê” = Sana çok yakışmış!",
+            "fa": "یعنی بسیار به شما می‌آید.",
+            "fa_hawar": "«Gelek li te tê» ya’nî besyâr be şomâ mîâyad."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Es ist zu teuer",
+                "en": "It is too expensive",
+                "tr": "Çok pahalı",
+                "fa": "خیلی گران است",
+                "fa_hawar": "Xeylî gerân ast"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Das steht dir sehr gut!",
+                "en": "It suits you very well!",
+                "tr": "Sana çok yakışmış!",
+                "fa": "بسیار به شما می‌آید!",
+                "fa_hawar": "Besyâr be şomâ mîâyad!"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u17-l3-e3",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "de": "Ich trage kurdische Kleidung",
+            "en": "I wear Kurdish clothes",
+            "tr": "Kürt kıyafeti giyiyorum",
+            "fa": "پوشاک کردی می‌پوشم",
+            "fa_hawar": "Pûşâk-e kordî mîpûşam"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Ez cilên kurdî li xwe dikim“ = Ich trage kurdische Kleidung.",
+            "en": "“Ez cilên kurdî li xwe dikim” = I wear Kurdish attire.",
+            "tr": "“Ez cilên kurdî li xwe dikim” = Kürt kıyafeti giyiyorum.",
+            "fa": "یعنی «پوشاک کردی می‌پوشم».",
+            "fa_hawar": "«Ez cilên kurdî li xwe dikim» ya’nî pûşâk-e kordî mîpûşam."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Ez",
+              "cilên kurdî",
+              "li xwe dikim"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "pêlav",
+              "razêm"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l3-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l01-v1",
+            "k-u17-l01-v2",
+            "k-u17-l02-v1"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "şelwar"
+              },
+              "translation": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "kiras û fîstan"
+              },
+              "translation": {
+                "de": "traditionelles Ober- und Unterkleid",
+                "en": "traditional layered dress",
+                "tr": "geleneksel elbise",
+                "fa": "پیراهن سنتی",
+                "fa_hawar": "pîrâhan-e sonnatî"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "rengîn"
+              },
+              "translation": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l3-e5",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l02-v2"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l02_w02.mp3",
+            "ttsFallbackText": "hevrîşim",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Also herîr"
+          },
+          "transcript": {
+            "hawar": "hevrîşim"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„hevrîşim“ bedeutet „Seide“.",
+            "en": "“hevrîşim” means “silk”.",
+            "tr": "“hevrîşim” “ipek” demektir.",
+            "fa": "این واژه به معنی «ابریشم» است.",
+            "fa_hawar": "«hevrîşim» be ma’nî-ye «abrîşam» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "hevrîşim"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "kember"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "hirî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l3-e6",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l01-v2"
+          ],
+          "promptText": {
+            "de": "traditionelles Ober- und Unterkleid",
+            "en": "traditional layered dress",
+            "tr": "geleneksel elbise",
+            "fa": "پیراهن سنتی",
+            "fa_hawar": "pîrâhan-e sonnatî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„kiras û fîstan“ bedeutet „traditionelles Ober- und Unterkleid“.",
+            "en": "“kiras û fîstan” means “traditional layered dress”.",
+            "tr": "“kiras û fîstan” “geleneksel elbise” demektir.",
+            "fa": "این واژه به معنی «پیراهن سنتی» است.",
+            "fa_hawar": "«kiras û fîstan» be ma’nî-ye «pîrâhan-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "kiras û fîstan",
+              "fîstan",
+              "kiras"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l3-e7",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "de": "Das steht dir sehr gut",
+            "en": "It suits you very well",
+            "tr": "Sana çok yakışmış",
+            "fa": "بسیار به شما می‌آید",
+            "fa_hawar": "Besyâr be şomâ mîâyad"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Gelek li te tê“ = Das steht dir sehr gut.",
+            "en": "“Gelek li te tê” = It suits you very well.",
+            "tr": "“Gelek li te tê” = Sana çok yakışmış.",
+            "fa": "یعنی بسیار به شما می‌آید.",
+            "fa_hawar": "«Gelek li te tê» ya’nî besyâr be şomâ mîâyad."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Gelek",
+              "li te",
+              "tê"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "kevn",
+              "biha"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l3-e8",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l01-v3"
+          ],
+          "promptText": {
+            "hawar": "kember"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„kember“ bedeutet „Gürtel / Schärpe“.",
+            "en": "“kember” means “belt / sash”.",
+            "tr": "“kember” “kuşak / kemer” demektir.",
+            "fa": "این واژه به معنی «کمربند / شال کمر» است.",
+            "fa_hawar": "«kember» be ma’nî-ye «kamarband / şâl» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "Wolle",
+                "en": "wool",
+                "tr": "yün",
+                "fa": "پشم",
+                "fa_hawar": "paşm"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Gürtel / Schärpe",
+                "en": "belt / sash",
+                "tr": "kuşak / kemer",
+                "fa": "کمربند / شال کمر",
+                "fa_hawar": "kamarband / şâl"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u17-l3-e9",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l01-v3",
+            "k-u17-l02-v2",
+            "k-u17-l02-v3"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„hirî“ bedeutet „Wolle“.",
+            "en": "“hirî” means “wool”.",
+            "tr": "“hirî” “yün” demektir.",
+            "fa": "این واژه به معنی «پشم» است.",
+            "fa_hawar": "«hirî» be ma’nî-ye «paşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "kember"
+              },
+              "translation": {
+                "de": "Gürtel / Schärpe",
+                "en": "belt / sash",
+                "tr": "kuşak / kemer",
+                "fa": "کمربند / شال کمر",
+                "fa_hawar": "kamarband / şâl"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "hevrîşim"
+              },
+              "translation": {
+                "de": "Seide",
+                "en": "silk",
+                "tr": "ipek",
+                "fa": "ابریشم",
+                "fa_hawar": "abrîşam"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "hirî"
+              },
+              "translation": {
+                "de": "Wolle",
+                "en": "wool",
+                "tr": "yün",
+                "fa": "پشم",
+                "fa_hawar": "paşm"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l3-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l02-v3"
+          ],
+          "promptText": {
+            "de": "Wolle",
+            "en": "wool",
+            "tr": "yün",
+            "fa": "پشم",
+            "fa_hawar": "paşm"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„hirî“ bedeutet „Wolle“.",
+            "en": "“hirî” means “wool”.",
+            "tr": "“hirî” “yün” demektir.",
+            "fa": "این واژه به معنی «پشم» است.",
+            "fa_hawar": "«hirî» be ma’nî-ye «paşm» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "hirî"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "k-u17-l4",
+      "unitId": "k-u17",
+      "order": 4,
+      "title": {
+        "de": "Wiederholung",
+        "en": "Unit Review",
+        "tr": "Bölüm Tekrarı",
+        "fa": "مرور بخش",
+        "fa_hawar": "Morûr-e baxş"
+      },
+      "subtitle": {
+        "de": "Gemischte Kultur- & Wortschatzwiederholung",
+        "en": "Mixed culture & vocabulary review",
+        "tr": "Karma kültür ve kelime tekrarı",
+        "fa": "مرور ترکیبی فرهنگ و واژگان",
+        "fa_hawar": "Morûr-e tarkîbî-ye farhang va vâjegân"
+      },
+      "xpReward": 25,
+      "vocabIds": [
+        "k-u17-l01-v1",
+        "k-u17-l01-v4",
+        "k-u17-l01-v6",
+        "k-u17-l02-v1",
+        "k-u17-l02-v4",
+        "k-u17-l02-v6"
+      ],
+      "reviewStatus": "unverified",
+      "exercises": [
+        {
+          "id": "k-u17-l4-e1",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "şelwar"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "Tuch / Tanztuch",
+                "en": "scarf / handkerchief",
+                "tr": "mendil / halay mendili",
+                "fa": "دستمال",
+                "fa_hawar": "dastmâl"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "kurdische Kleidung",
+                "en": "Kurdish attire",
+                "tr": "Kürt kıyafeti",
+                "fa": "پوشاک کردی",
+                "fa_hawar": "pûşâk-e kordî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l4-e2",
+          "type": "image_match",
+          "vocabIds": [
+            "k-u17-l01-v1"
+          ],
+          "promptText": {
+            "hawar": "şelwar"
+          },
+          "instruction": {
+            "de": "Welches Bild passt zu diesem Wort?",
+            "en": "Which picture matches this word?",
+            "tr": "Hangi resim bu kelimeye uyuyor?",
+            "fa": "کدام نگاره با این واژه همخوان است؟",
+            "fa_hawar": "Kodâm negâre bâ în vâje hamxân ast?"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "illustrationKey": "cloth",
+              "label": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "c2",
+              "illustrationKey": "house",
+              "label": {
+                "de": "Tuch / Tanztuch",
+                "en": "scarf / handkerchief",
+                "tr": "mendil / halay mendili",
+                "fa": "دستمال",
+                "fa_hawar": "dastmâl"
+              }
+            },
+            {
+              "id": "c3",
+              "illustrationKey": "sun",
+              "label": {
+                "de": "kurdische Kleidung",
+                "en": "Kurdish attire",
+                "tr": "Kürt kıyafeti",
+                "fa": "پوشاک کردی",
+                "fa_hawar": "pûşâk-e kordî"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l4-e3",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l01-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l01_w04.mp3",
+            "ttsFallbackText": "destmal",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "destmal"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„destmal“ bedeutet „Tuch / Tanztuch“.",
+            "en": "“destmal” means “scarf / handkerchief”.",
+            "tr": "“destmal” “mendil / halay mendili” demektir.",
+            "fa": "این واژه به معنی «دستمال» است.",
+            "fa_hawar": "«destmal» be ma’nî-ye «dastmâl» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "destmal"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "cilên kurdî"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "rengîn"
+              }
+            }
+          ],
+          "correctChoiceId": "c1"
+        },
+        {
+          "id": "k-u17-l4-e4",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l01-v1",
+            "k-u17-l01-v4",
+            "k-u17-l01-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„şelwar“ bedeutet „traditionelle weite Hose“.",
+            "en": "“şelwar” means “traditional wide trousers”.",
+            "tr": "“şelwar” “şalvar” demektir.",
+            "fa": "این واژه به معنی «شلوار سنتی» است.",
+            "fa_hawar": "«şelwar» be ma’nî-ye «şalvâr-e sonnatî» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "şelwar"
+              },
+              "translation": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "destmal"
+              },
+              "translation": {
+                "de": "Tuch / Tanztuch",
+                "en": "scarf / handkerchief",
+                "tr": "mendil / halay mendili",
+                "fa": "دستمال",
+                "fa_hawar": "dastmâl"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "cilên kurdî"
+              },
+              "translation": {
+                "de": "kurdische Kleidung",
+                "en": "Kurdish attire",
+                "tr": "Kürt kıyafeti",
+                "fa": "پوشاک کردی",
+                "fa_hawar": "pûşâk-e kordî"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l4-e5",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l01-v6"
+          ],
+          "promptText": {
+            "de": "kurdische Kleidung",
+            "en": "Kurdish attire",
+            "tr": "Kürt kıyafeti",
+            "fa": "پوشاک کردی",
+            "fa_hawar": "pûşâk-e kordî"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„cilên kurdî“ bedeutet „kurdische Kleidung“.",
+            "en": "“cilên kurdî” means “Kurdish attire”.",
+            "tr": "“cilên kurdî” “Kürt kıyafeti” demektir.",
+            "fa": "این واژه به معنی «پوشاک کردی» است.",
+            "fa_hawar": "«cilên kurdî» be ma’nî-ye «pûşâk-e kordî» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "cilên kurdî",
+              "kincên kurdî",
+              "cilê kurdî"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l4-e6",
+          "type": "multiple_choice",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "hawar": "rengîn"
+          },
+          "promptIsKurdish": true,
+          "instruction": {
+            "de": "Was bedeutet dieses Wort?",
+            "en": "What does this word mean?",
+            "tr": "Bu kelime ne anlama geliyor?",
+            "fa": "این واژه چه معنی دارد؟",
+            "fa_hawar": "În vâje çe ma’nî dârad?"
+          },
+          "explanation": {
+            "de": "„rengîn“ bedeutet „bunt / farbenfroh“.",
+            "en": "“rengîn” means “colorful”.",
+            "tr": "“rengîn” “rengârenk” demektir.",
+            "fa": "این واژه به معنی «رنگارنگ» است.",
+            "fa_hawar": "«rengîn» be ma’nî-ye «rangârang» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "isKurdish": false,
+              "text": {
+                "de": "schön / hübsch",
+                "en": "beautiful",
+                "tr": "güzel",
+                "fa": "زیبا",
+                "fa_hawar": "zîbâ"
+              }
+            },
+            {
+              "id": "c2",
+              "isKurdish": false,
+              "text": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            },
+            {
+              "id": "c3",
+              "isKurdish": false,
+              "text": {
+                "de": "traditionelle weite Hose",
+                "en": "traditional wide trousers",
+                "tr": "şalvar",
+                "fa": "شلوار سنتی",
+                "fa_hawar": "şalvâr-e sonnatî"
+              }
+            }
+          ],
+          "correctChoiceId": "c2"
+        },
+        {
+          "id": "k-u17-l4-e7",
+          "type": "listening",
+          "vocabIds": [
+            "k-u17-l02-v4"
+          ],
+          "audio": {
+            "status": "placeholder",
+            "nativeFile": "kmr_u17_l02_w04.mp3",
+            "ttsFallbackText": "xweşik",
+            "ttsIsEmergencyFallback": true,
+            "speakerNote": "Standard Kurmanji (Culture A1/A2) – unverified AI draft, requires native review."
+          },
+          "transcript": {
+            "hawar": "xweşik"
+          },
+          "instruction": {
+            "de": "Höre zu und wähle das passende Wort:",
+            "en": "Listen and choose the matching word:",
+            "tr": "Dinle ve uygun kelimeyi seç:",
+            "fa": "گوش دهید و واژه درست را انتخاب کنید:",
+            "fa_hawar": "Gûş dehîd va vâje-ye dorost râ entexâb konîd:"
+          },
+          "explanation": {
+            "de": "„xweşik“ bedeutet „schön / hübsch“.",
+            "en": "“xweşik” means “beautiful”.",
+            "tr": "“xweşik” “güzel” demektir.",
+            "fa": "این واژه به معنی «زیبا» است.",
+            "fa_hawar": "«xweşik» be ma’nî-ye «zîbâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "choices": [
+            {
+              "id": "c1",
+              "text": {
+                "hawar": "rengîn"
+              }
+            },
+            {
+              "id": "c2",
+              "text": {
+                "hawar": "li te tê"
+              }
+            },
+            {
+              "id": "c3",
+              "text": {
+                "hawar": "xweşik"
+              }
+            }
+          ],
+          "correctChoiceId": "c3"
+        },
+        {
+          "id": "k-u17-l4-e8",
+          "type": "pair_match",
+          "vocabIds": [
+            "k-u17-l02-v1",
+            "k-u17-l02-v4",
+            "k-u17-l02-v6"
+          ],
+          "instruction": {
+            "de": "Verbinde die Paare:",
+            "en": "Match the pairs:",
+            "tr": "Çiftleri eşleştir:",
+            "fa": "جفت‌ها را به هم وصل کنید:",
+            "fa_hawar": "Coft-hâ râ be ham vasl konîd:"
+          },
+          "explanation": {
+            "de": "„xweşik“ bedeutet „schön / hübsch“.",
+            "en": "“xweşik” means “beautiful”.",
+            "tr": "“xweşik” “güzel” demektir.",
+            "fa": "این واژه به معنی «زیبا» است.",
+            "fa_hawar": "«xweşik» be ma’nî-ye «zîbâ» ast."
+          },
+          "reviewStatus": "unverified",
+          "pairs": [
+            {
+              "id": "p1",
+              "kurdish": {
+                "hawar": "rengîn"
+              },
+              "translation": {
+                "de": "bunt / farbenfroh",
+                "en": "colorful",
+                "tr": "rengârenk",
+                "fa": "رنگارنگ",
+                "fa_hawar": "rangârang"
+              }
+            },
+            {
+              "id": "p2",
+              "kurdish": {
+                "hawar": "xweşik"
+              },
+              "translation": {
+                "de": "schön / hübsch",
+                "en": "beautiful",
+                "tr": "güzel",
+                "fa": "زیبا",
+                "fa_hawar": "zîbâ"
+              }
+            },
+            {
+              "id": "p3",
+              "kurdish": {
+                "hawar": "li te tê"
+              },
+              "translation": {
+                "de": "Das steht dir gut!",
+                "en": "It suits you well!",
+                "tr": "Sana çok yakışmış!",
+                "fa": "به شما می‌آید!",
+                "fa_hawar": "Be şomâ mîâyad!"
+              }
+            }
+          ]
+        },
+        {
+          "id": "k-u17-l4-e9",
+          "type": "word_tiles",
+          "vocabIds": [
+            "k-u17-l02-v1"
+          ],
+          "promptText": {
+            "de": "Deine Kleidung ist bunt und schön",
+            "en": "Your clothes are colorful and pretty",
+            "tr": "Kıyafetin renkli ve güzel",
+            "fa": "لباس شما رنگارنگ و زیباست",
+            "fa_hawar": "Lebâs-e şomâ rangârang va zîbâst"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Ordne die Wortbausteine:",
+            "en": "Order the word tiles:",
+            "tr": "Kelime kartlarını sırala:",
+            "fa": "واژه‌ها را به ترتیب بچینید:",
+            "fa_hawar": "Vâje-hâ râ be tartîb beçînîd:"
+          },
+          "explanation": {
+            "de": "„Cilê te rengîn û xweşik e“ = Deine Kleidung ist bunt und schön.",
+            "en": "“Cilê te rengîn û xweşik e” = Your clothes are colorful and pretty.",
+            "tr": "“Cilê te rengîn û xweşik e” = Kıyafetin renkli ve güzel.",
+            "fa": "یعنی لباست رنگارنگ و زیباست.",
+            "fa_hawar": "«Cilê te rengîn û xweşik e» ya’nî lebâset rangârang va zîbâst."
+          },
+          "reviewStatus": "unverified",
+          "correctTokens": {
+            "hawar": [
+              "Cilê te",
+              "rengîn",
+              "û",
+              "xweşik e"
+            ]
+          },
+          "distractorTokens": {
+            "hawar": [
+              "kevn",
+              "sar"
+            ]
+          }
+        },
+        {
+          "id": "k-u17-l4-e10",
+          "type": "free_text",
+          "vocabIds": [
+            "k-u17-l02-v6"
+          ],
+          "promptText": {
+            "de": "Das steht dir gut!",
+            "en": "It suits you well!",
+            "tr": "Sana çok yakışmış!",
+            "fa": "به شما می‌آید!",
+            "fa_hawar": "Be şomâ mîâyad!"
+          },
+          "promptIsKurdish": false,
+          "answerIsKurdish": true,
+          "instruction": {
+            "de": "Schreibe auf Kurmanci:",
+            "en": "Type in Kurmanji:",
+            "tr": "Kurmanci yaz:",
+            "fa": "به کرمانجی بنویسید:",
+            "fa_hawar": "Be Kormancî benevîsîd:"
+          },
+          "explanation": {
+            "de": "„li te tê“ bedeutet „Das steht dir gut!“.",
+            "en": "“li te tê” means “It suits you well!”.",
+            "tr": "“li te tê” “Sana çok yakışmış!” demektir.",
+            "fa": "این واژه به معنی «به شما می‌آید!» است.",
+            "fa_hawar": "«li te tê» be ma’nî-ye «Be şomâ mîâyad!» ast."
+          },
+          "reviewStatus": "unverified",
+          "acceptedAnswers": {
+            "hawar": [
+              "li te tê",
+              "gelek li te tê"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

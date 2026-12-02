@@ -5,20 +5,42 @@
   "title": {
     "de": "Sorani A1 – Grundlagen",
     "en": "Sorani A1 – Foundations",
-    "tr": "Sorani A1 – Temeller"
+    "tr": "Sorani A1 – Temeller",
+    "fa": "سورانی A1 – مبانی",
+    "fa_hawar": "Sorânî A1 – Mabânî"
   },
   "description": {
-    "de": "Begrüßung, Vorstellen, Zahlen, Familie sowie Essen & Trinken – flexibel in Arabisch-Persisch (RTL) oder Hawar (LTR).",
-    "en": "Greetings, introductions, numbers, family, and food & drink — switchable between Arabic-Persian (RTL) and Hawar (LTR).",
-    "tr": "Selamlaşma, tanışma, sayılar, aile ve yeme-içme — Arap-Fars (RTL) ve Hawar (LTR) alfabeleri arasında geçiş yapılabilir."
+    "de": "20 Einheiten (A1–A2 & Kultur) – flexibel in Arabisch-Persisch (RTL) oder Hawar (LTR).",
+    "en": "20 units (A1–A2 & Culture) — switchable between Arabic-Persian (RTL) and Hawar (LTR).",
+    "tr": "20 bölüm (A1–A2 ve Kültür) — Arap-Fars (RTL) ve Hawar (LTR) alfabeleri arasında geçiş yapılabilir.",
+    "fa": "۲۰ بخش (A1–A2 و فرهنگ) – قابل تغییر بین خط فارسی-عربی و هاوار.",
+    "fa_hawar": "20 baxş (A1–A2 va farhang) – qâbel-e tağyîr beyn-e xat-e Fârsî va Hâwâr."
   },
-  "supportedScripts": ["arabic", "hawar"],
+  "supportedScripts": [
+    "arabic",
+    "hawar"
+  ],
   "defaultScript": "arabic",
   "unitFiles": [
     "unit-01-greetings.json",
     "unit-02-introductions.json",
     "unit-03-numbers.json",
     "unit-04-family.json",
-    "unit-05-food-drink.json"
+    "unit-05-food-drink.json",
+    "unit-06-days-months.json",
+    "unit-07-time-routine.json",
+    "unit-08-numbers-prices.json",
+    "unit-09-shopping-market.json",
+    "unit-10-colors-clothing.json",
+    "unit-11-body-health.json",
+    "unit-12-weather-seasons.json",
+    "unit-13-city-directions.json",
+    "unit-14-travel-transport.json",
+    "unit-15-jobs-hobbies.json",
+    "unit-16-newroz.json",
+    "unit-17-traditional-clothing.json",
+    "unit-18-hospitality-feast.json",
+    "unit-19-music-dance-stories.json",
+    "unit-20-weddings-festivals.json"
   ]
 }

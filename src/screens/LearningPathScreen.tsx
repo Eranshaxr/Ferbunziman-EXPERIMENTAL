@@ -1,32 +1,52 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { getLocalizedText, getSourceDirection, isSourceRtl } from '../engine/unicode';
 import { getPrimaryCourse } from '../services/contentLoader';
 import { useAppStore } from '../store/useAppStore';
-import { DIALECT_THEMES, UI_COLORS, getLatinFontFamily } from '../theme/dialects';
+import { getLatinFontFamily } from '../theme/dialects';
+import { useAppTheme } from '../theme/useTheme';
 import { Lesson } from '../types/content';
 
 interface LearningPathScreenProps {
   onStartLesson: (lesson: Lesson) => void;
 }
 
+const CULTURE_CHAPTER_TITLE = {
+  de: 'Kapitel 2: Kultur & Traditionen',
+  en: 'Chapter 2: Culture & Traditions',
+  tr: 'Bölüm 2: Kültür ve Gelenekler',
+  fa: 'فصل دوم: فرهنگ و آیین‌ها',
+  fa_hawar: 'Fasl-e dovvom: Farhang va âyîn-hâ',
+};
+
+const CULTURE_CHAPTER_SUB = {
+  de: 'Feste, Kleidung, Gastfreundschaft, Musik und Bräuche (Einheiten 16–20)',
+  en: 'Festivals, clothing, hospitality, music and customs (Units 16–20)',
+  tr: 'Bayramlar, kıyafetler, misafirperverlik, müzik ve gelenekler (Bölüm 16–20)',
+  fa: 'جشن‌ها، پوشاک، مهمان‌نوازی، موسیقی و آداب‌ورسوم (بخش‌های ۱۶ تا ۲۰)',
+  fa_hawar: 'Caşn-hâ, pûşâk, mehmânnavâzî, mûsîqî va âdâb (Baxş-hâ-ye 16–20)',
+};
+
 export const LearningPathScreen: React.FC<LearningPathScreenProps> = ({ onStartLesson }) => {
   const { t } = useTranslation();
+  const { tokens } = useAppTheme();
   const {
     activeDialect,
     sourceLanguage,
+    persianScript,
     fontScale,
     hearts,
     refillHearts,
     progressByDialect,
   } = useAppStore();
 
-  const theme = DIALECT_THEMES[activeDialect];
   const course = getPrimaryCourse(activeDialect);
+  const srcRtl = isSourceRtl(sourceLanguage, persianScript);
+  const srcDir = getSourceDirection(sourceLanguage, persianScript);
   const completedIds = progressByDialect[activeDialect].completedLessonIds;
   const bestScores = progressByDialect[activeDialect].lessonBestScores;
 
-  // Flatten lessons across units to compute sequential unlock status
   const orderedLessonIds = course.units.flatMap((u) => u.lessons.map((l) => l.id));
 
   const isLessonUnlocked = (lessonId: string): boolean => {
@@ -37,108 +57,264 @@ export const LearningPathScreen: React.FC<LearningPathScreenProps> = ({ onStartL
   };
 
   return (
-    <ScrollView contentContainerStyle={styles.container}>
+    <ScrollView
+      style={{ backgroundColor: tokens.background }}
+      contentContainerStyle={styles.container}
+    >
       {/* Course Banner */}
-      <View style={[styles.courseBanner, { backgroundColor: theme.primary }]}>
-        <Text style={[styles.courseKicker, { fontSize: 12 * fontScale }]}>
+      <View
+        style={[
+          styles.courseBanner,
+          { backgroundColor: tokens.surface, borderColor: tokens.green, borderWidth: 2 },
+        ]}
+      >
+        <Text style={[styles.courseKicker, { color: tokens.green, fontSize: 12 * fontScale }]}>
           {t('path.courseTitle', { level: course.level })}
         </Text>
-        <Text style={[styles.courseTitle, { fontSize: 20 * fontScale }]}>
-          {course.title[sourceLanguage]}
+        <Text style={[styles.courseTitle, { color: tokens.textPrimary, fontSize: 20 * fontScale }]}>
+          {getLocalizedText(course.title, sourceLanguage, persianScript)}
         </Text>
-        <Text style={[styles.courseDesc, { fontSize: 13 * fontScale }]}>
-          {course.description[sourceLanguage]}
+        <Text style={[styles.courseDesc, { color: tokens.textSecondary, fontSize: 13 * fontScale }]}>
+          {getLocalizedText(course.description, sourceLanguage, persianScript)}
         </Text>
       </View>
 
       {/* Unverified AI content notice */}
-      <View style={styles.unverifiedBanner}>
-        <Text style={[styles.unverifiedText, { fontSize: 12 * fontScale }]}>
+      <View style={[styles.unverifiedBanner, { backgroundColor: tokens.goldContainer }]}>
+        <Text style={[styles.unverifiedText, { color: tokens.gold, fontSize: 12 * fontScale }]}>
           ℹ {t('app.unverifiedBadge')}
         </Text>
       </View>
 
       {hearts <= 0 && (
-        <View style={styles.noHeartsCard}>
-          <Text style={[styles.noHeartsTitle, { fontSize: 16 * fontScale }]}>
-            {t('path.noHeartsTitle')}
+        <View
+          style={[
+            styles.noHeartsCard,
+            { backgroundColor: tokens.redContainer, borderColor: tokens.red, borderWidth: 1.5 },
+          ]}
+        >
+          <Text style={[styles.noHeartsTitle, { color: tokens.redText, fontSize: 16 * fontScale }]}>
+            ♥ {t('path.noHeartsTitle')}
           </Text>
-          <Text style={[styles.noHeartsDesc, { fontSize: 13 * fontScale }]}>
+          <Text style={[styles.noHeartsDesc, { color: tokens.textPrimary, fontSize: 13 * fontScale }]}>
             {t('path.noHeartsDesc')}
           </Text>
           <Pressable
             onPress={refillHearts}
-            style={[styles.refillBtn, { backgroundColor: theme.primary }]}
+            style={[
+              styles.refillBtn,
+              {
+                backgroundColor: tokens.green,
+                borderBottomWidth: 3,
+                borderBottomColor: tokens.greenPressed,
+              },
+            ]}
           >
-            <Text style={styles.refillBtnText}>{t('path.refillHearts')}</Text>
+            <Text style={[styles.refillBtnText, { color: tokens.onGreen }]}>
+              {t('path.refillHearts')}
+            </Text>
           </Pressable>
         </View>
       )}
 
       {/* Units & Lessons */}
-      {course.units.map((unit) => (
-        <View key={unit.id} style={styles.unitBlock}>
-          <View style={[styles.unitHeader, { borderLeftColor: theme.primary }]}>
-            <Text style={[styles.unitKicker, { color: theme.primary, fontSize: 12 * fontScale }]}>
+      {course.units.map((unit, uIdx) => {
+        const isFirstCultureUnit =
+          unit.chapter === 'culture' &&
+          (uIdx === 0 || course.units[uIdx - 1]?.chapter !== 'culture');
+
+        return (
+          <View key={unit.id} style={styles.unitBlock}>
+            {isFirstCultureUnit && (
+              <View
+                style={[
+                  styles.chapterBanner,
+                  {
+                    backgroundColor: tokens.goldContainer,
+                    borderColor: tokens.gold,
+                  },
+                ]}
+              >
+                <Text
+                  style={[
+                    styles.chapterTitle,
+                    { color: tokens.gold, fontSize: 17 * fontScale, writingDirection: srcDir, textAlign: srcRtl ? 'right' : 'left' },
+                  ]}
+                >
+                  ✦ {getLocalizedText(CULTURE_CHAPTER_TITLE, sourceLanguage, persianScript)}
+                </Text>
+                <Text
+                  style={[
+                    styles.chapterSub,
+                    { color: tokens.textPrimary, fontSize: 13 * fontScale, writingDirection: srcDir, textAlign: srcRtl ? 'right' : 'left' },
+                  ]}
+                >
+                  {getLocalizedText(CULTURE_CHAPTER_SUB, sourceLanguage, persianScript)}
+                </Text>
+              </View>
+            )}
+            <View style={[styles.unitHeader, { borderLeftColor: unit.chapter === 'culture' ? tokens.gold : tokens.green }]}>
+            <Text style={[styles.unitKicker, { color: tokens.green, fontSize: 12 * fontScale }]}>
               {t('path.unit', { number: unit.order })}
             </Text>
-            <Text style={[styles.unitTitle, { fontSize: 18 * fontScale }]}>
-              {unit.title[sourceLanguage]}
+            <Text style={[styles.unitTitle, { color: tokens.textPrimary, fontSize: 18 * fontScale }]}>
+              {getLocalizedText(unit.title, sourceLanguage, persianScript)}
             </Text>
-            <Text style={[styles.unitDesc, { fontSize: 13 * fontScale }]}>
-              {unit.description[sourceLanguage]}
+            <Text style={[styles.unitDesc, { color: tokens.textSecondary, fontSize: 13 * fontScale }]}>
+              {getLocalizedText(unit.description, sourceLanguage, persianScript)}
             </Text>
           </View>
+
+          {unit.grammarNote && (
+            <View
+              style={[
+                styles.grammarCard,
+                {
+                  backgroundColor: tokens.surfaceElevated,
+                  borderColor: tokens.border,
+                  borderLeftColor: srcRtl ? tokens.border : tokens.gold,
+                  borderRightColor: srcRtl ? tokens.gold : tokens.border,
+                  borderLeftWidth: srcRtl ? 1.5 : 4,
+                  borderRightWidth: srcRtl ? 4 : 1.5,
+                },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.grammarTitle,
+                  { color: tokens.gold, fontSize: 13 * fontScale, writingDirection: srcDir, textAlign: srcRtl ? 'right' : 'left' },
+                ]}
+              >
+                💡 {getLocalizedText(unit.grammarNote.title, sourceLanguage, persianScript)}
+              </Text>
+              <Text
+                style={[
+                  styles.grammarSummary,
+                  { color: tokens.textSecondary, fontSize: 13 * fontScale, writingDirection: srcDir, textAlign: srcRtl ? 'right' : 'left' },
+                ]}
+              >
+                {getLocalizedText(unit.grammarNote.summary, sourceLanguage, persianScript)}
+              </Text>
+            </View>
+          )}
+
+          {unit.cultureCard && (
+            <View
+              style={[
+                styles.grammarCard,
+                {
+                  backgroundColor: tokens.goldContainer,
+                  borderColor: tokens.gold,
+                  borderLeftWidth: srcRtl ? 1.5 : 4,
+                  borderRightWidth: srcRtl ? 4 : 1.5,
+                  borderLeftColor: tokens.gold,
+                  borderRightColor: tokens.gold,
+                },
+              ]}
+            >
+              <Text
+                style={[
+                  styles.grammarTitle,
+                  { color: tokens.gold, fontSize: 13 * fontScale, writingDirection: srcDir, textAlign: srcRtl ? 'right' : 'left' },
+                ]}
+              >
+                ☀ {getLocalizedText(unit.cultureCard.title, sourceLanguage, persianScript)}
+              </Text>
+              <Text
+                style={[
+                  styles.grammarSummary,
+                  { color: tokens.textPrimary, fontSize: 13 * fontScale, writingDirection: srcDir, textAlign: srcRtl ? 'right' : 'left' },
+                ]}
+              >
+                {getLocalizedText(unit.cultureCard.body, sourceLanguage, persianScript)}
+              </Text>
+            </View>
+          )}
 
           <View style={styles.lessonsList}>
             {unit.lessons.map((lesson, idx) => {
               const unlocked = isLessonUnlocked(lesson.id);
               const completed = completedIds.includes(lesson.id);
+              const isMilestone = idx === unit.lessons.length - 1;
               const bestScore = bestScores[lesson.id];
               const canPlay = unlocked && hearts > 0;
+
+              const nodeBg = !unlocked
+                ? tokens.surfaceElevated
+                : completed
+                  ? isMilestone
+                    ? tokens.goldContainer
+                    : tokens.greenContainer
+                  : tokens.surface;
+
+              const nodeBorder = !unlocked
+                ? tokens.border
+                : isMilestone
+                  ? tokens.gold
+                  : tokens.green;
+
+              const badgeBg = !unlocked
+                ? tokens.textDisabled
+                : isMilestone
+                  ? tokens.gold
+                  : tokens.green;
+
+              const badgeFg = !unlocked
+                ? tokens.surface
+                : isMilestone
+                  ? tokens.onGold
+                  : tokens.onGreen;
 
               return (
                 <Pressable
                   key={lesson.id}
                   disabled={!canPlay}
                   onPress={() => onStartLesson(lesson)}
-                  style={[
+                  style={({ pressed }) => [
                     styles.lessonNode,
                     idx % 2 === 1 && styles.lessonNodeOffset,
-                    completed && { borderColor: UI_COLORS.success, backgroundColor: '#F0FDF4' },
-                    !unlocked && styles.lessonNodeLocked,
+                    {
+                      backgroundColor: nodeBg,
+                      borderColor: nodeBorder,
+                      opacity: pressed && canPlay ? 0.88 : 1,
+                    },
                   ]}
                 >
                   <View style={styles.lessonRow}>
-                    <View
-                      style={[
-                        styles.lessonBadge,
-                        {
-                          backgroundColor: !unlocked
-                            ? UI_COLORS.locked
-                            : completed
-                              ? UI_COLORS.success
-                              : theme.primary,
-                        },
-                      ]}
-                    >
-                      <Text style={styles.lessonBadgeText}>
-                        {!unlocked ? '🔒' : completed ? '✓' : String(lesson.order)}
+                    <View style={[styles.lessonBadge, { backgroundColor: badgeBg }]}>
+                      <Text style={[styles.lessonBadgeText, { color: badgeFg }]}>
+                        {!unlocked ? '🔒' : completed ? '✓' : isMilestone ? '★' : String(lesson.order)}
                       </Text>
                     </View>
 
                     <View style={styles.lessonMeta}>
-                      <Text style={[styles.lessonTitle, { fontSize: 16 * fontScale }]}>
-                        {lesson.title[sourceLanguage]}
+                      <Text
+                        style={[
+                          styles.lessonTitle,
+                          {
+                            color: unlocked ? tokens.textPrimary : tokens.textDisabled,
+                            fontSize: 16 * fontScale,
+                          },
+                        ]}
+                      >
+                        {getLocalizedText(lesson.title, sourceLanguage, persianScript)}
                       </Text>
-                      <Text style={[styles.lessonSub, { fontSize: 13 * fontScale }]}>
+                      <Text
+                        style={[
+                          styles.lessonSub,
+                          {
+                            color: unlocked ? tokens.textSecondary : tokens.textDisabled,
+                            fontSize: 13 * fontScale,
+                          },
+                        ]}
+                      >
                         {unlocked
-                          ? `${lesson.subtitle[sourceLanguage]} · ${lesson.exercises.length} ★+${lesson.xpReward}`
+                          ? `${getLocalizedText(lesson.subtitle, sourceLanguage, persianScript)} · ${lesson.exercises.length} ★+${lesson.xpReward}`
                           : t('path.locked')}
                       </Text>
                       {bestScore !== undefined && (
-                        <Text style={[styles.bestScore, { fontSize: 12 * fontScale }]}>
-                          Best: {bestScore}%
+                        <Text style={[styles.bestScore, { color: tokens.gold, fontSize: 12 * fontScale }]}>
+                          ★ {bestScore}%
                         </Text>
                       )}
                     </View>
@@ -147,10 +323,19 @@ export const LearningPathScreen: React.FC<LearningPathScreenProps> = ({ onStartL
                       <View
                         style={[
                           styles.playPill,
-                          { backgroundColor: completed ? UI_COLORS.success : theme.primary },
+                          {
+                            backgroundColor: isMilestone ? tokens.gold : tokens.green,
+                            borderBottomWidth: 3,
+                            borderBottomColor: isMilestone ? tokens.goldPressed : tokens.greenPressed,
+                          },
                         ]}
                       >
-                        <Text style={styles.playPillText}>
+                        <Text
+                          style={[
+                            styles.playPillText,
+                            { color: isMilestone ? tokens.onGold : tokens.onGreen },
+                          ]}
+                        >
                           {completed ? t('path.repeat') : t('path.start')}
                         </Text>
                       </View>
@@ -161,7 +346,8 @@ export const LearningPathScreen: React.FC<LearningPathScreenProps> = ({ onStartL
             })}
           </View>
         </View>
-      ))}
+        );
+      })}
     </ScrollView>
   );
 };
@@ -179,40 +365,32 @@ const styles = StyleSheet.create({
   },
   courseKicker: {
     fontFamily: getLatinFontFamily(true),
-    color: 'rgba(255,255,255,0.85)',
     textTransform: 'uppercase',
   },
   courseTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: '#FFFFFF',
   },
   courseDesc: {
     fontFamily: getLatinFontFamily(false),
-    color: 'rgba(255,255,255,0.9)',
   },
   unverifiedBanner: {
-    backgroundColor: UI_COLORS.warningBg,
     borderRadius: 12,
     paddingHorizontal: 12,
     paddingVertical: 8,
   },
   unverifiedText: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.warning,
   },
   noHeartsCard: {
-    backgroundColor: UI_COLORS.errorBg,
     borderRadius: 16,
     padding: 16,
     gap: 8,
   },
   noHeartsTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.error,
   },
   noHeartsDesc: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.text,
   },
   refillBtn: {
     alignSelf: 'flex-start',
@@ -222,7 +400,6 @@ const styles = StyleSheet.create({
   },
   refillBtnText: {
     fontFamily: getLatinFontFamily(true),
-    color: '#FFFFFF',
     fontSize: 13,
   },
   unitBlock: {
@@ -239,29 +416,45 @@ const styles = StyleSheet.create({
   },
   unitTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   unitDesc: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
+  },
+  grammarCard: {
+    borderWidth: 1.5,
+    borderRadius: 14,
+    padding: 12,
+    gap: 4,
+  },
+  grammarTitle: {
+    fontFamily: getLatinFontFamily(true),
+  },
+  grammarSummary: {
+    fontFamily: getLatinFontFamily(false),
+  },
+  chapterBanner: {
+    borderWidth: 2,
+    borderRadius: 18,
+    padding: 16,
+    gap: 4,
+    marginTop: 8,
+  },
+  chapterTitle: {
+    fontFamily: getLatinFontFamily(true),
+  },
+  chapterSub: {
+    fontFamily: getLatinFontFamily(false),
   },
   lessonsList: {
     gap: 12,
   },
   lessonNode: {
-    backgroundColor: UI_COLORS.card,
     borderWidth: 2,
-    borderBottomWidth: 4,
-    borderColor: UI_COLORS.border,
     borderRadius: 18,
     padding: 14,
   },
   lessonNodeOffset: {
     marginLeft: 14,
-  },
-  lessonNodeLocked: {
-    backgroundColor: UI_COLORS.lockedBg,
-    opacity: 0.78,
   },
   lessonRow: {
     flexDirection: 'row',
@@ -277,8 +470,7 @@ const styles = StyleSheet.create({
   },
   lessonBadgeText: {
     fontFamily: getLatinFontFamily(true),
-    fontSize: 16,
-    color: '#FFFFFF',
+    fontSize: 17,
   },
   lessonMeta: {
     flex: 1,
@@ -286,24 +478,20 @@ const styles = StyleSheet.create({
   },
   lessonTitle: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.text,
   },
   lessonSub: {
     fontFamily: getLatinFontFamily(false),
-    color: UI_COLORS.textMuted,
   },
   bestScore: {
     fontFamily: getLatinFontFamily(true),
-    color: UI_COLORS.success,
   },
   playPill: {
     borderRadius: 12,
-    paddingHorizontal: 12,
+    paddingHorizontal: 14,
     paddingVertical: 8,
   },
   playPillText: {
     fontFamily: getLatinFontFamily(true),
     fontSize: 13,
-    color: '#FFFFFF',
   },
 });
